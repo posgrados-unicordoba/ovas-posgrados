@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Referencias bibliográficas — Gerencia del Talento Humano · Unidad 2 · Tema 4</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+#ova-embed {
+  --heading: #569151;
+  --heading-2: #3d6a3a;
+  --accent: #569151;
+  --accent-deep: #3d6a3a;
+  --bg: #e8f0e9;
+  --surface-soft: #f1f3f5;
+  --line: #dee2e6;
+  --teal: #17a2b8;
+  --teal-deep: #0c7b8a;
+  --teal-soft: #D8EBF8;
+  --aqua: #16BAAF;
+  --muted: #6c757d;
+  --ink: #374151;
+
+  font-family: 'Poppins', sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(86, 145, 81, 0.12), transparent 34%),
+    linear-gradient(135deg, #e8f0e9 0%, #f0f4f1 48%, #e8f0e9 100%);
+}
+
+#ova-embed h1, #ova-embed h2, #ova-embed h3 {
+  font-family: 'Poppins', sans-serif;
+}
+
+#ova-embed .refs-shell {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(61, 106, 58, 0.14);
+  border: 1px solid var(--line);
+}
+
+/* ---------- Encabezado ---------- */
+#ova-embed .refs-header {
+  background: linear-gradient(135deg, var(--heading) 0%, var(--heading-2) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+#ova-embed .header-icon-badge {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--teal-soft);
+  font-size: 1.1rem;
+}
+
+#ova-embed .header-glow-warm {
+  position: absolute;
+  top: -6rem;
+  left: -6rem;
+  width: 18rem;
+  height: 18rem;
+  background: var(--aqua);
+  opacity: 0.22;
+  border-radius: 9999px;
+  filter: blur(60px);
+}
+
+#ova-embed .header-glow-green {
+  position: absolute;
+  bottom: -8rem;
+  right: -6rem;
+  width: 20rem;
+  height: 20rem;
+  background: #ffffff;
+  opacity: 0.12;
+  border-radius: 9999px;
+  filter: blur(70px);
+}
+
+#ova-embed .print-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--teal-soft);
+  color: var(--teal-deep);
+  padding: 0.65rem 1.25rem;
+  min-height: 44px;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+  border: 1px solid var(--teal);
+  white-space: nowrap;
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+@media (min-width: 768px) {
+  #ova-embed section.refs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+#ova-embed .print-btn:hover { background: var(--teal); color: #ffffff; }
+#ova-embed .print-btn:active { transform: scale(0.96); }
+
+/* ---------- Nota introductoria ---------- */
+#ova-embed .intro-note {
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  background: #f0f4f1;
+}
+
+#ova-embed .intro-note strong { color: var(--accent-deep); }
+
+/* ---------- Panel de filtros ---------- */
+#ova-embed .filter-panel {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+#ova-embed .filter-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+}
+
+#ova-embed .search-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#ova-embed .search-input:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 4px rgba(23, 162, 184, 0.15);
+}
+
+#ova-embed .filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  border: 1.5px solid var(--line);
+  background: #ffffff;
+  color: #495057;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+#ova-embed .filter-chip:hover {
+  border-color: var(--teal);
+  background: var(--teal-soft);
+  color: var(--teal-deep);
+  transform: translateY(-1px);
+}
+
+#ova-embed .filter-chip.is-active {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+/* ---------- Tarjetas de referencia ---------- */
+#ova-embed .refs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+}
+
+#ova-embed .reference-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--accent);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Mismo efecto del OVA: elevación sutil y resplandor azul en los bordes */
+#ova-embed .reference-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(23, 162, 184, 0.25), 0 0 0 1px rgba(23, 162, 184, 0.35);
+}
+
+#ova-embed .reference-card--info { border-left-color: var(--teal); }
+#ova-embed .reference-card--teal { border-left-color: var(--teal-deep); }
+#ova-embed .reference-card--aqua { border-left-color: var(--aqua); }
+
+#ova-embed .ref-eyebrow {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+#ova-embed .ref-title {
+  margin-top: 0.4rem;
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--heading);
+  line-height: 1.32;
+}
+
+#ova-embed .ref-citation {
+  margin-top: 0.6rem;
+  font-size: 0.86rem;
+  color: var(--ink);
+  line-height: 1.55;
+  flex: 1;
+}
+
+#ova-embed .ref-note {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+#ova-embed .type-pill {
+  flex-shrink: 0;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+}
+
+#ova-embed .type-pill--norma { background: rgba(86, 145, 81, 0.14); color: var(--accent-deep); }
+#ova-embed .type-pill--informe { background: rgba(22, 186, 175, 0.14); color: var(--teal-deep); }
+#ova-embed .type-pill--articulo { background: var(--teal-soft); color: var(--teal-deep); }
+
+#ova-embed .ref-actions {
+  margin-top: 1.1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+#ova-embed .ref-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  color: var(--teal-deep);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+#ova-embed .ref-link:hover { text-decoration: underline; }
+
+#ova-embed .qr-box {
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  overflow: hidden;
+}
+
+#ova-embed .qr-box img { width: 100%; height: 100%; }
+
+#ova-embed .empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 2.5rem;
+  border-radius: 20px;
+  border: 1px dashed var(--line);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+#ova-embed .fade-in {
+  animation: refFadeIn 0.5s ease both;
+  animation-delay: var(--delay, 0ms);
+}
+
+@keyframes refFadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #ova-embed * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (hover: none) {
+  #ova-embed .reference-card:hover, #ova-embed .filter-chip:hover { transform: none; }
+}
+
+/* ---------- Pie ---------- */
+#ova-embed .refs-footer {
+  background: #f0f4f1;
+  border-top: 1px solid var(--line);
+}
+
+#ova-embed .footer-line-strong {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-deep);
+}
+
+#ova-embed .footer-line { font-size: 0.65rem; color: var(--muted); }
+
+/* ---------- Impresión ---------- */
+@media print {
+  @page { margin: 1.2cm; }
+  .no-print { display: none !important; }
+  body { background: #fff !important; padding: 0 !important; margin: 0 !important; }
+  #ova-embed .refs-shell { max-width: 100% !important; width: 100% !important; margin: 0 !important; border: none !important; box-shadow: none !important; border-radius: 0 !important; }
+  #ova-embed .refs-grid { grid-template-columns: 1fr 1fr !important; }
+  #ova-embed .reference-card { box-shadow: none !important; border: 1px solid var(--line) !important; break-inside: avoid; transform: none !important; }
+  #ova-embed .refs-header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+</style>
+</head>
+<body class="p-4 md:p-8">
+
+<div id="ova-embed">
+  <div class="refs-shell max-w-6xl mx-auto">
+
+    <header class="refs-header p-8 relative overflow-hidden">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 relative z-10">
+        <div>
+          <div class="flex items-center gap-3 mb-2">
+            <div class="header-icon-badge">
+              <i class="fa-solid fa-book-bookmark"></i>
+            </div>
+            <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-white">Referencias bibliográficas</h1>
+          </div>
+          <p class="text-white/90 font-medium text-sm md:text-base">Gerencia del Talento Humano — Especialización en Gerencia del Talento Humano y Desarrollo Organizacional</p>
+          <p class="text-white/80 text-xs md:text-sm mt-1">Unidad 2 · Tema 4: Aplicación de indicadores de valor y sostenibilidad en procesos de talento humano</p>
+          <div class="flex flex-wrap gap-4 mt-4 text-[11px] uppercase tracking-wider font-semibold text-white/80">
+            <span class="flex items-center gap-1"><i class="fa-solid fa-graduation-cap text-sm"></i> Universidad de Córdoba</span>
+            <span class="flex items-center gap-1"><i class="fa-solid fa-map-pin text-sm"></i> Montería</span>
+          </div>
+        </div>
+        <div class="no-print flex gap-2">
+          <button onclick="window.print()" class="print-btn">
+            <i class="fa-solid fa-print"></i> Imprimir referencias
+          </button>
+        </div>
+      </div>
+      <div class="header-glow-warm"></div>
+      <div class="header-glow-green"></div>
+    </header>
+
+    <div class="intro-note px-8 py-5">
+      <p>
+        Estas son las <strong>4 referencias bibliográficas</strong> de la guía del Tema 4 de la Unidad 2.
+        Abordan la norma <strong>ISO 30414</strong> para reportes de capital humano, los <strong>estándares GRI</strong>
+        de sostenibilidad social, las tendencias globales de capital humano y la analítica de personas
+        (<strong>People Analytics</strong>). Cada tarjeta incluye un enlace de <strong>acceso gratuito</strong>
+        y su código QR para consultarla desde el celular.
+      </p>
+    </div>
+
+    <div class="px-8 pt-8">
+      <section class="filter-panel mb-8">
+        <label for="reference-search" class="filter-label mb-2 block">Buscar</label>
+        <input id="reference-search" type="search" placeholder="Escribe autor, título o palabra clave" class="search-input" autocomplete="off" />
+        <p class="filter-label mt-5 mb-2">Filtrar por tipo</p>
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar por tipo">
+          <button class="filter-chip is-active" type="button" data-type="" aria-pressed="true">
+            <i class="fa-solid fa-layer-group"></i> Todos
+          </button>
+          <button class="filter-chip" type="button" data-type="norma" aria-pressed="false">
+            <i class="fa-solid fa-certificate"></i> Normas y estándares
+          </button>
+          <button class="filter-chip" type="button" data-type="informe" aria-pressed="false">
+            <i class="fa-solid fa-chart-line"></i> Informes
+          </button>
+          <button class="filter-chip" type="button" data-type="articulo" aria-pressed="false">
+            <i class="fa-solid fa-file-lines"></i> Artículos
+          </button>
+        </div>
+      </section>
+
+      <section class="refs-grid pb-10" id="references-container" aria-live="polite"></section>
+    </div>
+
+    <footer class="refs-footer px-6 py-6">
+      <div class="flex flex-col md:flex-row justify-end items-center gap-4">
+        <div class="text-right">
+          <p class="footer-line-strong">Universidad de Córdoba</p>
+          <p class="footer-line">Especialización en Gerencia del Talento Humano y Desarrollo Organizacional · Gerencia del Talento Humano</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+  const rawItems = [
+    {
+      key: 'iso_30414_2025',
+      title: 'ISO 30414:2025 — Reportes y divulgación del capital humano',
+      type: 'norma',
+      accent: '',
+      citationHtml: 'International Organization for Standardization. (2025). <em>ISO 30414:2025. Human resource management — Requirements and recommendations for human capital reporting and disclosure</em>. ISO.',
+      note: 'La norma completa es de pago; el enlace lleva a la presentación gratuita de la edición 2025 publicada por el comité técnico ISO/TC 260.',
+      url: 'https://committee.iso.org/sites/tc260/home/news/content-left-area/news-and-updates/iso-30414-2025-strengthening-hum.html'
+    },
+    {
+      key: 'gri_standards',
+      title: 'GRI Standards: estándares universales y temáticos',
+      type: 'norma',
+      accent: 'info',
+      citationHtml: 'Global Reporting Initiative. (s. f.). <em>GRI Standards: Universal Standards and Topic Standards</em>. GRI.',
+      note: 'Descarga gratuita desde el sitio oficial.',
+      url: 'https://www.globalreporting.org/standards/'
+    },
+    {
+      key: 'deloitte_2025',
+      title: '2025 Global Human Capital Trends',
+      type: 'informe',
+      accent: 'aqua',
+      citationHtml: 'Deloitte. (2025). <em>2025 Global Human Capital Trends: Navigating complex tensions and choices in the worker-organization relationship</em>. Deloitte Insights.',
+      note: 'Acceso gratuito, en inglés.',
+      url: 'https://www.deloitte.com/us/en/insights/topics/talent/human-capital-trends/2025.html'
+    },
+    {
+      key: 'vargas_2025',
+      title: 'People Analytics en Recursos Humanos: evidencias, avances y desafíos desde una revisión sistemática (2015–2025)',
+      type: 'articulo',
+      accent: 'teal',
+      citationHtml: 'Vargas Vargas, G. (2025). People Analytics en Recursos Humanos: Evidencias, Avances y Desafíos desde una Revisión Sistemática (2015–2025). <em>Ciencia y Reflexión</em>.',
+      note: 'Artículo de acceso abierto.',
+      url: 'https://cienciayreflexion.org/index.php/Revista/article/view/499'
+    }
+  ];
+
+  function normalizeText(html) {
+    const tmp = document.createElement('div');
+    tmp.innerHTML = html;
+    return (tmp.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
+  }
+
+  const items = rawItems;
+
+  const elList = document.getElementById('references-container');
+  const searchInput = document.getElementById('reference-search');
+  const chips = Array.from(document.querySelectorAll('.filter-chip[data-type]'));
+
+  const state = { type: '', query: '' };
+
+  const typeMeta = {
+    norma: { label: 'Norma', pill: 'type-pill--norma' },
+    informe: { label: 'Informe', pill: 'type-pill--informe' },
+    articulo: { label: 'Artículo', pill: 'type-pill--articulo' }
+  };
+
+  function createCard(item, idx) {
+    const meta = typeMeta[item.type] || { label: 'Recurso', pill: 'type-pill--norma' };
+
+    const tmp = document.createElement('div');
+    tmp.innerHTML = item.citationHtml;
+    const em = tmp.querySelector('em');
+    const titleText = (item.title || (em && em.textContent ? em.textContent : '')).trim();
+    const citationText = (tmp.textContent || '').replace(/\s+/g, ' ').trim();
+
+    const article = document.createElement('article');
+    const accentClass = item.accent ? ` reference-card--${item.accent}` : '';
+    article.className = `reference-card fade-in${accentClass}`;
+    article.dataset.type = item.type;
+    article.style.setProperty('--delay', `${idx * 45}ms`);
+
+    const refNum = String(rawItems.indexOf(item) + 1).padStart(2, '0');
+
+    article.innerHTML = `
+      <div class="flex items-start justify-between gap-2">
+        <div class="flex-1 min-w-0">
+          <p class="ref-eyebrow">Referencia ${refNum}</p>
+          <h3 class="ref-title">${titleText || ''}</h3>
+        </div>
+        <span class="type-pill ${meta.pill}">${meta.label}</span>
+      </div>
+      <p class="ref-citation">${citationText}${item.note ? `<span class="ref-note">${item.note}</span>` : ''}</p>
+      <div class="ref-actions">
+        ${item.url ? `
+        <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="ref-link">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver fuente
+        </a>
+        <div class="qr-box">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&color=3d6a3a&data=${encodeURIComponent(item.url)}" alt="Código QR para acceder a la fuente" />
+        </div>` : `
+        <span class="ref-link" style="color: var(--muted);"><i class="fa-solid fa-building-columns"></i> Consultar en biblioteca</span>`}
+      </div>
+    `;
+
+    return article;
+  }
+
+  function render(list) {
+    elList.innerHTML = '';
+
+    if (!list.length) {
+      const empty = document.createElement('div');
+      empty.className = 'empty-state';
+      empty.textContent = 'No hay referencias para mostrar con los filtros seleccionados.';
+      elList.appendChild(empty);
+      return;
+    }
+
+    list.forEach((item, idx) => elList.appendChild(createCard(item, idx)));
+  }
+
+  function applyFilters() {
+    const type = state.type;
+    const query = (state.query || '').trim().toLowerCase();
+    const filtered = items.filter((it) => {
+      if (type && it.type !== type) return false;
+      if (query) {
+        const haystack = normalizeText(it.citationHtml + ' ' + (it.title || ''));
+        if (!haystack.includes(query)) return false;
+      }
+      return true;
+    });
+    render(filtered);
+  }
+
+  chips.forEach((chip) => {
+    chip.addEventListener('click', () => {
+      const t = chip.getAttribute('data-type') || '';
+      state.type = t;
+      chips.forEach(c => {
+        const active = c === chip;
+        c.classList.toggle('is-active', active);
+        c.setAttribute('aria-pressed', String(active));
+      });
+      applyFilters();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', () => {
+      state.query = searchInput.value || '';
+      applyFilters();
+    });
+  }
+
+  applyFilters();
+</script>
+
+</body>
+</html>

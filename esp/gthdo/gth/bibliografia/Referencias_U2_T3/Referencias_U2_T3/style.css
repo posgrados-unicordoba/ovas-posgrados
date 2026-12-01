@@ -1,0 +1,353 @@
+
+#ova-embed {
+  /* Colorimetría del OVA Unidad 2 · Tema 3 */
+  --heading: #569151;
+  --accent: #569151;
+  --accent-deep: #3d6a3a;
+  --accent-soft: #16BAAF;
+  --teal: #17a2b8;
+  --teal-deep: #0c7b8a;
+  --blue-soft: #D8EBF8;
+  --bg: #e8f0e9;
+  --surface-soft: #f1f3f5;
+  --line: #dee2e6;
+  --ink: #374151;
+  --muted: #6c757d;
+
+  font-family: 'Poppins', sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(86, 145, 81, 0.12), transparent 34%),
+    linear-gradient(135deg, #e8f0e9 0%, #f0f4f1 48%, #e8f0e9 100%);
+  min-height: 100vh;
+}
+
+#ova-embed h1, #ova-embed h2, #ova-embed h3 {
+  font-family: 'Poppins', sans-serif;
+}
+
+#ova-embed .refs-shell {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(61, 106, 58, 0.14);
+  border: 1px solid rgba(86, 145, 81, 0.25);
+}
+
+/* ---------- Header (mismo patrón que la Rúbrica) ---------- */
+#ova-embed .refs-header {
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-deep) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+#ova-embed .header-icon-badge {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+#ova-embed .header-glow-aqua {
+  position: absolute;
+  top: -6rem;
+  left: -6rem;
+  width: 18rem;
+  height: 18rem;
+  background: var(--accent-soft);
+  opacity: 0.22;
+  border-radius: 9999px;
+  filter: blur(60px);
+}
+
+#ova-embed .header-glow-green {
+  position: absolute;
+  bottom: -8rem;
+  right: -6rem;
+  width: 20rem;
+  height: 20rem;
+  background: #ffffff;
+  opacity: 0.12;
+  border-radius: 9999px;
+  filter: blur(70px);
+}
+
+#ova-embed .print-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--blue-soft);
+  color: var(--teal-deep);
+  padding: 0.65rem 1.25rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+  border: 1px solid var(--teal);
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+#ova-embed .print-btn:hover { background: #ffffff; }
+#ova-embed .print-btn:active { transform: scale(0.96); }
+
+/* ---------- Info strip + intro (mismo patrón que la Rúbrica) ---------- */
+#ova-embed .intro-note {
+  border-bottom: 1px solid rgba(86, 145, 81, 0.2);
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  background: #f0f4f1;
+}
+
+#ova-embed .intro-note strong { color: var(--heading); }
+
+/* ---------- Panel de filtros ---------- */
+#ova-embed .filter-panel {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+#ova-embed .filter-label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+}
+
+#ova-embed .search-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.92rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#ova-embed .search-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(86, 145, 81, 0.18);
+}
+
+#ova-embed .filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1.5px solid var(--line);
+  background: #ffffff;
+  color: #495057;
+  font-family: inherit;
+  min-height: 44px;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+#ova-embed .filter-chip:hover {
+  border-color: var(--teal);
+  background: var(--blue-soft);
+  color: var(--teal-deep);
+  transform: translateY(-1px);
+}
+
+#ova-embed .filter-chip.is-active {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+/* ---------- Tarjetas de referencia ---------- */
+#ova-embed .refs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: 1.1rem;
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+}
+
+#ova-embed .reference-card {
+  position: relative;
+  min-width: 0;
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--accent);
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s cubic-bezier(0.3, 0.7, 0.4, 1), box-shadow 0.3s ease;
+}
+
+#ova-embed .reference-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(23, 162, 184, 0.25), 0 0 0 1px rgba(23, 162, 184, 0.35);
+}
+
+#ova-embed .reference-card--teal { border-left-color: var(--teal); }
+#ova-embed .reference-card--aqua { border-left-color: var(--accent-soft); }
+
+#ova-embed .ref-eyebrow {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+#ova-embed .ref-title {
+  margin-top: 0.4rem;
+  overflow-wrap: anywhere;
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--heading);
+  line-height: 1.32;
+}
+
+#ova-embed .ref-citation {
+  margin-top: 0.6rem;
+  font-size: 0.86rem;
+  color: var(--ink);
+  line-height: 1.55;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+#ova-embed .type-pill {
+  flex-shrink: 0;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+}
+
+#ova-embed .type-pill--articulo { background: var(--blue-soft); color: var(--teal-deep); }
+#ova-embed .type-pill--norma { background: rgba(86, 145, 81, 0.14); color: var(--accent-deep); }
+
+#ova-embed .ref-actions {
+  margin-top: 1.1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+#ova-embed .ref-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #ffffff;
+  background: var(--accent);
+  padding: 0.6rem 1rem;
+  min-height: 44px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: background 0.25s ease;
+}
+
+#ova-embed .ref-link:hover { background: var(--accent-deep); }
+
+#ova-embed .qr-box {
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  overflow: hidden;
+}
+
+#ova-embed .qr-box img { width: 100%; height: 100%; }
+
+#ova-embed .empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px dashed var(--line);
+  background: #ffffff;
+  color: var(--muted);
+}
+
+#ova-embed .fade-in {
+  animation: refFadeIn 0.5s cubic-bezier(0.3, 0.7, 0.4, 1) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+@keyframes refFadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #ova-embed * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Footer (mismo patrón que la Rúbrica) ---------- */
+#ova-embed .refs-footer {
+  background: #f0f4f1;
+  border-top: 1px solid rgba(86, 145, 81, 0.2);
+}
+
+#ova-embed .footer-line-strong {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-deep);
+}
+
+#ova-embed .footer-line { font-size: 0.65rem; color: var(--muted); }
+
+/* ---------- Celular: sin QR, tarjetas en una columna ---------- */
+@media (max-width: 640px) {
+  #ova-embed .qr-box { display: none; }
+  #ova-embed .refs-grid { grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; }
+  #ova-embed .reference-card { padding: 18px; }
+}
+
+/* ---------- Impresión ---------- */
+@media print {
+  @page { margin: 1.2cm; }
+  .no-print { display: none !important; }
+  body { background: #fff !important; padding: 0 !important; margin: 0 !important; }
+  #ova-embed .refs-shell { max-width: 100% !important; width: 100% !important; margin: 0 !important; border: none !important; box-shadow: none !important; border-radius: 0 !important; }
+  #ova-embed .refs-grid { grid-template-columns: 1fr 1fr !important; }
+  #ova-embed .reference-card { box-shadow: none !important; border: 1px solid rgba(86, 145, 81, 0.3) !important; break-inside: avoid; }
+  #ova-embed .qr-box { display: flex !important; }
+  #ova-embed .refs-header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

@@ -1,0 +1,247 @@
+        html { scroll-behavior: smooth; }
+        #ova-embed {
+            --bg: #e8f0e9;
+            --surface: #ffffff;
+            --surface-soft: #f1f3f5;
+            --text: #374151;
+            --heading: #569151;
+            --line: #dee2e6;
+            --accent: #569151;
+            --accent-deep: #3d6a3a;
+            --accent-soft: #16BAAF;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            font-family: 'Poppins', sans-serif;
+            width: 100%;
+            min-height: 100vh;
+            color: var(--text);
+            background:
+                radial-gradient(circle at top left, rgba(86, 145, 81, 0.12), transparent 34%),
+                linear-gradient(135deg, #e8f0e9 0%, #f0f4f1 48%, #e8f0e9 100%);
+        }
+        #ova-embed *, #ova-embed *::before, #ova-embed *::after { box-sizing: border-box; }
+        #ova-embed .content-pane { opacity: 0; transform: translateY(12px); pointer-events: none; position: absolute; left: 0; right: 0; top: 0; visibility: hidden; width: 100%; z-index: 0; transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s linear 0.35s; }
+        #ova-embed .content-pane.active { opacity: 1; transform: translateY(0); pointer-events: auto; position: relative; visibility: visible; z-index: 1; transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s; }
+        #ova-embed .sidebar { width: 280px; background: #f0f4f1; box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05); border-right: 1px solid var(--line); flex-shrink: 0; display: flex; flex-direction: column; padding: 20px 0; }
+        #ova-embed .brand-shell { padding: 0 20px 20px; }
+        #ova-embed .logo-orb { width: 120px; height: 120px; margin: 0 auto 16px; background: var(--surface-soft); border-radius: 50%; border: 2px solid #dee2e6; display: flex; align-items: center; justify-content: center; padding: 10px; overflow: hidden; }
+        #ova-embed .logo-orb img { width: 100%; height: 100%; object-fit: contain; }
+        #ova-embed .brand-copy { text-align: center; }
+        #ova-embed .brand-copy h1 { margin: 0; font-weight: 700; color: var(--heading); font-size: 1.1rem; line-height: 1.4; }
+        #ova-embed .eyebrow { margin: 0 0 8px; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; color: #6c757d; }
+        #ova-embed .sidebar-nav { margin-top: 12px; padding-bottom: 20px; }
+        #ova-embed .sidebar-link { width: 100%; display: flex; align-items: center; gap: 12px; padding: 12px 20px; border-left: 4px solid transparent; color: #495057; font-weight: 500; text-decoration: none; transition: all 0.25s ease; }
+        #ova-embed .sidebar-link:hover, #ova-embed .sidebar-link.active { background: rgba(13, 110, 253, 0.08); color: var(--accent); border-left-color: var(--accent); }
+        #ova-embed .layout { display: flex; min-height: 100vh; }
+        #ova-embed .main { flex: 1; min-width: 0; padding: 32px; }
+        #ova-embed .content-stage { position: relative; max-width: 1200px; margin: 0 auto; }
+        #ova-embed .hero { background: linear-gradient(135deg, var(--heading) 0%, var(--accent-deep) 100%); color: white; border-radius: 16px; padding: 40px; box-shadow: var(--shadow); position: relative; overflow: hidden; }
+        #ova-embed .hero::before { content: ''; position: absolute; top: -50%; right: -50%; width: 100%; height: 100%; background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%); border-radius: 50%; }
+        #ova-embed .hero::after { content: ''; position: absolute; bottom: -30%; left: -30%; width: 80%; height: 80%; background: radial-gradient(circle, rgba(22, 186, 175, 0.15) 0%, transparent 70%); border-radius: 50%; }
+        #ova-embed .section-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); padding: 32px; transition: all 0.3s ease; }
+        #ova-embed .section-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(23, 162, 184, 0.25), 0 0 0 1px rgba(23, 162, 184, 0.35); border-left-color: #0c7b8a !important; }
+        #ova-embed .section-card.no-hover { transition: none; }
+        #ova-embed .section-card.no-hover:hover { transform: none; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); border-color: var(--line) !important; }
+        #ova-embed .mini-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05); transition: all 0.3s ease; position: relative; overflow: hidden; }
+        #ova-embed .mini-card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(23, 162, 184, 0.25); border-color: #17a2b8; }
+        #ova-embed .btn-main { background: var(--accent); color: white; font-weight: 600; border-radius: 8px; padding: 12px 24px; border: none; cursor: pointer; transition: background 0.25s ease; }
+        #ova-embed .btn-main:hover { background: var(--accent-deep); }
+        #ova-embed .btn-soft { background: var(--surface); color: #495057; font-weight: 600; border-radius: 8px; padding: 12px 24px; border: 1px solid var(--line); cursor: pointer; transition: all 0.2s ease; }
+        #ova-embed .btn-soft:hover { background: #e9ecef; border-color: #adb5bd; }
+        #ova-embed .bib-link { background: var(--surface-soft); color: var(--heading); border: 1px solid var(--line); font-weight: 700; font-size: 0.75rem; border-radius: 8px; padding: 6px 12px; display: inline-flex; align-items: center; gap: 6px; text-decoration: none; transition: all 0.25s ease; }
+        #ova-embed .bib-link:hover { background: #D8EBF8; color: #0c7b8a; border-color: #17a2b8; box-shadow: 0 4px 12px rgba(23, 162, 184, 0.25); }
+        #ova-embed .consultant-route { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-top: 24px; padding: 22px; overflow: hidden; }
+        #ova-embed .consultant-route::before { content: ""; position: absolute; left: 8%; right: 8%; top: 76px; height: 3px; background: linear-gradient(90deg, transparent, #17a2b8, #0c7b8a, #17a2b8, transparent); opacity: 0.6; }
+        #ova-embed .route-stop { position: relative; z-index: 1; text-align: center; }
+        #ova-embed .route-node { width: 58px; height: 58px; margin: 0 auto 12px; border-radius: 999px; background: var(--surface); border: 2px solid #17a2b8; box-shadow: 0 8px 18px rgba(23,162,184,0.2); display: flex; align-items: center; justify-content: center; color: #0c7b8a; font-size: 1.25rem; }
+        #ova-embed .route-stop h4 { margin: 0; color: #0c7b8a; font-weight: 700; font-size: 0.98rem; }
+        #ova-embed .route-stop p { margin: 8px 0 0; color: #495057; font-size: 0.84rem; line-height: 1.45; }
+        #ova-embed textarea, #ova-embed input, #ova-embed select, #ova-embed button { font-family: inherit; }
+        #ova-embed .quiz-option { display: block; width: 100%; text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 14px; padding: 12px 14px; cursor: pointer; font-weight: 600; color: var(--text); transition: all 0.25s ease; }
+        #ova-embed .quiz-option:hover { background: #D8EBF8; border-color: #17a2b8; }
+        #ova-embed .quiz-option.selected { border-color: #17a2b8; background: #D8EBF8; color: #0c7b8a; }
+        #ova-embed .mobile-header { display: none; }
+        #ova-embed .flip-card { perspective: 1000px; height: 200px; cursor: pointer; }
+        #ova-embed .flip-card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.6s ease; transform-style: preserve-3d; }
+        #ova-embed .flip-card:hover .flip-card-inner,
+        #ova-embed .flip-card.flipped .flip-card-inner { transform: rotateY(180deg); }
+        #ova-embed .flip-card-front, #ova-embed .flip-card-back { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; border-radius: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; text-align: center; }
+        #ova-embed .flip-card-front { background: linear-gradient(135deg, #D8EBF8 0%, #b8d4e8 100%); color: #374151; box-shadow: 0 4px 16px rgba(216,235,248,0.4); }
+        #ova-embed .flip-card-back { background: var(--surface); border: 2px solid #D8EBF8; color: var(--text); transform: rotateY(180deg); }
+        @media (max-width: 900px) {
+            #ova-embed .layout { display: block; }
+            #ova-embed .sidebar { display: none; }
+            #ova-embed .mobile-header { display: block; padding: 18px; background: var(--surface); box-shadow: 0 2px 14px rgba(0, 0, 0, 0.05); }
+            #ova-embed .main { padding: 18px; }
+            #ova-embed .hero { padding: 24px; }
+            #ova-embed .consultant-route { grid-template-columns: 1fr; }
+            #ova-embed .consultant-route::before { left: 50%; right: auto; top: 24px; bottom: 24px; width: 3px; height: auto; background: linear-gradient(180deg, transparent, var(--accent), var(--accent-deep), var(--accent), transparent); }
+        }
+
+/* ===== Ajustes generales (móvil, Moodle y accesibilidad) ===== */
+        #ova-embed .btn-main, #ova-embed .btn-soft { min-height: 44px; }
+        #ova-embed .btn-main:disabled, #ova-embed .btn-soft:disabled { opacity: 0.45; cursor: not-allowed; }
+        #ova-embed .btn-main:disabled:hover { background: var(--accent); }
+        #ova-embed .notice-box { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: 10px; background: #fff8e6; border: 1px solid #f5d48a; color: #7a5200; font-size: 0.85rem; font-weight: 600; line-height: 1.45; }
+        #ova-embed .notice-box i { margin-top: 3px; }
+        /* Evita espacio en blanco: las secciones ocultas no aportan altura (útil dentro de Moodle) */
+        #ova-embed .content-pane:not(.active) { height: 0; overflow: hidden; }
+
+/* ===== Tema 4 — Contenido: categorías ISO 30414 y KPI frente a KVI ===== */
+        #ova-embed .cat-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+        #ova-embed .cat-chip { display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 10px; background: var(--surface-soft); border: 1px solid var(--line); font-weight: 600; font-size: 0.85rem; color: var(--text); line-height: 1.3; }
+        #ova-embed .cat-chip i { flex-shrink: 0; width: 34px; height: 34px; border-radius: 999px; display: flex; align-items: center; justify-content: center; background: var(--surface); border: 2px solid #17a2b8; color: #0c7b8a; font-size: 0.9rem; }
+        #ova-embed .vs-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+        #ova-embed .vs-card { padding: 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); }
+        #ova-embed .vs-card.kpi { border-top: 5px solid #6c757d; }
+        #ova-embed .vs-card.kvi { border-top: 5px solid var(--accent); background: #f1f8f0; }
+        #ova-embed .vs-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; color: #fff; }
+        #ova-embed .vs-card.kpi .vs-tag { background: #6c757d; }
+        #ova-embed .vs-card.kvi .vs-tag { background: var(--accent); }
+        #ova-embed .vs-q { margin: 10px 0 4px; font-weight: 700; color: var(--text); font-size: 0.95rem; }
+        #ova-embed .vs-ex { margin: 8px 0 0; padding: 10px 12px; border-radius: 8px; background: var(--surface-soft); font-size: 0.8rem; line-height: 1.45; }
+
+/* ===== Tema 4 — Actividad: caza de errores en el informe ===== */
+        #ova-embed .report-sheet { border-radius: 14px; border: 1px solid var(--line); background: var(--surface); box-shadow: 0 2px 8px rgba(0,0,0,0.05); overflow: hidden; transition: all 0.3s ease; }
+        #ova-embed .report-sheet:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(23, 162, 184, 0.25), 0 0 0 1px rgba(23, 162, 184, 0.35); border-color: #17a2b8; }
+        #ova-embed .report-head { padding: 16px 18px; background: linear-gradient(135deg, var(--heading) 0%, var(--accent-deep) 100%); color: #fff; }
+        #ova-embed .report-head h3 { margin: 0; font-size: 1.05rem; font-weight: 700; line-height: 1.35; }
+        #ova-embed .report-head p { margin: 6px 0 0; font-size: 0.85rem; opacity: 0.95; }
+        #ova-embed .report-list { list-style: none; margin: 0; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+        #ova-embed .phrase-row { display: flex; align-items: flex-start; gap: 12px; width: 100%; text-align: left; padding: 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--surface); cursor: pointer; color: var(--text); transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease; -webkit-tap-highlight-color: transparent; }
+        @media (hover: hover) { #ova-embed .phrase-item:not(.reviewed) .phrase-row:not(.marked):hover { border-color: #17a2b8; } }
+        #ova-embed .phrase-row:focus-visible { outline: 3px solid rgba(23,162,184,0.45); outline-offset: 2px; }
+        #ova-embed .phrase-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 999px; background: var(--surface-soft); color: var(--heading); font-weight: 700; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); }
+        #ova-embed .phrase-body { flex: 1; min-width: 0; }
+        #ova-embed .phrase-cat { display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #6c757d; }
+        #ova-embed .phrase-text { display: block; margin-top: 2px; font-size: 0.92rem; line-height: 1.5; overflow-wrap: anywhere; }
+        #ova-embed .mark-pill { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 6px 12px; border-radius: 999px; border: 1.5px dashed #adb5bd; color: #6c757d; font-size: 0.75rem; font-weight: 700; white-space: nowrap; background: var(--surface); }
+        #ova-embed .phrase-row.marked { border-color: #d97706; background: #fff8e6; box-shadow: 0 4px 12px rgba(217,119,6,0.15); }
+        #ova-embed .phrase-row.marked .mark-pill { border: 1.5px solid #d97706; background: #d97706; color: #fff; }
+        #ova-embed .phrase-row.marked .phrase-num { background: #d97706; border-color: #d97706; color: #fff; }
+
+        /* Estados después de "Revisar informe" (color + ícono + texto, nunca solo color) */
+        #ova-embed .phrase-item.reviewed .phrase-row { border-bottom-left-radius: 0; border-bottom-right-radius: 0; background: var(--surface); box-shadow: none; }
+        #ova-embed .phrase-result { display: none; padding: 10px 14px 12px 58px; border: 2px solid var(--line); border-top: none; border-radius: 0 0 12px 12px; font-size: 0.82rem; line-height: 1.5; overflow-wrap: anywhere; }
+        #ova-embed .phrase-item.reviewed .phrase-result { display: block; }
+        #ova-embed .state-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 10px; border-radius: 999px; color: #fff; margin-bottom: 4px; }
+        #ova-embed .st-hit .phrase-row, #ova-embed .st-hit .phrase-result { border-color: var(--accent); }
+        #ova-embed .st-hit .phrase-result { background: #f1f8f0; }
+        #ova-embed .st-hit .state-badge { background: var(--accent-deep); }
+        #ova-embed .st-miss .phrase-row, #ova-embed .st-miss .phrase-result { border-color: #d97706; }
+        #ova-embed .st-miss .phrase-result { background: #fff8e6; }
+        #ova-embed .st-miss .state-badge { background: #b45309; }
+        #ova-embed .st-false .phrase-row, #ova-embed .st-false .phrase-result { border-color: #dc2626; }
+        #ova-embed .st-false .phrase-result { background: #fef2f2; }
+        #ova-embed .st-false .state-badge { background: #b91c1c; }
+        #ova-embed .st-ok .phrase-row, #ova-embed .st-ok .phrase-result { border-color: #cbd5e1; }
+        #ova-embed .st-ok .phrase-result { background: var(--surface-soft); }
+        #ova-embed .st-ok .state-badge { background: #64748b; }
+
+        /* Barra de acción fija abajo: contador + Revisar */
+        #ova-embed .hunt-bar { position: sticky; bottom: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; padding: 10px 12px; border-radius: 12px; background: #ffffff; border: 1px solid var(--accent); box-shadow: 0 -6px 18px rgba(0,0,0,0.08); }
+        #ova-embed .hunt-count { margin: 0; font-size: 0.9rem; font-weight: 700; color: var(--heading); }
+        #ova-embed .hunt-count small { display: block; font-size: 0.7rem; font-weight: 500; color: #6c757d; }
+        #ova-embed .hunt-msg { font-size: 0.82rem; font-weight: 600; line-height: 1.45; margin-top: 8px; color: #b45309; }
+        #ova-embed .hunt-msg:empty { display: none; }
+
+        /* Resumen y clasificación */
+        #ova-embed .score-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+        #ova-embed .score-tile { padding: 12px 8px; border-radius: 10px; background: var(--surface-soft); border: 1px solid var(--line); text-align: center; }
+        #ova-embed .score-label { margin: 0; font-size: 0.68rem; text-transform: uppercase; font-weight: 600; color: #6c757d; letter-spacing: 0.03em; line-height: 1.3; }
+        #ova-embed .score-value { margin: 4px 0 0; font-size: 1.4rem; font-weight: 800; line-height: 1.1; }
+        #ova-embed .class-banner { margin-top: 12px; padding: 12px 14px; border-radius: 10px; font-size: 0.88rem; line-height: 1.5; border: 1px solid var(--line); overflow-wrap: anywhere; }
+        #ova-embed .class-banner strong { display: block; margin-bottom: 2px; }
+        #ova-embed .class-banner.full { background: #f1f8f0; border-color: var(--accent); color: var(--accent-deep); }
+        #ova-embed .class-banner.good { background: #eef6ff; border-color: #bcd8f5; color: #1e3a5f; }
+        #ova-embed .class-banner.low { background: #fff8e6; border-color: #f5d48a; color: #7a5200; }
+
+        /* Panel "Corrige el informe" */
+        #ova-embed .fix-choice { display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left; padding: 12px; border-radius: 10px; border: 2px solid var(--line); background: var(--surface); cursor: pointer; color: var(--text); font-size: 0.85rem; line-height: 1.45; }
+        #ova-embed .fix-choice .box { flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px; border: 2px solid #adb5bd; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 0.75rem; margin-top: 1px; }
+        #ova-embed .fix-choice.on { border-color: var(--accent); background: #f1f8f0; }
+        #ova-embed .fix-choice.on .box { background: var(--accent); border-color: var(--accent); }
+        #ova-embed .fix-choice:disabled { opacity: 0.5; cursor: not-allowed; }
+        #ova-embed .fix-card { padding: 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface-soft); }
+        #ova-embed .fix-orig { margin: 0 0 8px; font-size: 0.82rem; line-height: 1.45; color: #6c757d; overflow-wrap: anywhere; }
+        #ova-embed .fix-card.sent label, #ova-embed .fix-card.sent textarea, #ova-embed .fix-card.sent .counter-bar, #ova-embed .fix-card.sent .counter-row { display: none; }
+        #ova-embed .fix-card textarea { display: block; width: 100%; max-width: 100%; resize: vertical; border: 1px solid #ced4da; border-radius: 10px; padding: 10px 12px; font-size: 0.9rem; background: var(--surface); color: var(--text); overflow-wrap: anywhere; }
+        #ova-embed .fix-card textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(86,145,81,0.2); }
+        #ova-embed .counter-bar { height: 4px; background: #e5e7eb; border-radius: 999px; overflow: hidden; margin-top: 4px; }
+        #ova-embed .counter-fill { height: 100%; width: 0; background: #d97706; transition: width 0.2s ease, background 0.2s ease; }
+        #ova-embed .counter-fill.ok { background: var(--accent); }
+        #ova-embed .counter-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; margin-top: 4px; font-size: 0.75rem; color: #6c757d; }
+        #ova-embed .compare-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
+        #ova-embed .compare-box { padding: 10px 12px; border-radius: 10px; font-size: 0.85rem; line-height: 1.5; overflow-wrap: anywhere; }
+        #ova-embed .compare-box h5 { margin: 0 0 4px; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+        #ova-embed .compare-box.mine { background: var(--surface); border: 1px solid var(--line); }
+        #ova-embed .compare-box.model { background: #eef6ff; border: 1px solid #bcd8f5; color: #1e3a5f; }
+
+        /* Exportar */
+        #ova-embed .export-panel { margin-top: 16px; padding: 16px; border-radius: 14px; background: #f1f8f0; border: 2px solid var(--accent); }
+        #ova-embed .export-title { margin: 0; font-weight: 700; font-size: 0.95rem; color: var(--accent-deep); }
+        #ova-embed .export-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+        #ova-embed .export-btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 12px; border-radius: 12px; font-weight: 700; font-size: 0.95rem; cursor: pointer; background: #fff; transition: all 0.2s ease; }
+        #ova-embed .export-btn i { font-size: 1.4rem; }
+        #ova-embed .export-btn.word { border: 2px solid #2563eb; color: #1d4ed8; }
+        #ova-embed .export-btn.word:hover { background: #2563eb; color: #fff; }
+        #ova-embed .export-btn.pdf { border: 2px solid #dc2626; color: #b91c1c; }
+        #ova-embed .export-btn.pdf:hover { background: #dc2626; color: #fff; }
+
+/* ===== Tema 4 — Ruta: etiqueta de parada ===== */
+        #ova-embed .route-step { display: inline-block; margin-bottom: 6px; padding: 2px 10px; border-radius: 999px; background: #D8EBF8; color: #0c7b8a; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+
+/* ===== Tema 4 — Contenido por pasos ===== */
+        #ova-embed .cstep-nav { padding: 14px 16px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        #ova-embed .cstep-label { margin: 0 0 10px; font-size: 0.85rem; font-weight: 700; color: var(--heading); text-align: center; }
+        #ova-embed .cstep-dots { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); position: relative; }
+        #ova-embed .cstep-dots::before { content: ""; position: absolute; top: 50%; left: 10%; right: 10%; height: 2px; background: var(--line); transform: translateY(-50%); }
+        #ova-embed .cstep-dots li { display: flex; justify-content: center; position: relative; z-index: 1; }
+        #ova-embed .cstep-dot { width: 40px; height: 40px; border-radius: 999px; border: 2px solid var(--line); background: var(--surface); color: #6c757d; font-weight: 700; font-size: 0.9rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.25s ease; }
+        #ova-embed .cstep-dot:hover { border-color: #17a2b8; color: #0c7b8a; }
+        #ova-embed .cstep-dot.done { background: var(--accent); border-color: var(--accent); color: #fff; }
+        #ova-embed .cstep-dot.current { border-color: #17a2b8; background: #D8EBF8; color: #0c7b8a; box-shadow: 0 0 0 4px rgba(23,162,184,0.18); }
+        #ova-embed .content-step { display: none; }
+        #ova-embed .content-step.active { display: block; animation: cstepIn 0.35s ease; }
+        @keyframes cstepIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+        #ova-embed .cstep-actions { display: flex; justify-content: space-between; gap: 12px; margin-top: 20px; }
+        #ova-embed .cstep-end { margin: 12px 0 0; padding: 12px 14px; border-radius: 10px; background: #f1f8f0; border: 1px solid var(--accent); color: var(--accent-deep); font-size: 0.85rem; font-weight: 600; }
+
+/* ===== Tema 4 — Efecto de movimiento y color azul ===== */
+        #ova-embed .quote-card { transition: all 0.3s ease; }
+        #ova-embed .quote-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(23, 162, 184, 0.35), 0 0 0 2px rgba(23, 162, 184, 0.55); }
+        #ova-embed .cat-chip, #ova-embed .vs-card { transition: all 0.25s ease; }
+        #ova-embed .cat-chip:hover, #ova-embed .vs-card:hover { transform: translateY(-3px); border-color: #17a2b8; background: #D8EBF8; box-shadow: 0 6px 16px rgba(23, 162, 184, 0.22); }
+        #ova-embed #contenido .accordion-btn { transition: background 0.25s ease, color 0.25s ease; }
+        #ova-embed #contenido .accordion-btn:hover { background: #D8EBF8 !important; color: #0c7b8a !important; }
+
+/* ===== Tema 4 — Adaptación a pantallas pequeñas y táctiles ===== */
+        @media (max-width: 900px) {
+            #ova-embed .section-card { padding: 18px; }
+            #ova-embed .route-stop { display: flex; flex-direction: column; align-items: center; }
+            #ova-embed .route-stop h4, #ova-embed .route-stop p { position: relative; display: inline-block; background: var(--surface); padding: 2px 8px; border-radius: 6px; }
+            #ova-embed .route-stop p { margin-top: 4px; }
+            #ova-embed .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 560px) {
+            #ova-embed .main { padding: 12px; }
+            #ova-embed .hero { padding: 20px; }
+            #ova-embed .vs-grid, #ova-embed .compare-grid { grid-template-columns: 1fr; }
+            #ova-embed .report-list { padding: 8px; }
+            #ova-embed .phrase-row { flex-wrap: wrap; padding: 12px; gap: 10px; }
+            #ova-embed .phrase-body { flex-basis: calc(100% - 44px); }
+            #ova-embed .mark-pill { margin-left: 42px; }
+            #ova-embed .phrase-result { padding-left: 14px; }
+            #ova-embed .hunt-bar .btn-main { padding: 10px 16px; }
+            #ova-embed .score-value { font-size: 1.2rem; }
+            #ova-embed .cstep-dot { width: 34px; height: 34px; font-size: 0.8rem; }
+            #ova-embed .cstep-actions > button { flex: 1 1 0; padding: 12px 10px; }
+        }
+        @media (max-width: 380px) {
+            #ova-embed .export-grid, #ova-embed .cat-grid { grid-template-columns: 1fr; }
+        }
+        @media (hover: none) {
+            #ova-embed .section-card:hover, #ova-embed .mini-card:hover, #ova-embed .report-sheet:hover,
+            #ova-embed .quote-card:hover, #ova-embed .cat-chip:hover, #ova-embed .vs-card:hover { transform: none; }
+            #ova-embed .flip-card:hover .flip-card-inner { transform: none; }
+            #ova-embed .flip-card.flipped .flip-card-inner { transform: rotateY(180deg); }
+        }

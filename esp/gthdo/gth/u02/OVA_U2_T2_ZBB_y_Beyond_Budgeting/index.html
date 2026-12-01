@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 2: Metodologías para la planeación y control de presupuestos estratégicos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            important: '#ova-embed',
+            corePlugins: { preflight: false }
+        };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="ova-embed">
+    <div class="mobile-header">
+        <div class="flex items-center gap-4">
+            <div class="logo-orb" style="width:82px;height:82px;margin:0;"><img src="assets/img/logo-circular.png" alt="CINTIA - Centro de Innovación en TIC para Apoyo a la Academia"></div>
+            <div>
+                <p class="eyebrow">Especialización en Gerencia del Talento Humano y Desarrollo Organizacional</p>
+                <h1 class="text-green-800 font-extrabold text-lg m-0">Gerencia del Talento Humano</h1>
+            </div>
+        </div>
+        <label for="mobile-nav" class="sr-only">Ir a la sección</label>
+        <select id="mobile-nav" class="mt-4 w-full rounded-xl border border-slate-300 bg-white p-3 font-semibold text-slate-700">
+            <option value="introduccion">Introducción</option>
+            <option value="objetivos">Objetivos</option>
+            <option value="contenido">Contenido</option>
+            <option value="actividad">Actividad</option>
+            <option value="evaluacion">Autoevaluación</option>
+            <option value="recursos">Recursos</option>
+            <option value="bibliografia">Bibliografía</option>
+        </select>
+    </div>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand-shell">
+                <div class="logo-orb"><img src="assets/img/logo-circular.png" alt="CINTIA - Centro de Innovación en TIC para Apoyo a la Academia"></div>
+                <div class="brand-copy">
+                    <p class="eyebrow">Especialización en Gerencia del Talento Humano y Desarrollo Organizacional</p>
+                    <h1>Gerencia del Talento Humano</h1>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="sidebar-link active" data-target="introduccion"><i class="fa-solid fa-route"></i> Introducción</a>
+                <a href="#" class="sidebar-link" data-target="objetivos"><i class="fa-solid fa-bullseye"></i> Objetivos</a>
+                <a href="#" class="sidebar-link" data-target="contenido"><i class="fa-solid fa-sitemap"></i> Contenido</a>
+                <a href="#" class="sidebar-link" data-target="actividad"><i class="fa-solid fa-calculator"></i> Actividad</a>
+                <a href="#" class="sidebar-link" data-target="evaluacion"><i class="fa-solid fa-clipboard-check"></i> Autoevaluación</a>
+                <a href="#" class="sidebar-link" data-target="recursos"><i class="fa-solid fa-box-open"></i> Recursos</a>
+                <a href="#" class="sidebar-link" data-target="bibliografia"><i class="fa-solid fa-book-open"></i> Bibliografía</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+            <div class="content-stage">
+
+                <!-- ============ INTRODUCCIÓN ============ -->
+                <section id="introduccion" class="content-pane active">
+                    <div class="hero">
+                        <p class="text-sm font-bold uppercase tracking-widest opacity-90"><i class="fa-solid fa-seedling mr-2"></i>Unidad 2 - Tema 2</p>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight mt-3 mb-4">Metodologías para la planeación y control de presupuestos estratégicos</h2>
+                        <p class="text-lg leading-relaxed opacity-95">La planeación presupuestaria en la gerencia moderna ha dejado de ser un ejercicio contable anual para convertirse en un proceso dinámico de asignación de capital basado en la agilidad. Este tema aborda metodologías críticas como el Presupuesto Base Cero (ZBB) y el modelo Beyond Budgeting, herramientas esenciales para que el especialista garantice que cada recurso invertido en talento humano tenga una justificación estratégica clara y un retorno medible.</p>
+                    </div>
+                    <div class="section-card mt-6 no-hover">
+                        <h3 class="text-2xl font-extrabold" style="color: var(--heading)">🎯 Propósito formativo</h3>
+                        <p class="mt-4 leading-relaxed">El especialista aprenderá a asignar y controlar los recursos de talento humano con un criterio estratégico y no por inercia: justificar cada partida desde cero, ajustar el plan cuando cambia la realidad y explicar las desviaciones en términos de impacto, no solo de cifras.</p>
+                    </div>
+                    <div class="section-card mt-6">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Ruta del tema</p>
+                        <h3 class="mt-3 text-2xl font-extrabold" style="color: var(--heading)">Del presupuesto por inercia a la calidad de la inversión</h3>
+                        <div class="consultant-route">
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                                <h4>Presupuesto tradicional</h4>
+                                <p><strong>Se parte del año anterior.</strong> El presupuesto incremental se basa en lo gastado el año pasado.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-0"></i></div>
+                                <h4>Presupuesto Base Cero (ZBB)</h4>
+                                <p><strong>Justificar desde cero.</strong> Cada programa y gasto se justifica de nuevo en cada ciclo.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-diagram-project"></i></div>
+                                <h4>Beyond Budgeting</h4>
+                                <p><strong>Agilidad financiera.</strong> Descentraliza decisiones porque el presupuesto tradicional es demasiado rígido.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-arrows-rotate"></i></div>
+                                <h4>Rolling Forecast</h4>
+                                <p><strong>Pronóstico móvil.</strong> Se actualiza periódicamente en lugar de fijarse una vez al año.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-scale-balanced"></i></div>
+                                <h4>Control y varianza</h4>
+                                <p><strong>Calidad de la inversión.</strong> Comparar presupuesto y real para saber si los ahorros son estructurales o temporales.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 grid md:grid-cols-3 gap-4">
+                        <div class="mini-card" tabindex="0" role="button" aria-expanded="false">
+                            <div class="hover-indicator"><i class="fa-solid fa-arrow-right"></i></div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-lg flex items-center justify-center" style="background: var(--surface-soft); color: var(--accent);"><i class="fa-solid fa-lightbulb text-lg"></i></div>
+                                <h4 class="font-bold" style="color: var(--heading)">Pregunta central</h4>
+                            </div>
+                            <p class="text-sm" style="color: var(--text)">¿Cómo asignar y controlar los recursos de talento humano con un criterio estratégico y no por inercia?</p>
+                            <div class="hover-content">
+                                <p class="text-xs" style="color: var(--text)">"Por inercia" es repetir el gasto del año anterior sin preguntarse si sigue generando valor; el criterio estratégico exige evidencia de impacto en los KPI del negocio.</p>
+                            </div>
+                        </div>
+                        <div class="mini-card" tabindex="0" role="button" aria-expanded="false">
+                            <div class="hover-indicator"><i class="fa-solid fa-arrow-right"></i></div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-lg flex items-center justify-center" style="background: var(--surface-soft); color: var(--accent);"><i class="fa-solid fa-route text-lg"></i></div>
+                                <h4 class="font-bold" style="color: var(--heading)">Enfoque</h4>
+                            </div>
+                            <p class="text-sm" style="color: var(--text)">Presupuesto Base Cero, Beyond Budgeting con Rolling Forecast y control presupuestal con análisis de varianza.</p>
+                            <div class="hover-content">
+                                <p class="text-xs" style="color: var(--text)">Tres momentos de un mismo ciclo: decidir qué se financia, ajustar cuando cambia el entorno y revisar la calidad de lo ejecutado.</p>
+                            </div>
+                        </div>
+                        <div class="mini-card" tabindex="0" role="button" aria-expanded="false">
+                            <div class="hover-indicator"><i class="fa-solid fa-arrow-right"></i></div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-lg flex items-center justify-center" style="background: var(--surface-soft); color: var(--accent);"><i class="fa-solid fa-award text-lg"></i></div>
+                                <h4 class="font-bold" style="color: var(--heading)">Producto esperado</h4>
+                            </div>
+                            <p class="text-sm" style="color: var(--text)">Un presupuesto justificado desde cero, ajustado ante un cambio a mitad de año, con una justificación de 400 a 800 caracteres.</p>
+                            <div class="hover-content">
+                                <p class="text-xs" style="color: var(--text)">Lo construyes en la actividad final "Presupuesto con tope" y puedes exportarlo en Word o PDF.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ============ OBJETIVOS ============ -->
+                <section id="objetivos" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Objetivos de aprendizaje</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">🎯 Metas del Tema 2</h2>
+                        <p class="mt-5 leading-relaxed text-lg">Al finalizar este tema, el especialista será capaz de justificar desde cero las partidas de talento humano, aplicar los principios de la agilidad financiera y controlar la ejecución con indicadores reales y pronósticos móviles.</p>
+                    </div>
+                    <div class="mt-6 grid md:grid-cols-3 gap-6">
+                        <div class="section-card" style="border-left: 6px solid #D8EBF8;">
+                            <h3 class="font-bold text-lg" style="color: var(--heading)"><i class="fa-solid fa-filter-circle-dollar mr-2" style="color: #17a2b8;"></i>Implementar</h3>
+                            <p class="mt-2 text-sm leading-relaxed">El Presupuesto Base Cero (ZBB) para eliminar ineficiencias y reasignar fondos hacia proyectos de transformación digital y bienestar.</p>
+                        </div>
+                        <div class="section-card" style="border-left: 6px solid #D8EBF8;">
+                            <h3 class="font-bold text-lg" style="color: var(--heading)"><i class="fa-solid fa-people-arrows mr-2" style="color: #17a2b8;"></i>Aplicar</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Los principios de Beyond Budgeting para fomentar una cultura de liderazgo descentralizado y metas relativas.</p>
+                        </div>
+                        <div class="section-card" style="border-left: 6px solid #D8EBF8;">
+                            <h3 class="font-bold text-lg" style="color: var(--heading)"><i class="fa-solid fa-chart-line mr-2" style="color: #17a2b8;"></i>Diseñar</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Sistemas de control presupuestal basados en indicadores de ejecución real y pronósticos móviles (Rolling Forecasts).</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ============ CONTENIDO ============ -->
+                <section id="contenido" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Contenido desarrollado</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">📚 Tres partes fundamentales</h2>
+                        <p class="mt-4 leading-relaxed">Este tema recorre el ciclo completo de los recursos de talento humano: <strong>decidir qué se financia</strong> (Presupuesto Base Cero), <strong>ajustar cuando cambia el entorno</strong> (Beyond Budgeting y Rolling Forecast) y <strong>controlar la calidad de lo ejecutado</strong> (análisis de varianza).</p>
+                    </div>
+
+                    <!-- Frase destacada -->
+                    <div class="mt-6 p-6 rounded-xl" style="background: linear-gradient(135deg, var(--heading) 0%, var(--accent-deep) 100%); color: white;">
+                        <div class="flex items-start gap-4">
+                            <i class="fa-solid fa-quote-left text-3xl opacity-50"></i>
+                            <div>
+                                <p class="text-lg font-medium italic">"El control estratégico no se limita a vigilar que no se exceda el techo de gasto; se trata de asegurar la calidad de la inversión."</p>
+                                <p class="mt-2 text-sm opacity-80">— Idea central del tema</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Cards: tres formas de presupuestar -->
+                    <div class="mt-8 section-card">
+                        <h3 class="text-xl font-bold mb-2" style="color: var(--heading)">🔄 Tres formas de presupuestar</h3>
+                        <p class="text-xs mb-6" style="color: #6c757d;"><i class="fa-solid fa-hand-pointer mr-1"></i><span class="hint-mouse">Pasa el cursor sobre cada tarjeta para ver el detalle.</span><span class="hint-touch">Toca cada tarjeta para girarla.</span></p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div class="flip-card" tabindex="0" role="button" aria-label="Presupuesto incremental: toca para ver el detalle">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <i class="fa-solid fa-clock-rotate-left text-3xl mb-3"></i>
+                                        <h4 class="font-bold text-sm uppercase tracking-wide">Presupuesto incremental</h4>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <i class="fa-solid fa-clock-rotate-left text-xl mb-2" style="color: #374151;"></i>
+                                        <h4 class="font-bold text-sm mb-2" style="color: #374151;">Presupuesto incremental</h4>
+                                        <p class="text-xs leading-relaxed">Parte de lo gastado el año anterior y lo ajusta.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flip-card" tabindex="0" role="button" aria-label="Presupuesto Base Cero: toca para ver el detalle">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <div class="text-3xl font-black mb-2" style="opacity:0.4;">0</div>
+                                        <i class="fa-solid fa-filter-circle-dollar text-2xl mb-3"></i>
+                                        <h4 class="font-bold text-sm uppercase tracking-wide">Presupuesto Base Cero (ZBB)</h4>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <i class="fa-solid fa-filter-circle-dollar text-xl mb-2" style="color: #374151;"></i>
+                                        <h4 class="font-bold text-sm mb-2" style="color: #374151;">Presupuesto Base Cero (ZBB)</h4>
+                                        <p class="text-xs leading-relaxed">Exige que cada programa y gasto se justifique desde cero en cada ciclo.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flip-card" tabindex="0" role="button" aria-label="Beyond Budgeting: toca para ver el detalle">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <i class="fa-solid fa-diagram-project text-3xl mb-3"></i>
+                                        <h4 class="font-bold text-sm uppercase tracking-wide">Beyond Budgeting</h4>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <i class="fa-solid fa-diagram-project text-xl mb-2" style="color: #374151;"></i>
+                                        <h4 class="font-bold text-sm mb-2" style="color: #374151;">Beyond Budgeting</h4>
+                                        <p class="text-xs leading-relaxed">Descentraliza decisiones y usa Rolling Forecasts en lugar de un presupuesto anual estático.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Acordeón de las Tres Partes -->
+                    <div class="mt-6 section-card">
+                        <h3 class="text-xl font-bold mb-6" style="color: var(--heading)">📖 Desarrollo temático</h3>
+                        <div class="space-y-3">
+                            <div class="border rounded-lg overflow-hidden" style="border-color: var(--line);">
+                                <button class="accordion-btn w-full px-5 py-4 text-left font-semibold flex justify-between items-center gap-3" style="background: var(--surface-soft); color: #374151;" aria-expanded="false">
+                                    <span><i class="fa-solid fa-filter-circle-dollar mr-2" style="color: #374151;"></i>Parte 1: Presupuesto Base Cero (ZBB) en talento humano</span>
+                                    <i class="fa-solid fa-chevron-down transition-transform"></i>
+                                </button>
+                                <div class="accordion-content hidden px-5 py-4 bg-white">
+                                    <p class="text-sm leading-relaxed">A diferencia del presupuesto tradicional incremental (basado en el año anterior), el ZBB exige que cada programa y gasto se justifique desde "cero" en cada nuevo ciclo. Esta metodología es vital para el gerente de talento humano en entornos de austeridad o transformación, ya que permite identificar <strong>beneficios redundantes, procesos de capacitación obsoletos o infrautilización de plataformas tecnológicas</strong>.</p>
+                                    <p class="text-sm leading-relaxed mt-3">La implementación exitosa del ZBB requiere desglosar la organización en <strong>"unidades de decisión"</strong>, donde se evalúan alternativas de costo y se priorizan las actividades que impactan directamente en los KPI del negocio, como la reducción de la rotación o el aumento de la productividad individual.</p>
+                                    <p class="text-xs font-bold uppercase tracking-wide mt-5 mb-3" style="color: #6c757d;">Cómo se aplica el ZBB, paso a paso</p>
+                                    <ol class="zbb-flow">
+                                        <li><strong>Desglosar</strong> la organización en unidades de decisión (programas o partidas).</li>
+                                        <li><strong>Justificar</strong> cada partida desde cero, sin tomar el gasto anterior como base.</li>
+                                        <li><strong>Evaluar alternativas</strong> de costo para lograr el mismo resultado.</li>
+                                        <li><strong>Priorizar</strong> según la evidencia de impacto en los KPI del negocio.</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <div class="border rounded-lg overflow-hidden" style="border-color: var(--line);">
+                                <button class="accordion-btn w-full px-5 py-4 text-left font-semibold flex justify-between items-center gap-3" style="background: var(--surface-soft); color: #374151;" aria-expanded="false">
+                                    <span><i class="fa-solid fa-diagram-project mr-2" style="color: #374151;"></i>Parte 2: El modelo Beyond Budgeting y la agilidad financiera</span>
+                                    <i class="fa-solid fa-chevron-down transition-transform"></i>
+                                </button>
+                                <div class="accordion-content hidden px-5 py-4 bg-white">
+                                    <p class="text-sm leading-relaxed">El enfoque Beyond Budgeting propone que los presupuestos tradicionales son demasiado rígidos para un entorno volátil. En su lugar, promueve <strong>12 principios</strong> que incluyen la descentralización de la toma de decisiones y el uso de <strong>Rolling Forecasts</strong> (pronósticos móviles actualizados mensual o trimestralmente) en lugar de un presupuesto anual estático.</p>
+                                    <p class="text-sm leading-relaxed mt-3">Para la gestión humana, esto significa que los fondos para contratación o desarrollo pueden fluir dinámicamente según las necesidades del mercado, permitiendo a los líderes de área actuar con mayor autonomía y responsabilidad sobre sus propios resultados, siempre alineados con el propósito superior de la organización.</p>
+                                    <p class="text-xs font-bold uppercase tracking-wide mt-5 mb-3" style="color: #6c757d;">Los 12 principios (resaltados los que más se usan en este tema)</p>
+                                    <p class="text-xs font-semibold mb-2" style="color: #0c7b8a;">Liderazgo</p>
+                                    <div class="principle-grid">
+                                        <div class="principle"><strong>1. Propósito</strong>Inspirar con causas significativas, no con metas financieras de corto plazo.</div>
+                                        <div class="principle"><strong>2. Valores</strong>Guiar con valores compartidos y buen juicio, no con reglas detalladas.</div>
+                                        <div class="principle"><strong>3. Organización</strong>Equipos responsables, sin jerarquía ni burocracia excesivas.</div>
+                                        <div class="principle highlight"><strong>4. Autonomía</strong>Confiar en las personas y darles libertad para actuar.</div>
+                                        <div class="principle"><strong>5. Clientes</strong>Conectar el trabajo de todos con las necesidades del cliente.</div>
+                                        <div class="principle"><strong>6. Transparencia</strong>Información abierta para autorregularse, aprender y controlar.</div>
+                                    </div>
+                                    <p class="text-xs font-semibold mt-4 mb-2" style="color: #0c7b8a;">Procesos de gestión</p>
+                                    <div class="principle-grid">
+                                        <div class="principle highlight"><strong>7. Metas</strong>Relativas y ambiciosas, no fijas ni impuestas en cascada.</div>
+                                        <div class="principle highlight"><strong>8. Pronósticos</strong>Ágiles y sin sesgos, no rígidos ni políticos.</div>
+                                        <div class="principle"><strong>9. Recompensas</strong>Por el éxito compartido, no por contratos de desempeño fijos.</div>
+                                        <div class="principle"><strong>10. Evaluación</strong>Integral, para aprender y actuar, no solo para medir.</div>
+                                        <div class="principle"><strong>11. Coordinación</strong>Al ritmo del negocio, no solo del año calendario.</div>
+                                        <div class="principle highlight"><strong>12. Asignación de recursos</strong>Disponibles cuando se necesitan, no fijados en un presupuesto anual detallado.</div>
+                                    </div>
+                                    <p class="text-xs mt-3" style="color: #6c757d;">Fuente de la lista: Beyond Budgeting Institute (ver la sección Recursos).</p>
+                                </div>
+                            </div>
+                            <div class="border rounded-lg overflow-hidden" style="border-color: var(--line);">
+                                <button class="accordion-btn w-full px-5 py-4 text-left font-semibold flex justify-between items-center gap-3" style="background: var(--surface-soft); color: #374151;" aria-expanded="false">
+                                    <span><i class="fa-solid fa-scale-balanced mr-2" style="color: #374151;"></i>Parte 3: Control presupuestal y gestión del desvío</span>
+                                    <i class="fa-solid fa-chevron-down transition-transform"></i>
+                                </button>
+                                <div class="accordion-content hidden px-5 py-4 bg-white">
+                                    <p class="text-sm leading-relaxed">El control estratégico no se limita a vigilar que no se exceda el techo de gasto; se trata de asegurar la calidad de la inversión. El uso de herramientas de analítica avanzada permite realizar un <strong>análisis de varianza (presupuesto vs. real)</strong> en tiempo real, identificando si los ahorros son estructurales o temporales.</p>
+                                    <p class="text-sm leading-relaxed mt-3">En instituciones como la Universidad de Córdoba, el control presupuestal debe integrar criterios de <strong>transparencia y ética pública</strong>, asegurando que la ejecución de planes de bienestar e incentivos cumpla con los estándares de equidad y mérito definidos institucionalmente. El especialista debe dominar el <strong>"storytelling de datos"</strong> para explicar las desviaciones presupuestales en términos de impacto estratégico y no solo de cifras negativas.</p>
+                                    <div class="savings-pair mt-5">
+                                        <div class="savings-box structural">
+                                            <p class="font-bold text-sm" style="color: #166534;"><i class="fa-solid fa-lock mr-2"></i>Ahorro estructural</p>
+                                            <p class="text-xs mt-2 leading-relaxed">El costo baja de forma permanente y se mantiene en los ciclos futuros. <em>Pista: ¿la causa sigue vigente el próximo año?</em></p>
+                                        </div>
+                                        <div class="savings-box temporal">
+                                            <p class="font-bold text-sm" style="color: #92400e;"><i class="fa-solid fa-hourglass-half mr-2"></i>Ahorro temporal</p>
+                                            <p class="text-xs mt-2 leading-relaxed">El gasto no desaparece, solo se desplaza en el tiempo y volverá a ejecutarse. <em>Pista: ¿se aplazó algo que igual habrá que pagar?</em></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Comparativo -->
+                    <div class="mt-6 section-card">
+                        <h3 class="text-xl font-bold mb-2" style="color: var(--heading)">⚖️ Comparativo rápido</h3>
+                        <p class="text-xs mb-5" style="color: #6c757d;">Las mismas preguntas, respondidas por cada enfoque.</p>
+                        <div class="compare-grid">
+                            <article class="compare-col">
+                                <header><i class="fa-solid fa-clock-rotate-left"></i> Incremental</header>
+                                <dl>
+                                    <dt>Punto de partida</dt><dd>Lo gastado el año anterior.</dd>
+                                    <dt>Frecuencia</dt><dd>Una vez al año.</dd>
+                                    <dt>Quién decide</dt><dd>Se ajusta de forma centralizada.</dd>
+                                    <dt>Riesgo</dt><dd>Arrastra gastos que ya no generan valor.</dd>
+                                </dl>
+                            </article>
+                            <article class="compare-col is-zbb">
+                                <header><i class="fa-solid fa-filter-circle-dollar"></i> Base Cero (ZBB)</header>
+                                <dl>
+                                    <dt>Punto de partida</dt><dd>Cero: cada partida se justifica de nuevo.</dd>
+                                    <dt>Frecuencia</dt><dd>En cada ciclo presupuestal.</dd>
+                                    <dt>Quién decide</dt><dd>Se prioriza por unidades de decisión.</dd>
+                                    <dt>Aporte</dt><dd>Detecta beneficios redundantes y procesos obsoletos.</dd>
+                                </dl>
+                            </article>
+                            <article class="compare-col is-bb">
+                                <header><i class="fa-solid fa-diagram-project"></i> Beyond Budgeting</header>
+                                <dl>
+                                    <dt>Punto de partida</dt><dd>Pronósticos móviles (Rolling Forecast).</dd>
+                                    <dt>Frecuencia</dt><dd>Mensual o trimestral.</dd>
+                                    <dt>Quién decide</dt><dd>Líderes de área con autonomía.</dd>
+                                    <dt>Aporte</dt><dd>Los fondos fluyen según las necesidades reales.</dd>
+                                </dl>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Metodología y actividades (formato 088) -->
+                    <div class="mt-6 grid md:grid-cols-2 gap-6">
+                        <div class="section-card">
+                            <h3 class="text-lg font-bold mb-3" style="color: var(--heading)"><i class="fa-solid fa-chalkboard-user mr-2"></i>Metodología</h3>
+                            <ul class="list-disc list-inside text-sm leading-relaxed space-y-1">
+                                <li>Aprendizaje Basado en Problemas (ABP)</li>
+                                <li>Aprendizaje Basado en Proyectos</li>
+                                <li>Learning by Doing</li>
+                                <li>Aprendizaje autónomo centrado en el estudiante</li>
+                                <li>Evaluación continua sumativa y formativa</li>
+                            </ul>
+                        </div>
+                        <div class="section-card">
+                            <h3 class="text-lg font-bold mb-3" style="color: var(--heading)"><i class="fa-solid fa-user-graduate mr-2"></i>Trabajo independiente</h3>
+                            <ul class="list-disc list-inside text-sm leading-relaxed space-y-1">
+                                <li>Lecturas asignadas</li>
+                                <li>Indagación y profundización</li>
+                                <li>Tareas y ejercicios prácticos</li>
+                                <li>Preparación para evaluaciones</li>
+                                <li>Participación en foros</li>
+                                <li>Proyectos y trabajos de curso</li>
+                                <li>Presentación y sustentación oral</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ============ ACTIVIDAD: PRESUPUESTO CON TOPE (después de Contenido) ============ -->
+                <section id="actividad" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Actividad interactiva</p>
+                        <h2 class="mt-4 text-2xl md:text-3xl font-extrabold" style="color: var(--heading)">🧮 Presupuesto con tope</h2>
+                        <p class="mt-3 text-sm leading-relaxed">Eres gerente de talento humano y solo dispones del <strong>60 % del presupuesto solicitado</strong>. Aplica el Presupuesto Base Cero para decidir qué se financia, ajusta tu plan ante un cambio a mitad de año (Rolling Forecast), interpreta dos ahorros (varianza) y cierra con tu justificación. Los pasos se desbloquean en orden.</p>
+                        <div class="notice-fict mt-4"><i class="fa-solid fa-triangle-exclamation mt-0.5"></i><span>Los costos, las evidencias y los datos de este ejercicio son ficticios y sirven solo para practicar.</span></div>
+                    </div>
+
+                    <div class="section-card no-hover mt-4" id="simShell">
+                        <ol class="sim-steps" id="simSteps" aria-label="Pasos de la actividad"></ol>
+                        <div class="sim-progress" aria-hidden="true"><div id="simProgress" style="width: 20%;"></div></div>
+
+                        <!-- PASO 1 -->
+                        <div class="sim-panel active mt-5" data-step="1" id="simStep1">
+                            <h3 class="text-lg font-extrabold" style="color: var(--heading);">Paso 1 · Selección y prioridad (ZBB)</h3>
+                            <p class="text-sm mt-1 leading-relaxed">Incluye las partidas que justificarías desde cero, sin superar el tope. Fíjate en la <strong>evidencia de impacto</strong> y en el KPI de cada una. Costos en millones de pesos (COP).</p>
+
+                            <div class="budget-meter mt-4" id="budgetMeter" aria-live="polite">
+                                <div class="meter-row">
+                                    <span class="meter-main">Gasto: <b id="meterSpent">0</b> de 240 millones</span>
+                                    <span class="meter-side" id="meterSide">Disponible: 240 · 0 partidas</span>
+                                </div>
+                                <div class="meter-track"><div class="meter-fill" id="meterFill"></div></div>
+                                <p class="cap-msg" id="capMsg" role="alert"></p>
+                            </div>
+
+                            <div class="item-grid mt-4" id="itemGrid"></div>
+
+                            <div class="mt-6">
+                                <h4 class="text-base font-bold" style="color: var(--heading);"><i class="fa-solid fa-list-ol mr-2"></i>Tu orden de prioridad</h4>
+                                <p class="text-xs mt-1 mb-3" style="color: #6c757d;">La primera es la de mayor prioridad. Usa las flechas para subir o bajar cada partida.</p>
+                                <ol class="prio-list" id="prioList"></ol>
+                            </div>
+
+                            <div class="sim-msg" id="step1Msg" role="status" aria-live="polite"></div>
+                            <div class="sim-actions">
+                                <span></span>
+                                <button type="button" class="btn-main" id="btnVerify" disabled><i class="fa-solid fa-check-double mr-1"></i> Verificar mi presupuesto</button>
+                            </div>
+                        </div>
+
+                        <!-- PASO 2 -->
+                        <div class="sim-panel mt-5" data-step="2" id="simStep2">
+                            <h3 class="text-lg font-extrabold" style="color: var(--heading);">Paso 2 · Verificación ZBB</h3>
+                            <p class="text-sm mt-1">Así se lee tu selección con la lógica del Presupuesto Base Cero.</p>
+                            <div id="verifyBox" class="mt-4 space-y-3"></div>
+                            <div class="sim-actions">
+                                <button type="button" class="btn-soft" id="btnBackTo1"><i class="fa-solid fa-pen-to-square mr-1"></i> Cambiar mi selección</button>
+                                <button type="button" class="btn-main" id="btnTo3">Continuar <i class="fa-solid fa-arrow-right ml-1"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- PASO 3 -->
+                        <div class="sim-panel mt-5" data-step="3" id="simStep3">
+                            <h3 class="text-lg font-extrabold" style="color: var(--heading);">Paso 3 · Rolling Forecast</h3>
+                            <div class="event-alert mt-4">
+                                <div class="kpi"><b>8 % → 14 %</b><span>Rotación en cargos críticos</span></div>
+                                <p class="text-sm font-semibold m-0" style="color: #7f1d1d;"><i class="fa-solid fa-bell mr-1"></i> Dato nuevo: seis meses después, la rotación en cargos críticos subió de 8 % a 14 %.</p>
+                            </div>
+                            <p class="text-base font-semibold mt-5" style="color: var(--text);">¿Qué haces con tu presupuesto?</p>
+                            <p class="text-xs mt-1" style="color: #6c757d;">Elige una opción y pulsa <strong>Confirmar respuesta</strong>.</p>
+                            <div class="mt-3 space-y-3" id="rfOptions" role="radiogroup" aria-label="Opciones de Rolling Forecast"></div>
+                            <div id="rfFeedback" aria-live="polite"></div>
+                            <div class="sim-msg" id="step3Msg" role="status" aria-live="polite"></div>
+                            <div class="sim-actions">
+                                <span></span>
+                                <button type="button" class="btn-main" id="btnRfVerify" disabled><i class="fa-solid fa-check mr-1"></i> Confirmar respuesta</button>
+                            </div>
+                        </div>
+
+                        <!-- PASO 4 -->
+                        <div class="sim-panel mt-5" data-step="4" id="simStep4">
+                            <h3 class="text-lg font-extrabold" style="color: var(--heading);">Paso 4 · Lectura de varianza</h3>
+                            <p class="text-sm mt-1 leading-relaxed">Estas dos partidas son de la ejecución del año anterior de <strong>otra empresa</strong> (no dependen de tu selección). Clasifica cada ahorro como <strong>Estructural</strong> o <strong>Temporal</strong> y pulsa <strong>Confirmar clasificación</strong>.</p>
+                            <div class="mt-4 space-y-4" id="varList"></div>
+                            <div class="sim-msg" id="step4Msg" role="status" aria-live="polite"></div>
+                            <div class="sim-actions">
+                                <span></span>
+                                <button type="button" class="btn-main" id="btnVarVerify" disabled><i class="fa-solid fa-check mr-1"></i> Confirmar clasificación</button>
+                            </div>
+                        </div>
+
+                        <!-- PASO 5 -->
+                        <div class="sim-panel mt-5" data-step="5" id="simStep5">
+                            <h3 class="text-lg font-extrabold" style="color: var(--heading);">Paso 5 · Justificación final</h3>
+                            <div class="summary-block mt-3">
+                                <h4><i class="fa-solid fa-clipboard-list mr-1"></i> Consigna</h4>
+                                <p>Explica por qué las partidas que dejaste fuera no superaron el filtro del Presupuesto Base Cero (menciona al menos una por su nombre) y cómo le explicarías a la junta, en términos de impacto estratégico y no solo de cifras, el ajuste que hiciste con el Rolling Forecast.</p>
+                            </div>
+                            <div class="summary-block mt-3" style="background: #eef8fb; border-color: #b6e3ec;">
+                                <h4 style="color: #0c7b8a;"><i class="fa-solid fa-thumbtack mr-1"></i> Tus datos para apoyarte</h4>
+                                <ul class="helper-list" id="helperList"></ul>
+                            </div>
+                            <div class="field-panel">
+                                <label for="justInput" class="text-xs font-bold uppercase tracking-wide" style="color: #6c757d;">Tu justificación (obligatoria)</label>
+                                <textarea id="justInput" maxlength="800" rows="7" class="mt-2 w-full rounded-lg p-3 text-sm" style="border: 1px solid var(--line); background: var(--surface);" placeholder="Ejemplo de inicio: Dejé fuera la partida… porque…"></textarea>
+                                <div class="len-track" aria-hidden="true"><div class="len-fill" id="lenFill"></div><div class="len-min"></div></div>
+                                <div class="len-legend"><span id="lenState" class="warn">Faltan 400 caracteres para el mínimo</span><span id="lenCount">0/800</span></div>
+                            </div>
+                            <div class="sim-msg" id="step5Msg" role="status" aria-live="polite"></div>
+                            <div class="sim-actions">
+                                <span></span>
+                                <button type="button" class="btn-main" id="btnFinish" disabled><i class="fa-solid fa-flag-checkered mr-1"></i> Finalizar actividad</button>
+                            </div>
+                        </div>
+
+                        <!-- RESUMEN FINAL -->
+                        <div class="sim-panel mt-5" data-step="6" id="simDone">
+                            <div class="p-4 rounded-xl" style="background: linear-gradient(135deg, var(--heading) 0%, var(--accent-deep) 100%); color: #fff;">
+                                <p class="text-xs font-bold uppercase tracking-widest opacity-90 m-0"><i class="fa-solid fa-flag-checkered mr-1"></i> Actividad completada</p>
+                                <h3 class="text-xl font-extrabold mt-2 mb-0">Mi presupuesto de talento humano</h3>
+                            </div>
+                            <div id="summaryBox" class="mt-4 space-y-3"></div>
+                            <p class="text-xs font-bold uppercase tracking-wide mt-5 mb-2" style="color: #6c757d;">Guarda tu trabajo</p>
+                            <div class="export-row">
+                                <button type="button" class="matrix-export-btn" id="btnWord"><i class="fa-solid fa-file-word text-lg"></i> Word</button>
+                                <button type="button" class="matrix-export-btn" id="btnPdf"><i class="fa-solid fa-file-pdf text-lg"></i> PDF</button>
+                                <button type="button" class="matrix-export-btn" id="btnCopy"><i class="fa-solid fa-copy text-lg"></i> Copiar</button>
+                            </div>
+                            <p id="exportMsg" class="text-xs mt-2 font-semibold" style="color: var(--accent-deep); min-height: 1rem;" role="status" aria-live="polite"></p>
+                            <div class="summary-block mt-4" style="background: #f3f8f2; border-color: #cfe3cd;">
+                                <h4><i class="fa-solid fa-forward mr-1"></i> Cierre del tema</h4>
+                                <p>Ya sabes priorizar y controlar el presupuesto de talento humano con ZBB y Beyond Budgeting. En el Tema 3 de la Unidad 2 vas a profundizar en cómo calcular el costo real de los procesos de RR. HH. con el modelo Time-Driven ABC (TDABC).</p>
+                            </div>
+                            <div class="sim-actions">
+                                <button type="button" class="btn-soft" id="btnEditJust"><i class="fa-solid fa-pen mr-1"></i> Editar justificación</button>
+                                <button type="button" class="btn-main" id="btnRestart"><i class="fa-solid fa-rotate-left mr-1"></i> Reiniciar actividad</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ============ AUTOEVALUACIÓN ============ -->
+                <section id="evaluacion" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Autoevaluación</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">✅ Autoevaluación del Tema 2</h2>
+                        <p class="mt-4 leading-relaxed">Responde las 5 preguntas de selección múltiple sobre el Presupuesto Base Cero, Beyond Budgeting y el control presupuestal. Al pulsar <strong>Verificar</strong> verás tu puntaje y la retroalimentación de cada respuesta. No es calificable.</p>
+                    </div>
+                    <div class="section-card mt-6 no-hover">
+                        <div id="quiz-box">
+                            <div class="flex justify-between items-center gap-4">
+                                <h3 id="quiz-title" class="text-xl font-extrabold" style="color: var(--heading);">Pregunta 1</h3>
+                                <span id="quiz-progress" class="text-sm font-bold" style="color: var(--text);">1/5</span>
+                            </div>
+                            <p id="quiz-text" class="mt-4 text-lg font-semibold" style="color: var(--text);"></p>
+                            <div id="quiz-options" class="mt-5 space-y-3" role="radiogroup"></div>
+                            <div id="quiz-message" class="mt-3 text-xs font-semibold" style="color: #dc2626; min-height: 1.25rem;" role="status" aria-live="polite"></div>
+                            <div class="mt-6 flex justify-between gap-3">
+                                <button id="quiz-prev" type="button" class="btn-soft">Anterior</button>
+                                <button id="quiz-next" type="button" class="btn-main">Siguiente</button>
+                            </div>
+                        </div>
+                        <div id="quiz-results" class="hidden mt-2 p-5 rounded-2xl" style="background: var(--surface-soft); border: 1px solid var(--accent);">
+                            <h3 class="text-xl font-extrabold" style="color: var(--heading);">Autoevaluación verificada</h3>
+                            <p class="mt-2 font-semibold" style="color: var(--text);">Puntaje: <span id="quiz-score">0</span>/5</p>
+                            <p id="quiz-feedback" class="mt-2" style="color: var(--text);"></p>
+                            <div id="quiz-review" class="mt-5 space-y-3"></div>
+                            <button id="quiz-restart" type="button" class="btn-main mt-5"><i class="fa-solid fa-rotate-left mr-1"></i> Reiniciar</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ============ RECURSOS ============ -->
+                <section id="recursos" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Recursos</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">📦 Videos y herramientas de apoyo</h2>
+                        <p class="mt-3 text-sm" style="color: var(--text);">Cuatro recursos para profundizar en el Presupuesto Base Cero, Beyond Budgeting y el análisis de varianza con IA. Toca "Abrir recurso" o, desde un computador, escanea el QR con tu celular.</p>
+                    </div>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1">
+                                    <h3 class="font-bold text-sm flex items-center gap-2" style="color: var(--heading)">
+                                        <i class="fa-brands fa-youtube" style="color: #ff0000; font-size: 1em;"></i> Video: Presupuesto base cero, eficiencia con propósito
+                                    </h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Episodio de la serie "Conexión VAF" (Vicerrectoría Administrativa y Financiera, Universidad de los Andes) sobre el ZBB como herramienta para gestionar recursos con eficiencia. En español (Parte 1).</p>
+                                    <a href="https://www.youtube.com/watch?v=WRgT_q8MBs0" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">Abrir recurso</a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DWRgT_q8MBs0" alt="QR del video Presupuesto base cero" class="rounded" width="80" height="80" loading="lazy" style="border: 1px solid var(--line);">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1">
+                                    <h3 class="font-bold text-sm flex items-center gap-2" style="color: var(--heading)">
+                                        <i class="fa-solid fa-filter-circle-dollar" style="color: #0c7b8a; font-size: 1em;"></i> Gartner: Zero-Based Budgeting
+                                    </h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Artículo "Use Zero-Based Budgeting to Rightsize Your Budget": cómo el ZBB ayuda a recortar desperdicio, alinear el gasto con la estrategia y aclarar responsabilidades. En inglés (Parte 1).</p>
+                                    <a href="https://www.gartner.com/en/articles/zero-based-budgeting" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">Abrir recurso</a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https%3A%2F%2Fwww.gartner.com%2Fen%2Farticles%2Fzero-based-budgeting" alt="QR del artículo de Gartner sobre ZBB" class="rounded" width="80" height="80" loading="lazy" style="border: 1px solid var(--line);">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1">
+                                    <h3 class="font-bold text-sm flex items-center gap-2" style="color: var(--heading)">
+                                        <i class="fa-solid fa-diagram-project" style="color: #16BAAF; font-size: 1em;"></i> Beyond Budgeting Institute: los 12 principios
+                                    </h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Documento oficial con los seis principios de liderazgo y los seis de procesos de gestión del modelo Beyond Budgeting. En inglés (Parte 2).</p>
+                                    <a href="https://www.bbrt.org/wp-content/uploads/bb_principles.pdf" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">Abrir recurso</a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https%3A%2F%2Fwww.bbrt.org%2Fwp-content%2Fuploads%2Fbb_principles.pdf" alt="QR de los 12 principios de Beyond Budgeting" class="rounded" width="80" height="80" loading="lazy" style="border: 1px solid var(--line);">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1">
+                                    <h3 class="font-bold text-sm flex items-center gap-2" style="color: var(--heading)">
+                                        <i class="fa-solid fa-robot" style="color: #2563eb; font-size: 1em;"></i> IA: Copilot en Excel
+                                    </h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Guía de Microsoft para usar Copilot en Excel: analizar datos, detectar tendencias y valores atípicos y generar gráficos. Útil para automatizar el análisis de varianza (presupuesto vs. real) y preparar la narrativa para la junta. En español (Parte 3).</p>
+                                    <a href="https://support.microsoft.com/es-es/Excel/copilot/get-started-with-copilot-in-excel" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">Abrir recurso</a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https%3A%2F%2Fsupport.microsoft.com%2Fes-es%2FExcel%2Fcopilot%2Fget-started-with-copilot-in-excel" alt="QR de la guía de Copilot en Excel" class="rounded" width="80" height="80" loading="lazy" style="border: 1px solid var(--line);">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- ============ BIBLIOGRAFÍA ============ -->
+                <section id="bibliografia" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Bibliografía</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">📖 Referencias bibliográficas</h2>
+                        <p class="mt-3 text-sm" style="color: var(--text);">Usa los enlaces (o el QR, desde un computador) para buscar cada referencia en Google Scholar.</p>
+                    </div>
+                    <div class="mt-6 space-y-4">
+
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);"><i class="fa-solid fa-book"></i></div>
+                                <div class="flex-1">
+                                    <p class="font-bold text-sm" style="color: var(--heading);">Hope, J., &amp; Fraser, R. (2003).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">Beyond Budgeting: How Managers Can Break Free from the Annual Performance Trap.</p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://scholar.google.com/scholar?q=Hope%20Fraser%20Beyond%20Budgeting%20How%20Managers%20Can%20Break%20Free%20from%20the%20Annual%20Performance%20Trap" target="_blank" rel="noopener" class="bib-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Buscar en Google Scholar</a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=90x90&data=https%3A%2F%2Fscholar.google.com%2Fscholar%3Fq%3DHope%2520Fraser%2520Beyond%2520Budgeting%2520How%2520Managers%2520Can%2520Break%2520Free%2520from%2520the%2520Annual%2520Performance%2520Trap" alt="QR Hope y Fraser (2003)" class="rounded" width="90" height="90" loading="lazy" style="border: 1px solid var(--line);">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);"><i class="fa-solid fa-book"></i></div>
+                                <div class="flex-1">
+                                    <p class="font-bold text-sm" style="color: var(--heading);">PwC (2025).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">Efficiency in Talent Planning and Budgeting Strategies.</p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://scholar.google.com/scholar?q=PwC%20Efficiency%20in%20Talent%20Planning%20and%20Budgeting%20Strategies" target="_blank" rel="noopener" class="bib-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Buscar en Google Scholar</a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=90x90&data=https%3A%2F%2Fscholar.google.com%2Fscholar%3Fq%3DPwC%2520Efficiency%2520in%2520Talent%2520Planning%2520and%2520Budgeting%2520Strategies" alt="QR PwC (2025)" class="rounded" width="90" height="90" loading="lazy" style="border: 1px solid var(--line);">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);"><i class="fa-solid fa-book"></i></div>
+                                <div class="flex-1">
+                                    <p class="font-bold text-sm" style="color: var(--heading);">ACCA Global (2024).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">The Beyond Budgeting Model in the Public and Private Sector.</p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://scholar.google.com/scholar?q=ACCA%20Beyond%20Budgeting%20Model%20Public%20and%20Private%20Sector" target="_blank" rel="noopener" class="bib-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Buscar en Google Scholar</a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=90x90&data=https%3A%2F%2Fscholar.google.com%2Fscholar%3Fq%3DACCA%2520Beyond%2520Budgeting%2520Model%2520Public%2520and%2520Private%2520Sector" alt="QR ACCA Global (2024)" class="rounded" width="90" height="90" loading="lazy" style="border: 1px solid var(--line);">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);"><i class="fa-solid fa-book"></i></div>
+                                <div class="flex-1">
+                                    <p class="font-bold text-sm" style="color: var(--heading);">Kaffury Silva, M. A.</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">Presupuesto y gerencia financiera.</p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://scholar.google.com/scholar?q=Kaffury%20Silva%20Presupuesto%20gerencia%20financiera" target="_blank" rel="noopener" class="bib-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Buscar en Google Scholar</a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=90x90&data=https%3A%2F%2Fscholar.google.com%2Fscholar%3Fq%3DKaffury%2520Silva%2520Presupuesto%2520gerencia%2520financiera" alt="QR Kaffury Silva" class="rounded" width="90" height="90" loading="lazy" style="border: 1px solid var(--line);">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <footer class="mt-10 pb-10 text-center">
+                    <p class="text-slate-600 font-medium">Creado por:</p>
+                    <p class="font-bold text-lg" style="color: var(--heading)">Centro de Innovación en TIC para el Apoyo a la Academia, CINTIA</p>
+                    <p class="text-slate-500 text-sm">Universidad de Córdoba</p>
+                </footer>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

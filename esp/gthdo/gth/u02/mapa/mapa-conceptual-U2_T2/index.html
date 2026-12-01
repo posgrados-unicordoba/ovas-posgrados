@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mapa conceptual — Gerencia del Talento Humano · Unidad 2 · Tema 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  #ova-embed {
+    --bg: #f4f9f2;
+    --surface: #ffffff;
+    --surface-soft: #eef5ec;
+    --text: #374151;
+    --muted: #6c757d;
+    --heading: #14532d;
+    --accent: #5b9c46;
+    --accent-deep: #1b5e20;
+    --accent-alt: #569151;
+    --warm: #d9822e;
+    --warm-deep: #a85f1c;
+    --info: #17a2b8;
+    --info-deep: #0f7487;
+    --info-soft: #D8EBF8;
+    --teal: #0e7c86;
+    --plum: #9c3f6b;
+    --line: #dfe7db;
+    --shadow-soft: 0 10px 26px rgba(20, 83, 45, 0.08);
+    --radius-xl: 20px;
+    --radius-lg: 14px;
+    --radius-md: 10px;
+
+    font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.5;
+  }
+
+  #ova-embed * { box-sizing: border-box; }
+
+  #ova-embed .wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 22px 16px 40px;
+  }
+
+  #ova-embed .eyebrow {
+    margin: 0 0 8px;
+    font-size: 0.72rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--muted);
+  }
+
+  /* Hero = concepto central */
+  #ova-embed .hero {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-soft);
+    padding: 28px 26px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #ova-embed .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(420px 220px at 8% -10%, rgba(23,162,184,0.12), transparent 60%),
+      radial-gradient(420px 260px at 100% 120%, rgba(91,156,70,0.14), transparent 60%);
+    pointer-events: none;
+  }
+
+  #ova-embed .hero-inner { position: relative; }
+
+  #ova-embed .hero h1 {
+    margin: 0;
+    color: var(--heading);
+    font-size: clamp(1.7rem, 3vw, 2.35rem);
+    font-weight: 800;
+    line-height: 1.22;
+  }
+
+  #ova-embed .hero .sub {
+    margin: 8px 0 0;
+    color: var(--muted);
+    font-size: 15px;
+  }
+
+  #ova-embed .hero p.lead {
+    margin: 16px 0 0;
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: var(--text);
+  }
+
+  #ova-embed .hero-quote {
+    margin-top: 18px;
+    padding: 14px 18px;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, var(--heading) 0%, var(--accent-deep) 100%);
+    color: #fff;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  #ova-embed .hero-quote i { font-size: 22px; opacity: 0.5; margin-top: 2px; }
+  #ova-embed .hero-quote p { margin: 0; font-size: 14.5px; font-style: italic; font-weight: 500; }
+  #ova-embed .hero-quote span { display: block; margin-top: 4px; font-size: 12px; font-style: normal; opacity: 0.8; }
+
+  #ova-embed .hero-question {
+    margin-top: 12px;
+    padding: 12px 16px;
+    border-radius: var(--radius-lg);
+    background: var(--surface-soft);
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--info);
+    font-size: 13.5px;
+  }
+
+  #ova-embed .hero-question strong { color: var(--heading); }
+
+  /* Section headers */
+  #ova-embed section.block { margin-top: 26px; }
+
+  #ova-embed .block-head { margin-bottom: 14px; }
+
+  #ova-embed .block-head h2 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: var(--heading);
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  #ova-embed .block-head h2 i { color: var(--info); font-size: 1rem; }
+
+  #ova-embed .block-head p {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+
+  /* Conector entre bloques (frase de enlace del mapa conceptual) */
+  #ova-embed .link-phrase {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 18px 0 -8px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+
+  #ova-embed .link-phrase .line { width: 2px; height: 14px; background: var(--line); }
+  #ova-embed .link-phrase .label {
+    padding: 3px 12px;
+    border: 1px dashed var(--line);
+    border-radius: 9999px;
+    background: var(--surface);
+  }
+  #ova-embed .link-phrase i { color: var(--line); font-size: 14px; margin-top: 2px; }
+
+  /* Ruta histórica */
+  #ova-embed .route-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-soft);
+    padding: 20px 16px;
+  }
+
+  #ova-embed .route {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    overflow-x: auto;
+    padding: 6px 4px 10px;
+    scrollbar-width: thin;
+  }
+
+  #ova-embed .route-stop {
+    flex: 1 1 170px;
+    min-width: 170px;
+    min-height: 188px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: inherit;
+    background: var(--surface-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 14px 14px 16px;
+  }
+
+  #ova-embed .route-stop .stop-num {
+    width: 34px;
+    height: 34px;
+    border-radius: 9999px;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 14px;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  }
+
+  #ova-embed .route-stop .stop-title {
+    font-weight: 700;
+    font-size: 13.5px;
+    color: var(--heading);
+    line-height: 1.3;
+  }
+
+  #ova-embed .route-stop .stop-tag {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  #ova-embed .route-stop .stop-text {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.45;
+    margin-top: auto;
+  }
+
+  #ova-embed .route-arrow {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    color: var(--line);
+    font-size: 16px;
+  }
+
+  /* Tarjetas de conceptos */
+  #ova-embed .card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  @media (min-width: 760px) {
+    #ova-embed .card-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (min-width: 1000px) {
+    #ova-embed .card-grid { grid-template-columns: 1fr 1fr 1fr; }
+    #ova-embed .card-grid .card-wide-row { grid-column: span 3; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 680px; margin: 0 auto; }
+  }
+
+  @media (min-width: 760px) and (max-width: 999px) {
+    #ova-embed .card-grid .card-wide-row { grid-column: span 2; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  }
+
+  @media (max-width: 759px) {
+    #ova-embed .card-grid .card-wide-row { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  }
+
+  #ova-embed .concept-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 6px solid var(--accent);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    padding: 18px 18px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  #ova-embed .concept-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.1);
+  }
+
+  #ova-embed .concept-card .card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  #ova-embed .concept-card .icon-badge {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 17px;
+    color: #fff;
+    flex-shrink: 0;
+  }
+
+  #ova-embed .concept-card h3 {
+    margin: 2px 0 0;
+    font-size: 15.5px;
+    color: var(--heading);
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  #ova-embed .concept-card p.desc {
+    margin: 0;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  #ova-embed .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  #ova-embed .chip {
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 9999px;
+    background: var(--surface-soft);
+    border: 1px solid var(--line);
+    color: var(--heading);
+    line-height: 1.5;
+  }
+
+  #ova-embed .role-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 7px;
+  }
+
+  #ova-embed .role-list li {
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: var(--muted);
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  #ova-embed .role-list li i { margin-top: 3px; width: 14px; text-align: center; }
+  #ova-embed .role-list li strong { color: var(--heading); }
+
+  #ova-embed .concept-card .card-foot {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 6px;
+  }
+
+  #ova-embed .concept-card .go-label {
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  #ova-embed .status-pill {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 9px;
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+    background: var(--surface-soft);
+    color: var(--accent-deep);
+  }
+
+  /* Colores por tarjeta */
+  #ova-embed .c-accent { border-left-color: var(--accent); }
+  #ova-embed .c-accent .icon-badge { background: var(--accent); }
+  #ova-embed .c-accent .go-label, #ova-embed .c-accent .role-list i { color: var(--accent-deep); }
+
+  #ova-embed .c-info { border-left-color: var(--info); }
+  #ova-embed .c-info .icon-badge { background: var(--info); }
+  #ova-embed .c-info .go-label { color: var(--info-deep); }
+
+  #ova-embed .c-warm { border-left-color: var(--warm); }
+  #ova-embed .c-warm .icon-badge { background: var(--warm); }
+  #ova-embed .c-warm .go-label { color: var(--warm-deep); }
+
+  #ova-embed .c-teal { border-left-color: var(--teal); }
+  #ova-embed .c-teal .icon-badge { background: var(--teal); }
+  #ova-embed .c-teal .go-label, #ova-embed .c-teal .role-list i { color: var(--teal); }
+
+  #ova-embed .c-plum { border-left-color: var(--plum); }
+  #ova-embed .c-plum .icon-badge { background: var(--plum); }
+  #ova-embed .c-plum .go-label, #ova-embed .c-plum .role-list i { color: var(--plum); }
+
+  /* Números de las paradas */
+  #ova-embed .stop-1 .stop-num { background: var(--accent); }
+  #ova-embed .stop-1 .stop-tag { color: var(--accent-deep); }
+  #ova-embed .stop-2 .stop-num { background: var(--info); }
+  #ova-embed .stop-2 .stop-tag { color: var(--info-deep); }
+  #ova-embed .stop-3 .stop-num { background: var(--warm); }
+  #ova-embed .stop-3 .stop-tag { color: var(--warm-deep); }
+  #ova-embed .stop-4 .stop-num { background: var(--teal); }
+  #ova-embed .stop-4 .stop-tag { color: var(--teal); }
+  #ova-embed .stop-5 .stop-num { background: var(--plum); }
+  #ova-embed .stop-5 .stop-tag { color: var(--plum); }
+
+  #ova-embed .footer {
+    margin-top: 30px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  #ova-embed .footer strong { color: var(--heading); }
+</style>
+</head>
+<body>
+<div id="ova-embed">
+  <div class="wrap">
+
+    <!-- ============ CONCEPTO CENTRAL ============ -->
+    <section class="hero" aria-label="Concepto central del mapa">
+      <div class="hero-inner">
+        <p class="eyebrow">Mapa conceptual · Especialización en Gerencia del Talento Humano y Desarrollo Organizacional</p>
+        <h1>Gerencia del Talento Humano</h1>
+        <p class="sub">Unidad 2 · Tema 2 — Metodologías para la planeación y control de presupuestos estratégicos.</p>
+        <p class="lead">La planeación presupuestaria ha dejado de ser un ejercicio contable anual para convertirse en un <strong>proceso dinámico de asignación de capital basado en la agilidad</strong>. El Presupuesto Base Cero (ZBB) y el modelo Beyond Budgeting permiten que cada recurso invertido en talento humano tenga una justificación estratégica clara y un retorno medible.</p>
+        <div class="hero-quote">
+          <i class="fa-solid fa-quote-left"></i>
+          <p>"El control estratégico no se limita a vigilar que no se exceda el techo de gasto; se trata de asegurar la calidad de la inversión."<span>— Idea central del tema</span></p>
+        </div>
+        <div class="hero-question">
+          <i class="fa-solid fa-lightbulb" style="color: var(--info); margin-right: 6px;"></i><strong>Pregunta central:</strong> ¿Cómo asignar y controlar los recursos de talento humano con un criterio estratégico y no por inercia?
+        </div>
+      </div>
+    </section>
+
+    <div class="link-phrase" aria-hidden="true"><span class="line"></span><span class="label">evoluciona a través de</span><i class="fa-solid fa-caret-down"></i></div>
+
+    <!-- ============ RUTA DEL TEMA ============ -->
+    <section class="block" aria-label="Ruta del tema">
+      <div class="block-head">
+        <h2><i class="fa-solid fa-route"></i> Del presupuesto por inercia a la calidad de la inversión</h2>
+        <p>Un mismo ciclo: decidir qué se financia, ajustar cuando cambia el entorno y revisar la calidad de lo ejecutado.</p>
+      </div>
+      <div class="route-card">
+        <div class="route">
+          <div class="route-stop stop-1">
+            <div class="stop-num">1</div>
+            <div class="stop-title">Presupuesto tradicional</div>
+            <div class="stop-tag">Se parte del año anterior</div>
+            <div class="stop-text">El presupuesto incremental se basa en lo gastado el año pasado.</div>
+          </div>
+          <div class="route-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="route-stop stop-2">
+            <div class="stop-num">2</div>
+            <div class="stop-title">Presupuesto Base Cero (ZBB)</div>
+            <div class="stop-tag">Justificar desde cero</div>
+            <div class="stop-text">Cada programa y gasto se justifica de nuevo en cada ciclo.</div>
+          </div>
+          <div class="route-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="route-stop stop-3">
+            <div class="stop-num">3</div>
+            <div class="stop-title">Beyond Budgeting</div>
+            <div class="stop-tag">Agilidad financiera</div>
+            <div class="stop-text">Descentraliza decisiones porque el presupuesto tradicional es demasiado rígido.</div>
+          </div>
+          <div class="route-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="route-stop stop-4">
+            <div class="stop-num">4</div>
+            <div class="stop-title">Rolling Forecast</div>
+            <div class="stop-tag">Pronóstico móvil</div>
+            <div class="stop-text">Se actualiza periódicamente en lugar de fijarse una vez al año.</div>
+          </div>
+          <div class="route-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="route-stop stop-5">
+            <div class="stop-num">5</div>
+            <div class="stop-title">Control y varianza</div>
+            <div class="stop-tag">Calidad de la inversión</div>
+            <div class="stop-text">Comparar presupuesto y real para saber si los ahorros son estructurales o temporales.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="link-phrase" aria-hidden="true"><span class="line"></span><span class="label">se desarrolla en</span><i class="fa-solid fa-caret-down"></i></div>
+
+    <!-- ============ EJES TEMÁTICOS ============ -->
+    <section class="block" aria-label="Ejes temáticos, comparativo y aplicación">
+      <div class="block-head">
+        <h2><i class="fa-solid fa-sitemap"></i> Decidir, ajustar y controlar</h2>
+        <p>Los conceptos clave de cada parte, el comparativo de las tres formas de presupuestar y cómo se aplican en el curso.</p>
+      </div>
+      <div class="card-grid">
+
+        <div class="concept-card c-accent">
+          <div class="card-top">
+            <div class="icon-badge"><i class="fa-solid fa-filter-circle-dollar"></i></div>
+            <span class="status-pill">Parte 1</span>
+          </div>
+          <h3>Presupuesto Base Cero (ZBB) en talento humano</h3>
+          <p class="desc">Cada programa y gasto se justifica desde "cero" en cada ciclo. Permite detectar beneficios redundantes, capacitación obsoleta o plataformas infrautilizadas.</p>
+          <ul class="role-list">
+            <li><i class="fa-solid fa-sitemap"></i><span><strong>1. Desglosar</strong> en unidades de decisión.</span></li>
+            <li><i class="fa-solid fa-0"></i><span><strong>2. Justificar</strong> cada partida sin tomar el gasto anterior como base.</span></li>
+            <li><i class="fa-solid fa-code-compare"></i><span><strong>3. Evaluar alternativas</strong> de costo para el mismo resultado.</span></li>
+            <li><i class="fa-solid fa-ranking-star"></i><span><strong>4. Priorizar</strong> según el impacto en los KPI (rotación, productividad).</span></li>
+          </ul>
+          <div class="card-foot"><span class="go-label">Decidir qué se financia <i class="fa-solid fa-arrow-right"></i></span></div>
+        </div>
+
+        <div class="concept-card c-info">
+          <div class="card-top">
+            <div class="icon-badge"><i class="fa-solid fa-diagram-project"></i></div>
+            <span class="status-pill">Parte 2</span>
+          </div>
+          <h3>El modelo Beyond Budgeting y la agilidad financiera</h3>
+          <p class="desc">Los presupuestos tradicionales son demasiado rígidos para un entorno volátil. Beyond Budgeting propone <strong>12 principios</strong> (6 de liderazgo y 6 de procesos de gestión); los fondos de contratación y desarrollo fluyen según las necesidades reales.</p>
+          <div class="chips">
+            <span class="chip">Descentralización</span>
+            <span class="chip">Autonomía</span>
+            <span class="chip">Metas relativas</span>
+            <span class="chip">Pronósticos ágiles</span>
+            <span class="chip">Recursos cuando se necesitan</span>
+            <span class="chip">Rolling Forecast mensual o trimestral</span>
+          </div>
+          <div class="card-foot"><span class="go-label">Ajustar cuando cambia el entorno <i class="fa-solid fa-arrow-right"></i></span></div>
+        </div>
+
+        <div class="concept-card c-warm">
+          <div class="card-top">
+            <div class="icon-badge"><i class="fa-solid fa-scale-balanced"></i></div>
+            <span class="status-pill">Parte 3</span>
+          </div>
+          <h3>Control presupuestal y gestión del desvío</h3>
+          <p class="desc">El análisis de varianza (presupuesto vs. real) muestra si los ahorros son estructurales o temporales. Las desviaciones se explican en términos de impacto estratégico, no solo de cifras.</p>
+          <ul class="role-list">
+            <li><i class="fa-solid fa-lock"></i><span><strong>Ahorro estructural:</strong> el costo baja de forma permanente.</span></li>
+            <li><i class="fa-solid fa-hourglass-half"></i><span><strong>Ahorro temporal:</strong> el gasto solo se aplaza y volverá.</span></li>
+          </ul>
+          <div class="chips">
+            <span class="chip">Storytelling de datos</span>
+            <span class="chip">Transparencia y ética pública</span>
+            <span class="chip">Equidad y mérito</span>
+          </div>
+          <div class="card-foot"><span class="go-label">Controlar la calidad <i class="fa-solid fa-arrow-right"></i></span></div>
+        </div>
+
+        <div class="card-wide-row">
+          <div class="concept-card c-teal">
+            <div class="card-top">
+              <div class="icon-badge"><i class="fa-solid fa-table-columns"></i></div>
+            </div>
+            <h3>Tres formas de presupuestar</h3>
+            <ul class="role-list">
+              <li><i class="fa-solid fa-clock-rotate-left"></i><span><strong>Incremental:</strong> parte del año anterior, una vez al año y de forma centralizada. Riesgo: arrastra gastos que ya no generan valor.</span></li>
+              <li><i class="fa-solid fa-filter-circle-dollar"></i><span><strong>Base Cero:</strong> parte de cero en cada ciclo y prioriza por unidades de decisión.</span></li>
+              <li><i class="fa-solid fa-diagram-project"></i><span><strong>Beyond Budgeting:</strong> pronósticos móviles mensuales o trimestrales; deciden los líderes de área con autonomía.</span></li>
+            </ul>
+            <div class="card-foot"><span class="go-label">Comparativo rápido <i class="fa-solid fa-arrow-right"></i></span></div>
+          </div>
+
+          <div class="concept-card c-plum">
+            <div class="card-top">
+              <div class="icon-badge"><i class="fa-solid fa-bullseye"></i></div>
+            </div>
+            <h3>Aprendizaje y aplicación</h3>
+            <ul class="role-list">
+              <li><i class="fa-solid fa-filter-circle-dollar"></i><span><strong>Implementar</strong> el ZBB para eliminar ineficiencias y reasignar fondos.</span></li>
+              <li><i class="fa-solid fa-people-arrows"></i><span><strong>Aplicar</strong> los principios de Beyond Budgeting: liderazgo descentralizado y metas relativas.</span></li>
+              <li><i class="fa-solid fa-chart-line"></i><span><strong>Diseñar</strong> control presupuestal con ejecución real y Rolling Forecasts.</span></li>
+              <li><i class="fa-solid fa-award"></i><span><strong>Producto:</strong> "Presupuesto con tope" (60 %), ajustado a mitad de año, con justificación de 400 a 800 caracteres.</span></li>
+            </ul>
+            <div class="card-foot"><span class="go-label">Del concepto a la decisión <i class="fa-solid fa-arrow-right"></i></span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="footer">
+      <strong>Gerencia del Talento Humano</strong> · Especialización en Gerencia del Talento Humano y Desarrollo Organizacional · Universidad de Córdoba<br>
+      Creado por: Centro de Innovación en TIC para el Apoyo a la Academia, CINTIA
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
