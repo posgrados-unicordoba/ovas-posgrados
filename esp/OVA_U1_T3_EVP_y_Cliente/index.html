@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 3: Diseño de sistemas de gestión del talento humano orientados a la satisfacción del cliente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            important: '#ova-embed',
+            corePlugins: { preflight: false }
+        };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="ova-embed">
+    <div class="mobile-header">
+        <div class="flex items-center gap-4">
+            <div class="logo-orb" style="width:82px;height:82px;margin:0;"><img src="assets/img/logo-circular.png" alt="CINTIA - Centro de Innovación en TIC para Apoyo a la Academia"></div>
+            <div>
+                <p class="eyebrow">Especialización en Gerencia del Talento Humano y Desarrollo Organizacional</p>
+                <h1 class="text-green-800 font-extrabold text-lg m-0">Gerencia del Talento Humano</h1>
+            </div>
+        </div>
+        <label for="mobile-nav" class="sr-only">Ir a la sección</label>
+        <select id="mobile-nav" class="mt-4 w-full rounded-xl border border-slate-300 bg-white p-3 font-semibold text-slate-700">
+            <option value="introduccion">Introducción</option>
+            <option value="objetivos">Objetivos</option>
+            <option value="contenido">Contenido</option>
+            <option value="actividad">Actividad</option>
+            <option value="evaluacion">Autoevaluación</option>
+            <option value="recursos">Recursos</option>
+            <option value="bibliografia">Bibliografía</option>
+        </select>
+    </div>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand-shell">
+                <div class="logo-orb"><img src="assets/img/logo-circular.png" alt="CINTIA - Centro de Innovación en TIC para Apoyo a la Academia"></div>
+                <div class="brand-copy">
+                    <p class="eyebrow">Especialización en Gerencia del Talento Humano y Desarrollo Organizacional</p>
+                    <h1>Gerencia del Talento Humano</h1>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="sidebar-link active" data-target="introduccion"><i class="fa-solid fa-users-viewfinder"></i> Introducción</a>
+                <a href="#" class="sidebar-link" data-target="objetivos"><i class="fa-solid fa-bullseye"></i> Objetivos</a>
+                <a href="#" class="sidebar-link" data-target="contenido"><i class="fa-solid fa-sitemap"></i> Contenido</a>
+                <a href="#" class="sidebar-link" data-target="actividad"><i class="fa-solid fa-route"></i> Actividad</a>
+                <a href="#" class="sidebar-link" data-target="evaluacion"><i class="fa-solid fa-clipboard-check"></i> Autoevaluación</a>
+                <a href="#" class="sidebar-link" data-target="recursos"><i class="fa-solid fa-box-open"></i> Recursos</a>
+                <a href="#" class="sidebar-link" data-target="bibliografia"><i class="fa-solid fa-book-open"></i> Bibliografía</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+            <div class="content-stage">
+                <!-- ============ INTRODUCCIÓN ============ -->
+                <section id="introduccion" class="content-pane active">
+                    <div class="hero">
+                        <p class="text-sm font-bold uppercase tracking-widest opacity-90"><i class="fa-solid fa-seedling mr-2"></i>Unidad 1 - Tema 3</p>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight mt-3 mb-4">Diseño de sistemas de gestión del talento humano orientados a la satisfacción del cliente</h2>
+                        <p class="text-lg leading-relaxed opacity-95">En la economía de servicios actual, el cliente externo no puede estar satisfecho si el 'cliente interno' (el colaborador) no se siente valorado y respaldado. Este tema introduce la Cadena de Valor del Servicio y el diseño de la Propuesta de Valor al Empleado (EVP), demostrando que la calidad de la gestión humana es el motor principal de la lealtad del consumidor externo y de la sostenibilidad financiera de la organización.</p>
+                    </div>
+
+                    <div class="section-card mt-6">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Ruta del tema</p>
+                        <h3 class="mt-3 text-2xl font-extrabold" style="color: var(--heading)">Del colaborador valorado al cliente leal</h3>
+                        <div class="consultant-route">
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-link"></i></div>
+                                <h4>Cadena de Valor del Servicio</h4>
+                                <p><strong>Del empleado al cliente.</strong> La lealtad del cliente y los resultados financieros dependen de la calidad interna de la organización.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-gears"></i></div>
+                                <h4>Calidad interna</h4>
+                                <p><strong>El eslabón base.</strong> Selección, capacitación, herramientas y reconocimiento generan empleados satisfechos y productivos.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-handshake"></i></div>
+                                <h4>EVP y marca empleadora</h4>
+                                <p><strong>Promesa auténtica.</strong> Es el conjunto de ofertas, beneficios y valores que la empresa entrega; debe ser transparente, no una fachada.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                                <h4>Salario emocional</h4>
+                                <p><strong>Más que dinero.</strong> Flexibilidad, bienestar mental, diversidad e inclusión y oportunidades de crecimiento.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <h4>Experiencia del colaborador (EX)</h4>
+                                <p><strong>Cada punto de contacto.</strong> Mapear la jornada, del reclutamiento al offboarding, para personalizar la experiencia.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 grid md:grid-cols-3 gap-4">
+                        <div class="mini-card">
+                            <div class="hover-indicator"><i class="fa-solid fa-arrow-right"></i></div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-lg flex items-center justify-center" style="background: var(--surface-soft); color: var(--accent);"><i class="fa-solid fa-lightbulb text-lg"></i></div>
+                                <h4 class="font-bold" style="color: var(--heading)">Pregunta central</h4>
+                            </div>
+                            <p class="text-sm" style="color: var(--text)">¿Cómo influye la experiencia que vive el colaborador en la satisfacción del cliente externo y en los resultados de la organización?</p>
+                            <div class="hover-content">
+                                <p class="text-xs" style="color: var(--text)">La respuesta está en los eslabones de la Cadena de Valor del Servicio: lo que pasa dentro de la organización se refleja en lo que vive el cliente.</p>
+                            </div>
+                        </div>
+                        <div class="mini-card">
+                            <div class="hover-indicator"><i class="fa-solid fa-arrow-right"></i></div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-lg flex items-center justify-center" style="background: var(--surface-soft); color: var(--accent);"><i class="fa-solid fa-route text-lg"></i></div>
+                                <h4 class="font-bold" style="color: var(--heading)">Enfoque</h4>
+                            </div>
+                            <p class="text-sm" style="color: var(--text)">Cadena de Valor del Servicio (Heskett), Propuesta de Valor al Empleado (EVP) y experiencia del colaborador (EX).</p>
+                            <div class="hover-content">
+                                <p class="text-xs" style="color: var(--text)">Tres miradas complementarias: el modelo que conecta empleado y cliente, la promesa de la empresa y la vivencia real del colaborador.</p>
+                            </div>
+                        </div>
+                        <div class="mini-card">
+                            <div class="hover-indicator"><i class="fa-solid fa-arrow-right"></i></div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-lg flex items-center justify-center" style="background: var(--surface-soft); color: var(--accent);"><i class="fa-solid fa-award text-lg"></i></div>
+                                <h4 class="font-bold" style="color: var(--heading)">Producto esperado</h4>
+                            </div>
+                            <p class="text-sm" style="color: var(--text)">Un mapa de la jornada del colaborador, calificado etapa por etapa y comparado con el modelo de Heskett, con una reflexión de 500 a 1.000 caracteres.</p>
+                            <div class="hover-content">
+                                <p class="text-xs" style="color: var(--text)">Podrás copiar tu mapa o exportarlo a Word o PDF para tu entrega del curso.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ============ OBJETIVOS ============ -->
+                <section id="objetivos" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Objetivos de aprendizaje</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">🎯 Metas del Tema 3</h2>
+                        <p class="mt-5 leading-relaxed text-lg">Al finalizar este tema podrás conectar la gestión del talento humano con la satisfacción del cliente externo: analizar la cadena causa-efecto, diseñar una EVP auténtica y mapear la jornada del colaborador.</p>
+                    </div>
+                    <div class="mt-6 grid md:grid-cols-3 gap-6">
+                        <div class="section-card" style="border-left: 6px solid #D8EBF8;">
+                            <h3 class="font-bold text-lg" style="color: var(--heading)"><i class="fa-solid fa-link mr-2" style="color: #17a2b8;"></i>Analizar</h3>
+                            <p class="mt-2 text-sm leading-relaxed">La relación entre la satisfacción del empleado, la productividad y la fidelización del cliente final.</p>
+                        </div>
+                        <div class="section-card" style="border-left: 6px solid #D8EBF8;">
+                            <h3 class="font-bold text-lg" style="color: var(--heading)"><i class="fa-solid fa-handshake mr-2" style="color: #17a2b8;"></i>Diseñar</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Una EVP auténtica que integre beneficios, cultura y propósito para atraer talento con perfil de servicio.</p>
+                        </div>
+                        <div class="section-card" style="border-left: 6px solid #D8EBF8;">
+                            <h3 class="font-bold text-lg" style="color: var(--heading)"><i class="fa-solid fa-map-location-dot mr-2" style="color: #17a2b8;"></i>Mapear</h3>
+                            <p class="mt-2 text-sm leading-relaxed">La jornada del colaborador para identificar los momentos críticos que impactan la promesa de valor de la marca.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ============ CONTENIDO ============ -->
+                <section id="contenido" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Contenido desarrollado</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">📚 Gestión humana que genera valor para el cliente</h2>
+                        <p class="mt-4 leading-relaxed">Este tema recorre tres ideas que se encadenan: la <strong>Cadena de Valor del Servicio</strong>, la <strong>Propuesta de Valor al Empleado (EVP)</strong> con su salario emocional y la <strong>experiencia del colaborador (EX)</strong> como forma de diseñar los sistemas de gestión humana.</p>
+                    </div>
+
+                    <!-- Idea clave (parafraseada, no es cita textual) -->
+                    <div class="mt-6 key-idea">
+                        <div class="ki-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <div>
+                            <p class="text-xs font-bold uppercase tracking-widest opacity-80 m-0">Idea clave</p>
+                            <p class="text-lg font-medium mt-1 mb-0 leading-relaxed">Cuando el colaborador se siente respaldado y valorado, el cliente final lo percibe en la calidad del servicio.</p>
+                        </div>
+                    </div>
+
+                    <!-- Cadena de Heskett interactiva -->
+                    <div class="mt-6 section-card">
+                        <h3 class="text-xl font-bold mb-1" style="color: var(--heading)">🔗 La Cadena de Valor del Servicio, eslabón por eslabón</h3>
+                        <p class="text-xs mb-5" style="color: #6c757d;"><i class="fa-solid fa-hand-pointer mr-1"></i>Toca cada eslabón para ver cómo se conecta con el siguiente.</p>
+                        <div class="chain" id="chainExplore" role="tablist" aria-label="Eslabones de la Cadena de Valor del Servicio"></div>
+                        <div class="chain-detail" id="chainDetail" role="tabpanel" aria-live="polite"></div>
+                        <p class="loop-note"><i class="fa-solid fa-rotate"></i> Cuando todos los eslabones funcionan, se cierra el círculo virtuoso del servicio.</p>
+                    </div>
+
+                    <!-- Flip Cards: 4 elementos de la calidad interna -->
+                    <div class="mt-6 section-card">
+                        <h3 class="text-xl font-bold mb-2" style="color: var(--heading)">🔄 Los 4 elementos de la calidad interna</h3>
+                        <p class="text-xs mb-6" style="color: #6c757d;"><i class="fa-solid fa-hand-pointer mr-1"></i>Pasa el cursor o toca cada tarjeta para ver el detalle.</p>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div class="flip-card">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <i class="fa-solid fa-user-check text-2xl mb-3"></i>
+                                        <h4 class="font-bold text-sm uppercase tracking-wide">Selección adecuada</h4>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <i class="fa-solid fa-user-check text-xl mb-2" style="color: #374151;"></i>
+                                        <p class="text-xs leading-relaxed">Atraer y elegir a las personas con el perfil que el servicio requiere.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flip-card">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <i class="fa-solid fa-graduation-cap text-2xl mb-3"></i>
+                                        <h4 class="font-bold text-sm uppercase tracking-wide">Capacitación de calidad</h4>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <i class="fa-solid fa-graduation-cap text-xl mb-2" style="color: #374151;"></i>
+                                        <p class="text-xs leading-relaxed">Desarrollar las competencias que el colaborador necesita para servir bien.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flip-card">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <i class="fa-solid fa-toolbox text-2xl mb-3"></i>
+                                        <h4 class="font-bold text-sm uppercase tracking-wide">Herramientas de apoyo efectivas</h4>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <i class="fa-solid fa-toolbox text-xl mb-2" style="color: #374151;"></i>
+                                        <p class="text-xs leading-relaxed">Darle los recursos y sistemas para hacer su trabajo sin obstáculos.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flip-card">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <i class="fa-solid fa-award text-2xl mb-3"></i>
+                                        <h4 class="font-bold text-sm uppercase tracking-wide">Reconocimiento genuino</h4>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <i class="fa-solid fa-award text-xl mb-2" style="color: #374151;"></i>
+                                        <p class="text-xs leading-relaxed">Valorar de forma real y coherente el aporte de cada persona.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Acordeón de las tres partes -->
+                    <div class="mt-6 section-card">
+                        <h3 class="text-xl font-bold mb-6" style="color: var(--heading)">📖 Desarrollo temático</h3>
+                        <div class="space-y-3">
+                            <div class="border rounded-lg overflow-hidden" style="border-color: var(--line);">
+                                <button class="accordion-btn w-full px-5 py-4 text-left font-semibold flex justify-between items-center gap-3" style="background: var(--surface-soft); color: #374151;" aria-expanded="false">
+                                    <span><i class="fa-solid fa-link mr-2"></i>Parte 1: La cadena de valor del servicio (Service-Profit Chain)</span>
+                                    <i class="fa-solid fa-chevron-down transition-transform"></i>
+                                </button>
+                                <div class="accordion-content hidden px-5 py-4 bg-white">
+                                    <p class="text-sm leading-relaxed m-0">Este modelo, propuesto por investigadores de Harvard como Heskett, postula que los resultados financieros superiores y el crecimiento organizacional están impulsados por la lealtad del cliente. A su vez, esta lealtad es el resultado de la satisfacción del cliente, la cual proviene del valor percibido del servicio. El eslabón fundamental es la calidad interna de la organización: si el sistema de gestión humana proporciona una selección adecuada, capacitación de calidad, herramientas de apoyo efectivas y reconocimiento genuino, los empleados estarán más satisfechos y serán más productivos, cerrando el círculo virtuoso del servicio.</p>
+                                </div>
+                            </div>
+                            <div class="border rounded-lg overflow-hidden" style="border-color: var(--line);">
+                                <button class="accordion-btn w-full px-5 py-4 text-left font-semibold flex justify-between items-center gap-3" style="background: var(--surface-soft); color: #374151;" aria-expanded="false">
+                                    <span><i class="fa-solid fa-handshake mr-2"></i>Parte 2: Propuesta de Valor al Empleado (EVP) y marca empleadora</span>
+                                    <i class="fa-solid fa-chevron-down transition-transform"></i>
+                                </button>
+                                <div class="accordion-content hidden px-5 py-4 bg-white">
+                                    <p class="text-sm leading-relaxed m-0">La EVP es el 'corazón' del Employer Branding. Es el conjunto único de ofertas, beneficios y valores que una empresa entrega a cambio de las competencias y el compromiso de sus colaboradores. Para que una EVP sea efectiva, debe ser transparente y auténtica, reflejando la experiencia real dentro de la empresa y no solo una fachada de marketing. El diseño debe incluir elementos de 'salario emocional', como flexibilidad laboral, programas de bienestar mental, diversidad e inclusión, y oportunidades claras de crecimiento profesional (upskilling). Las empresas con una marca empleadora sólida no solo atraen mejores talentos, sino que reducen significativamente sus costos de contratación y rotación.</p>
+                                </div>
+                            </div>
+                            <div class="border rounded-lg overflow-hidden" style="border-color: var(--line);">
+                                <button class="accordion-btn w-full px-5 py-4 text-left font-semibold flex justify-between items-center gap-3" style="background: var(--surface-soft); color: #374151;" aria-expanded="false">
+                                    <span><i class="fa-solid fa-map-location-dot mr-2"></i>Parte 3: Personalización y experiencia del colaborador (EX)</span>
+                                    <i class="fa-solid fa-chevron-down transition-transform"></i>
+                                </button>
+                                <div class="accordion-content hidden px-5 py-4 bg-white">
+                                    <p class="text-sm leading-relaxed m-0">El diseño de sistemas modernos ha pasado de un enfoque genérico a uno impulsado por la experiencia (EX-driven). Esto implica mapear cada punto de contacto del empleado con la organización, desde el reclutamiento digital hasta el proceso de retiro (offboarding). Se utilizan herramientas de escucha activa y encuestas de pulso para personalizar los servicios de RR. HH. según el ciclo de vida y el perfil del colaborador. La tecnología, como la inteligencia artificial, permite ofrecer 'beneficios a la carta' y rutas de aprendizaje autodirigidas que respetan la autonomía del individuo y refuerzan su compromiso con la excelencia del servicio final.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EVP: salario emocional y efectos -->
+                    <div class="mt-6 section-card">
+                        <h3 class="text-xl font-bold mb-1" style="color: var(--heading)">💚 Una EVP auténtica: más que salario</h3>
+                        <p class="text-sm mb-4" style="color: var(--text);">El salario emocional complementa la compensación económica. Estos son los elementos que el diseño de la EVP debe incluir:</p>
+                        <div class="perk-grid">
+                            <div class="perk"><i class="fa-solid fa-clock-rotate-left"></i><div><strong>Flexibilidad laboral</strong><span>Formas de trabajo que se ajustan a la vida del colaborador.</span></div></div>
+                            <div class="perk"><i class="fa-solid fa-spa"></i><div><strong>Bienestar mental</strong><span>Programas que cuidan la salud emocional.</span></div></div>
+                            <div class="perk"><i class="fa-solid fa-people-group"></i><div><strong>Diversidad e inclusión</strong><span>Un lugar donde cada persona tiene cabida.</span></div></div>
+                            <div class="perk"><i class="fa-solid fa-arrow-trend-up"></i><div><strong>Crecimiento (upskilling)</strong><span>Oportunidades claras de desarrollo profesional.</span></div></div>
+                        </div>
+                        <div class="compare-grid mt-5">
+                            <div class="c-head old"><i class="fa-solid fa-masks-theater mr-1"></i> EVP como fachada</div>
+                            <div class="c-head new"><i class="fa-solid fa-circle-check mr-1"></i> EVP auténtica</div>
+                            <div class="c-cell"><span class="c-label">Qué comunica</span>Una promesa de marketing atractiva.</div>
+                            <div class="c-cell new"><span class="c-label">Qué comunica</span>La experiencia real dentro de la empresa, de forma transparente.</div>
+                            <div class="c-cell"><span class="c-label">Qué ofrece</span>Lo mismo que la competencia, o solo salario económico.</div>
+                            <div class="c-cell new"><span class="c-label">Qué ofrece</span>Un conjunto único de ofertas, beneficios y valores, con salario emocional, cultura y propósito.</div>
+                            <div class="c-cell"><span class="c-label">Qué produce</span>Distancia entre lo prometido y lo que el colaborador vive.</div>
+                            <div class="c-cell new"><span class="c-label">Qué produce</span>Atrae mejores talentos y reduce los costos de contratación y rotación.</div>
+                        </div>
+                    </div>
+
+                    <!-- Comparativo: genérico vs EX-driven -->
+                    <div class="mt-6 section-card">
+                        <h3 class="text-xl font-bold mb-1" style="color: var(--heading)">🧭 Del enfoque genérico al enfoque EX-driven</h3>
+                        <p class="text-sm mb-4" style="color: var(--text);">Así cambia el diseño de los sistemas de gestión humana cuando se parte de la experiencia del colaborador:</p>
+                        <div class="compare-grid">
+                            <div class="c-head old"><i class="fa-solid fa-copy mr-1"></i> Enfoque genérico</div>
+                            <div class="c-head new"><i class="fa-solid fa-user-gear mr-1"></i> Enfoque EX-driven</div>
+                            <div class="c-cell"><span class="c-label">Diseño</span>El mismo proceso de RR. HH. para todos, sin distinción.</div>
+                            <div class="c-cell new"><span class="c-label">Diseño</span>Servicios personalizados según el ciclo de vida y el perfil del colaborador.</div>
+                            <div class="c-cell"><span class="c-label">Alcance</span>Se concentra en procesos aislados, como la selección.</div>
+                            <div class="c-cell new"><span class="c-label">Alcance</span>Mapea cada punto de contacto, del reclutamiento digital al offboarding.</div>
+                            <div class="c-cell"><span class="c-label">Escucha y tecnología</span>Beneficios y formación estándar para todos.</div>
+                            <div class="c-cell new"><span class="c-label">Escucha y tecnología</span>Escucha activa, encuestas de pulso e IA para 'beneficios a la carta' y rutas de aprendizaje autodirigidas.</div>
+                        </div>
+                        <p class="text-xs font-bold uppercase tracking-wide mt-5 mb-2" style="color: #6c757d;">La jornada que mapearás en la actividad</p>
+                        <div class="stage-strip">
+                            <span class="stage-chip"><i class="fa-solid fa-bullhorn"></i> Atracción</span><span class="sep"><i class="fa-solid fa-chevron-right"></i></span>
+                            <span class="stage-chip"><i class="fa-solid fa-user-check"></i> Selección</span><span class="sep"><i class="fa-solid fa-chevron-right"></i></span>
+                            <span class="stage-chip"><i class="fa-solid fa-toolbox"></i> Onboarding</span><span class="sep"><i class="fa-solid fa-chevron-right"></i></span>
+                            <span class="stage-chip"><i class="fa-solid fa-graduation-cap"></i> Desarrollo</span><span class="sep"><i class="fa-solid fa-chevron-right"></i></span>
+                            <span class="stage-chip"><i class="fa-solid fa-award"></i> Reconocimiento</span><span class="sep"><i class="fa-solid fa-chevron-right"></i></span>
+                            <span class="stage-chip"><i class="fa-solid fa-door-open"></i> Offboarding</span>
+                        </div>
+                    </div>
+
+                    <!-- Metodología y trabajo independiente (formato 088) -->
+                    <div class="mt-6 grid md:grid-cols-2 gap-6">
+                        <div class="section-card">
+                            <h3 class="text-lg font-bold mb-3" style="color: var(--heading)"><i class="fa-solid fa-chalkboard-user mr-2"></i>Metodologías activas</h3>
+                            <ul class="list-disc list-inside text-sm leading-relaxed space-y-1 m-0 p-0">
+                                <li>Aprendizaje Basado en Problemas (ABP)</li>
+                                <li>Aprendizaje Basado en Proyectos</li>
+                                <li>Learning by Doing</li>
+                                <li>Aprendizaje autónomo centrado en el estudiante</li>
+                                <li>Evaluación continua sumativa y formativa</li>
+                            </ul>
+                        </div>
+                        <div class="section-card">
+                            <h3 class="text-lg font-bold mb-3" style="color: var(--heading)"><i class="fa-solid fa-user-graduate mr-2"></i>Trabajo independiente</h3>
+                            <ul class="list-disc list-inside text-sm leading-relaxed space-y-1 m-0 p-0">
+                                <li>Lecturas asignadas</li>
+                                <li>Indagación y profundización</li>
+                                <li>Tareas y ejercicios prácticos</li>
+                                <li>Preparación para evaluaciones</li>
+                                <li>Participación en foros</li>
+                                <li>Proyectos y trabajos de curso</li>
+                                <li>Presentación y sustentación oral</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ============ ACTIVIDAD (ruta del colaborador) ============ -->
+                <section id="actividad" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Práctica</p>
+                        <h2 class="mt-4 text-2xl md:text-3xl font-extrabold" style="color: var(--heading)">🗺️ Actividad</h2>
+                        <p class="mt-3 text-sm leading-relaxed">Recorre la <strong>ruta del colaborador</strong>: 6 paradas, desde la atracción hasta el offboarding. En cada parada califica de 1 a 5 su <strong>impacto potencial en la satisfacción del cliente externo</strong> y justifica tu decisión. Al llegar a la meta, el sistema construye <strong>tu Cadena de Valor del Servicio</strong> y la compara con el modelo de Heskett.</p>
+                        <div class="notice info mt-3"><i class="fa-solid fa-bullseye mr-1" style="color: var(--accent);"></i><strong>Objetivo:</strong> identificar los momentos críticos ('momentos de la verdad') de la experiencia del colaborador y su efecto en cadena sobre el cliente externo. No hay una calificación única 'correcta': el aprendizaje está en priorizar, justificar y contrastar con el modelo. La comparación se muestra <strong>al presionar Verificar</strong>.</div>
+                    </div>
+
+                    <!-- Avance -->
+                    <div class="route-progress mt-4" id="routeProgress">
+                        <div class="rp-top">
+                            <span class="rp-label"><i class="fa-solid fa-person-walking"></i> Paradas completas: <strong id="rpDone">0</strong> de 6</span>
+                            <span class="scale-legend"><span><b>1</b> muy bajo</span><span><b>5</b> muy alto</span></span>
+                        </div>
+                        <div class="rp-bar"><span id="rpBar"></span></div>
+                        <div id="restoreNote" class="restore-note hidden" role="status"><i class="fa-solid fa-floppy-disk"></i><span>Recuperamos tu avance guardado en este dispositivo.</span><button type="button" class="link-btn restart-btn">Empezar de nuevo</button></div>
+                    </div>
+
+                    <!-- Ruta de 6 paradas -->
+                    <div class="route mt-4" id="route" aria-label="Ruta del colaborador"></div>
+
+                    <!-- Meta -->
+                    <div class="route-goal" id="routeGoal">
+                        <div class="rg-flag"><i class="fa-solid fa-flag-checkered"></i></div>
+                        <div class="rg-body">
+                            <h3 class="rg-title">Meta: tu Cadena de Valor del Servicio</h3>
+                            <p class="rg-sub" id="goalSub">Completa las 6 paradas para verificar tu mapa.</p>
+                            <div id="verifyMsg" class="mt-3 space-y-2" role="status" aria-live="polite"></div>
+                            <div class="flex flex-wrap justify-between gap-3 mt-3" id="goalBar">
+                                <button type="button" class="link-btn restart-btn"><i class="fa-solid fa-rotate-left mr-1"></i> Reiniciar actividad</button>
+                                <button id="verifyMap" type="button" class="btn-main" disabled><i class="fa-solid fa-check mr-1"></i> Verificar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Resultado -->
+                    <div id="chainResult" class="section-card no-hover mt-4 hidden">
+                        <p class="kicker">Resultado</p>
+                        <h3 class="text-lg md:text-xl font-extrabold mt-1 mb-4" style="color: var(--heading)">🔗 Tu Cadena de Valor del Servicio</h3>
+                        <p class="text-sm font-bold mt-0 mb-3" style="color: var(--text);"><i class="fa-solid fa-link mr-1" style="color: var(--accent);"></i> 1. La cadena de Heskett y tus calificaciones</p>
+                        <div class="chain chain-result" id="chainResultLinks"></div>
+                        <div class="chain-mini" id="chainMini" aria-label="Cadena de Valor del Servicio"></div>
+                        <p class="text-xs mt-4 mb-2" style="color: #6c757d;">Tus calificaciones por parada. La franja verde agrupa las 4 etapas que el modelo ubica en la calidad interna, el primer eslabón de la cadena.</p>
+                        <div class="bars" id="cmpBars"></div>
+
+                        <p class="text-sm font-bold mt-6 mb-3" style="color: var(--text);"><i class="fa-solid fa-star mr-1" style="color: #d97706;"></i> 2. Tus momentos de la verdad</p>
+                        <div class="moment-grid" id="moments"></div>
+
+                        <p class="text-sm font-bold mt-6 mb-3" style="color: var(--text);"><i class="fa-solid fa-scale-balanced mr-1" style="color: #17a2b8;"></i> 3. Comparación con el modelo de Heskett</p>
+                        <div id="cmpMsgs" class="space-y-2"></div>
+                        <div class="result-nav">
+                            <button id="editMap" type="button" class="btn-soft"><i class="fa-solid fa-pen mr-1"></i> Ajustar calificaciones</button>
+                            <button id="toReflect" type="button" class="btn-main">Siguiente: reflexión <i class="fa-solid fa-arrow-right ml-1"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Reflexión -->
+                    <div id="reflectCard" class="section-card no-hover mt-4 hidden">
+                        <button id="backToChain" type="button" class="link-btn back-link"><i class="fa-solid fa-arrow-left mr-1"></i> Volver a mi cadena</button>
+                        <p class="kicker">Último tramo</p>
+                        <h3 class="text-lg md:text-xl font-extrabold mt-1 mb-1" style="color: var(--heading)">✍️ Reflexión de comparación</h3>
+                        <p class="text-xs mt-0 mb-3" style="color: #6c757d;">Entre 500 y 1.000 caracteres con espacios.</p>
+                        <div id="reflectWrap">
+                            <div class="p-3 rounded-lg" style="background: #D8EBF8; border: 1px solid #9fd0e6;">
+                                <p class="text-sm m-0" style="color: #0c5f6b;"><strong>Consigna:</strong> ¿En qué coincide tu mapa con el modelo de Heskett y en qué difiere? Elige al menos una etapa y explica tu decisión.</p>
+                            </div>
+                            <div class="field-panel">
+                                <label for="reflectInput" class="text-xs font-bold uppercase tracking-wide" style="color: #6c757d;">Tu reflexión</label>
+                                <textarea id="reflectInput" rows="7" maxlength="1000" class="mt-2 w-full rounded-lg p-3 text-sm" style="border: 1px solid var(--line); background: var(--surface);" placeholder="Escribe aquí tu reflexión..."></textarea>
+                                <div class="counter-bar"><span id="reflectBar"></span></div>
+                                <div class="flex justify-between gap-2 mt-1"><span id="reflectHint" class="text-xs" style="color: #6c757d;">Mínimo 500 caracteres</span><span id="reflectCounter" class="text-xs" style="color: #6c757d;">0/1.000 caracteres</span></div>
+                            </div>
+                            <div id="reflectMsg" class="text-xs font-semibold mt-2" style="color: #dc2626; min-height: 1.25rem;" role="status" aria-live="polite"></div>
+                            <div class="flex justify-end mt-2">
+                                <button id="finishMap" type="button" class="btn-main" disabled><i class="fa-solid fa-file-circle-check mr-1"></i> Generar mi mapa</button>
+                            </div>
+                        </div>
+
+                        <!-- RESULTADOS -->
+                        <div id="actResults" class="hidden p-4 md:p-5 rounded-2xl" style="background: var(--surface-soft); border: 1px solid var(--accent);">
+                            <h3 class="text-lg font-extrabold m-0" style="color: var(--heading);">📄 Mi mapa de la jornada del colaborador</h3>
+                            <p class="mt-2 text-sm" style="color: var(--text);">Este es el resumen de tus calificaciones, justificaciones, la comparación con el modelo y tu reflexión. Puedes copiarlo o exportarlo para tu entrega del curso.</p>
+                            <div id="actReview" class="mt-4 space-y-3"></div>
+                            <div class="flex flex-wrap gap-3 mt-4 items-start">
+                                <button id="actCopy" type="button" class="btn-soft"><i class="fa-solid fa-copy mr-1"></i> Copiar resumen</button>
+                                <button id="actDownloadBtn" type="button" class="btn-soft" aria-haspopup="true" aria-expanded="false" aria-controls="actDownloadMenu"><i class="fa-solid fa-file-export mr-1"></i> Exportar <i class="fa-solid fa-caret-down ml-1"></i></button>
+                                <button id="editReflect" type="button" class="btn-soft"><i class="fa-solid fa-pen mr-1"></i> Editar reflexión</button>
+                                <button type="button" class="btn-main restart-btn"><i class="fa-solid fa-rotate-left mr-1"></i> Reiniciar actividad</button>
+                            </div>
+                            <div id="actDownloadMenu" class="download-menu hidden mt-3" role="menu">
+                                <button id="actDownloadWord" type="button" role="menuitem"><i class="fa-solid fa-file-word mr-2" style="color:#2563eb;"></i>Exportar a Word (.doc)</button>
+                                <button id="actDownloadPdf" type="button" role="menuitem"><i class="fa-solid fa-file-pdf mr-2" style="color:#dc2626;"></i>Exportar a PDF (.pdf)</button>
+                            </div>
+                            <p id="actCopyMsg" class="text-xs mt-2 font-semibold" style="color: var(--accent);" role="status" aria-live="polite"></p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ============ AUTOEVALUACIÓN ============ -->
+                <section id="evaluacion" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Autoevaluación</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">✅ Autoevaluación del Tema 3</h2>
+                        <p class="mt-4 leading-relaxed">Cuestionario de opción múltiple para verificar tu comprensión del tema (no calificable). Responde las 5 preguntas: selecciona una opción y presiona <strong>Siguiente</strong>; en la última pregunta presiona <strong>Verificar</strong> para ver tu puntaje, la respuesta correcta de cada pregunta y su retroalimentación.</p>
+                    </div>
+                    <div class="section-card mt-6">
+                        <div id="quiz-box">
+                            <div class="flex justify-between items-center gap-4">
+                                <h3 id="quiz-title" class="text-xl font-extrabold m-0" style="color: var(--heading);">Pregunta 1</h3>
+                                <span id="quiz-progress" class="text-sm font-bold" style="color: var(--text);">1/5</span>
+                            </div>
+                            <p id="quiz-text" class="mt-4 text-lg font-semibold" style="color: var(--text);"></p>
+                            <div id="quiz-options" class="mt-5 space-y-3"></div>
+                            <div id="quiz-message" class="mt-3 text-sm font-semibold" style="min-height: 1.25rem;" role="status" aria-live="polite"></div>
+                            <div class="mt-6 flex justify-between gap-3">
+                                <button id="quiz-prev" type="button" class="btn-soft">Anterior</button>
+                                <button id="quiz-next" type="button" class="btn-main">Siguiente</button>
+                            </div>
+                        </div>
+                        <div id="quiz-results" class="hidden p-5 rounded-2xl" style="background: var(--surface-soft); border: 1px solid var(--accent);">
+                            <h3 class="text-xl font-extrabold m-0" style="color: var(--heading);">Autoevaluación completada</h3>
+                            <p class="mt-2 font-semibold" style="color: var(--text);">Puntaje: <span id="quiz-score">0</span>/5</p>
+                            <p id="quiz-feedback" class="mt-2" style="color: var(--text);"></p>
+                            <div id="quiz-review" class="mt-5 space-y-3"></div>
+                            <button id="quiz-restart" type="button" class="btn-main mt-5"><i class="fa-solid fa-rotate-left mr-1"></i> Reiniciar</button>
+                        </div>
+                    </div>
+                    <div id="quiz-closing" class="hidden mt-6 p-6 rounded-xl" style="background: linear-gradient(135deg, var(--heading) 0%, var(--accent-deep) 100%); color: white;">
+                        <div class="flex items-start gap-4">
+                            <i class="fa-solid fa-flag-checkered text-3xl opacity-60"></i>
+                            <div>
+                                <p class="text-lg font-bold m-0">Cierre del tema</p>
+                                <p class="mt-2 mb-0 leading-relaxed opacity-95">Ya conectaste la calidad interna de la gestión humana con la satisfacción del cliente externo, a través de la Cadena de Valor del Servicio y la experiencia del colaborador. En el siguiente tema (Tema 4 de la Unidad 1) vas a poner esos sistemas en marcha y a medirlos con datos: People Analytics, costos laborales y ROI.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ============ RECURSOS ============ -->
+                <section id="recursos" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Recursos</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">📦 Recursos para profundizar</h2>
+                        <p class="mt-3 text-sm" style="color: var(--text);">Un video sobre el mapa de la jornada del colaborador, dos herramientas de IA para escuchar al cliente interno y redactar una EVP, y un documento de referencia sobre experiencia del empleado. En computador puedes escanear el QR para abrirlo en tu celular.</p>
+                    </div>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1 min-w-0">
+                                    <p class="text-[10px] font-bold uppercase tracking-widest m-0" style="color:#6c757d;">Video · metodología</p>
+                                    <h3 class="font-bold text-sm flex items-center gap-2 mt-1" style="color: var(--heading)"><i class="fa-brands fa-youtube" style="color: #ff0000;"></i> ¿Cómo hacer un Employee Journey Map?</h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">RodrigoXperience explica, en español, cómo mapear la jornada del colaborador y sus puntos de contacto. Refuerza la Parte 3 y la actividad.</p>
+                                    <a href="https://www.youtube.com/watch?v=JLsTPihkb3o" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">Ver video</a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DJLsTPihkb3o" alt="QR del video ¿Cómo hacer un Employee Journey Map?" width="80" height="80" class="rounded" style="border: 1px solid var(--line);" loading="lazy">
+                                    <p class="text-xs m-0" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1 min-w-0">
+                                    <p class="text-[10px] font-bold uppercase tracking-widest m-0" style="color:#6c757d;">Herramienta de IA · encuestas de pulso</p>
+                                    <h3 class="font-bold text-sm flex items-center gap-2 mt-1" style="color: var(--heading)"><i class="fa-solid fa-chart-column" style="color: #2563eb;"></i> Culture Amp — Engage</h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Plataforma de encuestas de pulso y compromiso con un coach de IA que resume hallazgos. Ejemplifica cómo se recolecta y analiza en tiempo real la satisfacción del cliente interno (sitio en inglés).</p>
+                                    <a href="https://www.cultureamp.com/platform/engage" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">Abrir recurso</a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https%3A%2F%2Fwww.cultureamp.com%2Fplatform%2Fengage" alt="QR de Culture Amp Engage" width="80" height="80" class="rounded" style="border: 1px solid var(--line);" loading="lazy">
+                                    <p class="text-xs m-0" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1 min-w-0">
+                                    <p class="text-[10px] font-bold uppercase tracking-widest m-0" style="color:#6c757d;">Herramienta de IA · redacción</p>
+                                    <h3 class="font-bold text-sm flex items-center gap-2 mt-1" style="color: var(--heading)"><i class="fa-solid fa-comments" style="color: #d97706;"></i> Claude (asistente conversacional)</h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Redacta borradores de EVP a partir de los valores y la cultura de una organización que describas. Revisa siempre que la propuesta refleje la experiencia real, no una fachada.</p>
+                                    <a href="https://claude.ai/" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">Abrir recurso</a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https%3A%2F%2Fclaude.ai%2F" alt="QR de Claude" width="80" height="80" class="rounded" style="border: 1px solid var(--line);" loading="lazy">
+                                    <p class="text-xs m-0" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1 min-w-0">
+                                    <p class="text-[10px] font-bold uppercase tracking-widest m-0" style="color:#6c757d;">Documento · experiencia del empleado</p>
+                                    <h3 class="font-bold text-sm flex items-center gap-2 mt-1" style="color: var(--heading)"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> PwC Colombia — HR Transformation Services</h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Portafolio de transformación del talento humano: experiencia del empleado, cultura, bienestar, analítica de personas y diversidad e inclusión ligadas a la sostenibilidad.</p>
+                                    <a href="https://www.pwc.com/co/es/advisory/gestion-del-talento/PwC-HR-TRANSFORMATION-SERVICES-2025.pdf" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">Ver documento</a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https%3A%2F%2Fwww.pwc.com%2Fco%2Fes%2Fadvisory%2Fgestion-del-talento%2FPwC-HR-TRANSFORMATION-SERVICES-2025.pdf" alt="QR del documento de PwC Colombia" width="80" height="80" class="rounded" style="border: 1px solid var(--line);" loading="lazy">
+                                    <p class="text-xs m-0" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ============ BIBLIOGRAFÍA ============ -->
+                <section id="bibliografia" class="content-pane">
+                    <div class="section-card no-hover">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Bibliografía</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">📖 Referencias bibliográficas</h2>
+                        <p class="mt-3 text-sm" style="color: var(--text);">Usa los enlaces para consultar cada referencia (en computador también puedes escanear el QR).</p>
+                    </div>
+                    <div class="mt-6 space-y-4">
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="bib-icon flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);"><i class="fa-solid fa-newspaper"></i></div>
+                                <div class="flex-1 min-w-0">
+                                    <p class="font-bold text-sm m-0" style="color: var(--heading);">Heskett, J. L., Jones, T. O., Loveman, G. W., Sasser, W. E., Jr. y Schlesinger, L. A. (1994).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">Putting the Service-Profit Chain to Work. Harvard Business Review. <span class="not-italic text-xs" style="color: #6c757d;">(Reeditado por HBR en 2008)</span></p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://hbr.org/2008/07/putting-the-service-profit-chain-to-work" target="_blank" rel="noopener" class="bib-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver artículo</a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=90x90&data=https%3A%2F%2Fhbr.org%2F2008%2F07%2Fputting-the-service-profit-chain-to-work" alt="QR Heskett et al. (1994)" width="90" height="90" class="rounded" style="border: 1px solid var(--line);" loading="lazy">
+                                    <p class="text-xs m-0" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="bib-icon flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);"><i class="fa-solid fa-book"></i></div>
+                                <div class="flex-1 min-w-0">
+                                    <p class="font-bold text-sm m-0" style="color: var(--heading);">Ulrich, D. y Brockbank, W. (2005).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">The HR Value Proposition. Harvard Business School Press.</p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://www.rbl.net/insights/books/the-hr-value-proposition" target="_blank" rel="noopener" class="bib-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver ficha del libro</a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=90x90&data=https%3A%2F%2Fwww.rbl.net%2Finsights%2Fbooks%2Fthe-hr-value-proposition" alt="QR Ulrich y Brockbank (2005)" width="90" height="90" class="rounded" style="border: 1px solid var(--line);" loading="lazy">
+                                    <p class="text-xs m-0" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="bib-icon flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);"><i class="fa-solid fa-book"></i></div>
+                                <div class="flex-1 min-w-0">
+                                    <p class="font-bold text-sm m-0" style="color: var(--heading);">Alles, M. (2007).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">Comportamiento organizacional: cómo lograr un cambio cultural a través de gestión por competencias. Ediciones Granica.</p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://www.marcialpons.es/libros/comportamiento-organizacional/9789506414993/" target="_blank" rel="noopener" class="bib-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver ficha del libro</a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=90x90&data=https%3A%2F%2Fwww.marcialpons.es%2Flibros%2Fcomportamiento-organizacional%2F9789506414993%2F" alt="QR Alles, Comportamiento organizacional" width="90" height="90" class="rounded" style="border: 1px solid var(--line);" loading="lazy">
+                                    <p class="text-xs m-0" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="bib-icon flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);"><i class="fa-solid fa-globe"></i></div>
+                                <div class="flex-1 min-w-0">
+                                    <p class="font-bold text-sm m-0" style="color: var(--heading);">Softland Colombia (2025, 9 de mayo).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">Desafíos y estrategias en la gestión del talento humano en Colombia.</p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://softland.com/co/desafios-y-estrategias-en-la-gestion-del-talento-humano-en-colombia/" target="_blank" rel="noopener" class="bib-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver artículo</a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=90x90&data=https%3A%2F%2Fsoftland.com%2Fco%2Fdesafios-y-estrategias-en-la-gestion-del-talento-humano-en-colombia%2F" alt="QR Softland Colombia (2025)" width="90" height="90" class="rounded" style="border: 1px solid var(--line);" loading="lazy">
+                                    <p class="text-xs m-0" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section-card border-l-4" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="bib-icon flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);"><i class="fa-solid fa-file-pdf"></i></div>
+                                <div class="flex-1 min-w-0">
+                                    <p class="font-bold text-sm m-0" style="color: var(--heading);">PwC Colombia (2025).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">HR Transformation Services: transformación del talento humano alineada a la estrategia y la aceleración digital.</p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://www.pwc.com/co/es/advisory/gestion-del-talento/PwC-HR-TRANSFORMATION-SERVICES-2025.pdf" target="_blank" rel="noopener" class="bib-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver documento</a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=90x90&data=https%3A%2F%2Fwww.pwc.com%2Fco%2Fes%2Fadvisory%2Fgestion-del-talento%2FPwC-HR-TRANSFORMATION-SERVICES-2025.pdf" alt="QR PwC Colombia (2025)" width="90" height="90" class="rounded" style="border: 1px solid var(--line);" loading="lazy">
+                                    <p class="text-xs m-0" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <footer class="mt-10 pb-10 text-center">
+                    <p class="text-slate-600 font-medium m-0">Creado por:</p>
+                    <p class="font-bold text-lg my-1" style="color: var(--heading)">Centro de innovación en TIC para el apoyo a la academia, CINTIA</p>
+                    <p class="text-slate-500 text-sm m-0">Universidad de Córdoba</p>
+                </footer>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="assets/js/pdf-lite.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

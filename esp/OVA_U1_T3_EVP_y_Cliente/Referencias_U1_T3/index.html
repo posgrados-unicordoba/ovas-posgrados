@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Referencias bibliográficas — Unidad 1, Tema 3: Gerencia del Talento Humano</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Íconos (SVG locales, sin dependencias externas) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M6.5 17A2.5 2.5 0 0 0 4 19.5 2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+  <symbol id="i-article" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+</svg>
+
+<div id="ova-embed">
+  <div class="refs-shell">
+
+    <header class="refs-header">
+      <div class="header-row">
+        <div>
+          <div class="header-title">
+            <div class="header-icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></div>
+            <h1>Referencias bibliográficas</h1>
+          </div>
+          <p class="header-sub">Unidad 1 · Tema 3: Diseño de sistemas de gestión del talento humano orientados a la satisfacción del cliente</p>
+          <div class="header-meta">
+            <span><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg> Gerencia del Talento Humano</span>
+            <span><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg> Universidad de Córdoba</span>
+            <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Montería</span>
+          </div>
+        </div>
+        <div class="no-print">
+          <button id="print-btn" type="button" class="print-btn">
+            <svg class="icon" aria-hidden="true"><use href="#i-print"/></svg> Imprimir referencias
+          </button>
+        </div>
+      </div>
+      <div class="header-glow-teal" aria-hidden="true"></div>
+      <div class="header-glow-green" aria-hidden="true"></div>
+    </header>
+
+    <div class="intro-note">
+      <p>
+        Estas son las <strong>5 referencias bibliográficas</strong> del Tema 3 de la Unidad 1. Abordan la
+        <strong>cadena de valor del servicio</strong>, la <strong>propuesta de valor de recursos humanos</strong>,
+        la gestión por competencias y la <strong>experiencia del colaborador</strong> en las organizaciones colombianas.
+        Cada tarjeta incluye el enlace a la fuente y su código QR para consultarla desde el celular.
+      </p>
+    </div>
+
+    <main class="refs-body">
+      <section class="filter-panel no-print" aria-label="Buscar y filtrar referencias">
+        <label class="filter-label" for="reference-search">Buscar</label>
+        <input id="reference-search" type="search" placeholder="Escribe autor, título o palabra clave" class="search-input" autocomplete="off">
+        <p class="filter-label filter-label--gap" id="type-label">Filtrar por tipo · <span id="results-count" aria-live="polite">5 referencias</span></p>
+        <div class="chip-row" role="group" aria-labelledby="type-label">
+          <button class="filter-chip is-active" type="button" data-type="" aria-pressed="true">
+            <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg> Todos
+          </button>
+          <button class="filter-chip" type="button" data-type="libro" aria-pressed="false">
+            <svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> Libros
+          </button>
+          <button class="filter-chip" type="button" data-type="articulo" aria-pressed="false">
+            <svg class="icon" aria-hidden="true"><use href="#i-article"/></svg> Artículos
+          </button>
+          <button class="filter-chip" type="button" data-type="documento" aria-pressed="false">
+            <svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg> Documentos
+          </button>
+        </div>
+      </section>
+
+      <section class="refs-grid" id="references-container" aria-label="Listado de referencias">
+
+        <article class="reference-card fade-in" data-type="articulo">
+          <div class="card-top">
+            <div>
+              <p class="ref-eyebrow">Referencia 01</p>
+              <h2 class="ref-title">Putting the Service-Profit Chain to Work</h2>
+            </div>
+            <span class="type-pill type-pill--articulo">Artículo</span>
+          </div>
+          <p class="ref-citation">Heskett, J. L., Jones, T. O., Loveman, G. W., Sasser, W. E., Jr. y Schlesinger, L. A. (1994). Putting the service-profit chain to work. <em>Harvard Business Review</em>, <em>72</em>(2), 164-174. (Reeditado por HBR en 2008).</p>
+          <div class="ref-actions">
+            <a href="https://hbr.org/2008/07/putting-the-service-profit-chain-to-work" target="_blank" rel="noopener noreferrer" class="ref-link">
+              <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg> Ver fuente
+            </a>
+            <div class="qr-box">
+              <img src="assets/img/qr-01.png" alt="Código QR del artículo de Heskett et al. (1994)" width="80" height="80" loading="lazy">
+              <span>Escanear</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="reference-card reference-card--teal fade-in" data-type="libro">
+          <div class="card-top">
+            <div>
+              <p class="ref-eyebrow">Referencia 02</p>
+              <h2 class="ref-title">The HR Value Proposition</h2>
+            </div>
+            <span class="type-pill type-pill--libro">Libro</span>
+          </div>
+          <p class="ref-citation">Ulrich, D. y Brockbank, W. (2005). <em>The HR value proposition</em>. Harvard Business School Press.</p>
+          <div class="ref-actions">
+            <a href="https://www.rbl.net/insights/books/the-hr-value-proposition" target="_blank" rel="noopener noreferrer" class="ref-link">
+              <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg> Ver fuente
+            </a>
+            <div class="qr-box">
+              <img src="assets/img/qr-02.png" alt="Código QR del libro de Ulrich y Brockbank (2005)" width="80" height="80" loading="lazy">
+              <span>Escanear</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="reference-card reference-card--deep fade-in" data-type="libro">
+          <div class="card-top">
+            <div>
+              <p class="ref-eyebrow">Referencia 03</p>
+              <h2 class="ref-title">Comportamiento organizacional</h2>
+            </div>
+            <span class="type-pill type-pill--libro">Libro</span>
+          </div>
+          <p class="ref-citation">Alles, M. A. (2007). <em>Comportamiento organizacional: cómo lograr un cambio cultural a través de gestión por competencias</em>. Ediciones Granica.</p>
+          <div class="ref-actions">
+            <a href="https://www.marcialpons.es/libros/comportamiento-organizacional/9789506414993/" target="_blank" rel="noopener noreferrer" class="ref-link">
+              <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg> Ver fuente
+            </a>
+            <div class="qr-box">
+              <img src="assets/img/qr-03.png" alt="Código QR del libro de Alles (2007)" width="80" height="80" loading="lazy">
+              <span>Escanear</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="reference-card reference-card--aqua fade-in" data-type="articulo">
+          <div class="card-top">
+            <div>
+              <p class="ref-eyebrow">Referencia 04</p>
+              <h2 class="ref-title">Desafíos y estrategias en la gestión del talento humano en Colombia</h2>
+            </div>
+            <span class="type-pill type-pill--articulo">Artículo</span>
+          </div>
+          <p class="ref-citation">Softland Colombia. (2025, 9 de mayo). <em>Desafíos y estrategias en la gestión del talento humano en Colombia</em>. Softland.</p>
+          <div class="ref-actions">
+            <a href="https://softland.com/co/desafios-y-estrategias-en-la-gestion-del-talento-humano-en-colombia/" target="_blank" rel="noopener noreferrer" class="ref-link">
+              <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg> Ver fuente
+            </a>
+            <div class="qr-box">
+              <img src="assets/img/qr-04.png" alt="Código QR del artículo de Softland Colombia (2025)" width="80" height="80" loading="lazy">
+              <span>Escanear</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="reference-card fade-in" data-type="documento">
+          <div class="card-top">
+            <div>
+              <p class="ref-eyebrow">Referencia 05</p>
+              <h2 class="ref-title">HR Transformation Services</h2>
+            </div>
+            <span class="type-pill type-pill--documento">Documento</span>
+          </div>
+          <p class="ref-citation">PwC Colombia. (2025). <em>HR Transformation Services: transformación del talento humano alineada a la estrategia y la aceleración digital</em> [Documento PDF]. PwC.</p>
+          <div class="ref-actions">
+            <a href="https://www.pwc.com/co/es/advisory/gestion-del-talento/PwC-HR-TRANSFORMATION-SERVICES-2025.pdf" target="_blank" rel="noopener noreferrer" class="ref-link">
+              <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg> Ver fuente
+            </a>
+            <div class="qr-box">
+              <img src="assets/img/qr-05.png" alt="Código QR del documento de PwC Colombia (2025)" width="80" height="80" loading="lazy">
+              <span>Escanear</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-state" id="empty-state" hidden>No hay referencias para mostrar con los filtros seleccionados.</div>
+      </section>
+    </main>
+
+    <footer class="refs-footer">
+      <p class="footer-line-strong">Centro de Innovación en TIC para el Apoyo a la Academia, CINTIA</p>
+      <p class="footer-line">Universidad de Córdoba · Gerencia del Talento Humano</p>
+    </footer>
+
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
