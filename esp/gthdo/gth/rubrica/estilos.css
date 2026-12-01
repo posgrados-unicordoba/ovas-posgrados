@@ -199,10 +199,12 @@ body {
 #ova-embed .crit-badge--2 { background: var(--blue); }
 #ova-embed .crit-badge--3 { background: var(--blue-deep); }
 #ova-embed .crit-badge--4 { background: var(--accent-deep); }
+#ova-embed .crit-badge--5 { background: var(--accent); }
 #ova-embed .crit-row--1 .crit-cell { border-left-color: var(--accent); }
 #ova-embed .crit-row--2 .crit-cell { border-left-color: var(--blue); }
 #ova-embed .crit-row--3 .crit-cell { border-left-color: var(--blue-deep); }
 #ova-embed .crit-row--4 .crit-cell { border-left-color: var(--accent-deep); }
+#ova-embed .crit-row--5 .crit-cell { border-left-color: var(--accent); }
 
 #ova-embed .level-cell {
   padding: 1rem;

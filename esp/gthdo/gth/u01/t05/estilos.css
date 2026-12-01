@@ -442,3 +442,13 @@ body { margin: 0; }
 #ova-embed .flip-card-back h4 { margin-top: 0; }
 #ova-embed .flip-card-back p { margin-top: 0; margin-bottom: 0; }
 
+
+/* Pantallas de 2 elementos en la actividad (criterio 3 de la lista de verificación de CINTIA). */
+#ova-embed .pantallas-nav { display: flex; justify-content: space-between; align-items: center; gap: .75rem; margin-top: 1.25rem; flex-wrap: wrap; }
+#ova-embed .pantallas-aviso { margin: 0 0 .5rem; font-size: .875rem; font-weight: 700; color: var(--heading, #2f5d2b); }
+#ova-embed .pantallas-nav .pantallas-aviso { margin: 0; }
+#ova-embed .pantallas-nav button:disabled { opacity: .45; cursor: not-allowed; }
+/* Cajas de la actividad con borde de 2 px (criterio de bordes de CINTIA). */
+#ova-embed .finding { border-width: 2px; }
+#ova-embed .finding-text:focus { outline: none; }
+#ova-embed .finding-text:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
