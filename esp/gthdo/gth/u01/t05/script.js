@@ -264,6 +264,7 @@
             started: false,
             diagSel: FINDINGS.map(function () { return null; }),
             diagVerified: false,
+            diagPage: 0,
             phases: PHASES.map(function () { return { sel: null, just: '', verified: false }; }),
             phaseIdx: 0,
             summary: false,
@@ -366,24 +367,37 @@
     /* ---- Paso 1 ---- */
     $('startDiag').addEventListener('click', function () { S.started = true; renderStepper(); goStep(2); });
 
-    /* ---- Paso 2: Diagnóstico ---- */
-    function renderFindings() {
-        $('findings').innerHTML = FINDINGS.map(function (f, i) {
-            var sel = S.diagSel[i], cls = '';
-            var fb = '';
+    /* ---- Paso 2: Diagnóstico ----
+       Criterio 3 de CINTIA: máximo 2 hallazgos por pantalla, con Anterior y Siguiente.
+       Verificar y Continuar se ven solo en la última pantalla. */
+    var DIAG_PER = 2;
+    var DIAG_PAGES = Math.ceil(FINDINGS.length / DIAG_PER);
+    function pageOf(i) { return Math.floor(i / DIAG_PER); }
+    function listPages(nums) {
+        var pg = [];
+        nums.forEach(function (n) { var p = pageOf(n - 1) + 1; if (pg.indexOf(p) < 0) pg.push(p); });
+        return pg;
+    }
+    function joinY(a) { return a.length < 2 ? String(a[0]) : a.slice(0, -1).join(', ') + ' y ' + a[a.length - 1]; }
+    function renderFindings(focusSel) {
+        var from = S.diagPage * DIAG_PER, to = Math.min(from + DIAG_PER, FINDINGS.length);
+        var html = '';
+        for (var i = from; i < to; i++) {
+            var f = FINDINGS[i], sel = S.diagSel[i], cls = '', fb = '';
             if (S.diagVerified) {
                 var ok = sel === f.k;
                 cls = ok ? ' is-ok' : ' is-bad';
                 fb = '<p class="fb-line ' + (ok ? 'ok' : 'bad') + '"><i class="fa-solid ' + (ok ? 'fa-circle-check' : 'fa-circle-xmark') + '"></i><span>' + esc(ok ? f.ok : f.bad) + '</span></p>';
             }
-            return '<div class="finding' + cls + '">' +
-                '<p class="finding-text"><span class="finding-num">' + (i + 1) + '</span><span>' + esc(f.t) + '</span></p>' +
+            html += '<div class="finding' + cls + '">' +
+                '<p class="finding-text" tabindex="-1"><span class="finding-num">' + (i + 1) + '</span><span>' + esc(f.t) + '</span></p>' +
                 '<div class="choice-row" role="radiogroup" aria-label="Clasificación del hallazgo ' + (i + 1) + '">' +
                 CHOICES.map(function (c) {
                     var on = sel === c.id;
                     return '<button type="button" class="choice-btn' + (on ? ' selected' : '') + '" role="radio" aria-checked="' + on + '" data-f="' + i + '" data-c="' + c.id + '"><i class="fa-solid ' + c.icon + '"></i><span>' + c.label + '</span></button>';
                 }).join('') + '</div>' + fb + '</div>';
-        }).join('');
+        }
+        $('findings').innerHTML = html;
         $('findings').querySelectorAll('.choice-btn').forEach(function (b) {
             b.addEventListener('click', function () {
                 var i = +b.dataset.f;
@@ -391,22 +405,46 @@
                 S.diagSel[i] = b.dataset.c;
                 if (S.diagVerified) {
                     S.diagVerified = false;
-                    flashMsg($('diagMsg'), 'Cambiaste una respuesta: presiona Verificar de nuevo.');
+                    flashMsg($('diagMsg'), 'Cambiaste una respuesta: presiona Verificar de nuevo en la pantalla ' + DIAG_PAGES + '.');
                 }
-                renderDiag(); onChange();
+                renderDiag('.choice-btn[data-f="' + i + '"][data-c="' + b.dataset.c + '"]'); onChange();
             });
         });
+        // Al redibujar, el foco vuelve al botón que se pulsó (navegación con teclado)
+        if (focusSel) { var el = $('findings').querySelector(focusSel); if (el) el.focus({ preventScroll: true }); }
+        // Barra de pantallas
+        var last = S.diagPage === DIAG_PAGES - 1;
+        $('diagPageLabel').textContent = 'Pantalla ' + (S.diagPage + 1) + ' de ' + DIAG_PAGES + (to - from > 1 ? ' · hallazgos ' + (from + 1) + ' y ' + to : ' · hallazgo ' + to);
+        $('diagPagePrev').disabled = S.diagPage === 0;
+        $('diagPageNext').disabled = last;
+        $('diagPageNext').style.visibility = last ? 'hidden' : '';
+        $('diagVerify').style.display = last ? '' : 'none';
+        $('diagNext').style.display = last ? '' : 'none';
     }
-    function renderDiag() {
-        renderFindings();
+    function goDiagPage(n, focus) {
+        S.diagPage = Math.max(0, Math.min(DIAG_PAGES - 1, n));
+        renderDiag();
+        if (focus) {
+            var t = $('findings').querySelector('.finding-text');
+            if (t) { t.focus({ preventScroll: true }); scrollToEl($('findings')); }
+        }
+    }
+    $('diagPagePrev').addEventListener('click', function () { goDiagPage(S.diagPage - 1, true); });
+    $('diagPageNext').addEventListener('click', function () { goDiagPage(S.diagPage + 1, true); });
+    function renderDiag(focusSel) {
+        renderFindings(focusSel);
         var all = diagOk();
         $('diagNext').disabled = !all;
         var sc = $('diagScore'), res = $('diagResult');
-        if (S.diagVerified) {
+        var last = S.diagPage === DIAG_PAGES - 1;
+        if (S.diagVerified && last) {
             var n = S.diagSel.filter(function (s, i) { return s === FINDINGS[i].k; }).length;
+            var bad = [];
+            S.diagSel.forEach(function (s, i) { if (s !== FINDINGS[i].k) bad.push(i + 1); });
+            var revisa = bad.length ? 'Revisa ' + (bad.length > 1 ? 'los hallazgos ' : 'el hallazgo ') + joinY(bad) + ' (' + (listPages(bad).length > 1 ? 'pantallas ' : 'pantalla ') + joinY(listPages(bad)) + '), cambia tu elección y verifica de nuevo. Continuar se habilita con los 5 hallazgos bien clasificados.' : '';
             sc.className = 'feedback-box ' + (all ? 'fb-ok' : 'fb-partial');
             sc.innerHTML = '<p class="fb-title"><i class="fa-solid ' + (all ? 'fa-circle-check' : 'fa-circle-half-stroke') + '"></i>' + n + ' de 5 hallazgos bien clasificados</p>' +
-                '<p>' + (all ? 'Clasificaste correctamente todos los hallazgos. Ya puedes continuar.' : 'Revisa los hallazgos marcados en rojo, cambia tu elección y verifica de nuevo. Continuar se habilita con los 5 hallazgos bien clasificados.') + '</p>';
+                '<p>' + (all ? 'Clasificaste correctamente todos los hallazgos. Ya puedes continuar.' : esc(revisa)) + '</p>';
             if (all) {
                 res.className = 'feedback-box fb-ok';
                 res.innerHTML = '<p class="fb-title"><i class="fa-solid fa-stethoscope"></i>Tu diagnóstico</p><p>' + esc(DIAGNOSIS) + '</p>';
@@ -419,7 +457,10 @@
     $('diagVerify').addEventListener('click', function () {
         var miss = [];
         S.diagSel.forEach(function (s, i) { if (s === null) miss.push(i + 1); });
-        if (miss.length) { flashMsg($('diagMsg'), 'Clasifica todos los hallazgos antes de verificar. Falta: ' + miss.join(', ') + '.'); return; }
+        if (miss.length) {
+            flashMsg($('diagMsg'), 'Clasifica todos los hallazgos antes de verificar. Falta: ' + joinY(miss) + ' (' + (listPages(miss).length > 1 ? 'pantallas ' : 'pantalla ') + joinY(listPages(miss)) + ').');
+            return;
+        }
         $('diagMsg').textContent = '';
         S.diagVerified = true;
         renderDiag(); onChange();

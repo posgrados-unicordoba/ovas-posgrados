@@ -19,4 +19,5 @@
 ## Historial
 | Versión | Fecha | Cambio |
 |---|---|---|
+| 1.1 | 2026-12-01 | Bibliografía: Cascio y Boudreau con el año de la 2.ª edición (2011), igual que en la bibliografía del curso |
 | 1.0 | 2026-12-01 | Versión inicial (migración al repositorio) |

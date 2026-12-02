@@ -19,4 +19,5 @@
 ## Historial
 | Versión | Fecha | Cambio |
 |---|---|---|
+| 1.1 | 2026-12-01 | Actividad, paso 2 (Diagnóstico): hallazgos en pantallas de máximo 2, con Anterior y Siguiente (criterio 3). Recursos: se agregan ChatGPT y Claude para redactar los mensajes de comunicación del cambio. Bibliografía: se retira Cascio (2020), que no está en la guía |
 | 1.0 | 2026-12-01 | Versión inicial (migración al repositorio) |

@@ -17,4 +17,5 @@
 ## Historial
 | Versión | Fecha | Cambio |
 |---|---|---|
+| 1.1 | 2026-12-01 | Se agregan las referencias de los temas 1, 2 y 3 de la Unidad 1 |
 | 1.0 | 2026-12-01 | Versión inicial (migración al repositorio) |

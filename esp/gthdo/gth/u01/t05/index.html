@@ -429,13 +429,18 @@
                     <div class="section-card act-panel mt-4 hidden" data-panel="2">
                         <p class="kicker">Paso 2 · Diagnóstico</p>
                         <h3 class="lab-title">¿Actividad sin impacto o actividad alineada a resultados?</h3>
-                        <p class="mt-2 text-sm">Clasifica cada hallazgo del caso. Cuando termines, presiona <strong>Verificar</strong> para ver la retroalimentación.</p>
+                        <p class="mt-2 text-sm">Clasifica cada hallazgo del caso. Son 5 hallazgos en 3 pantallas: avanza con <strong>Siguiente</strong> y, en la última pantalla, presiona <strong>Verificar</strong> para ver la retroalimentación.</p>
                         <div id="findings" class="finding-list"></div>
+                        <div id="diagPager" class="pantallas-nav">
+                            <button id="diagPagePrev" type="button" class="btn-soft"><i class="fa-solid fa-arrow-left mr-1"></i> Anterior</button>
+                            <p id="diagPageLabel" class="pantallas-aviso" aria-live="polite">Pantalla 1 de 3</p>
+                            <button id="diagPageNext" type="button" class="btn-main">Siguiente <i class="fa-solid fa-arrow-right ml-1"></i></button>
+                        </div>
                         <p id="diagMsg" class="act-msg" role="status" aria-live="polite"></p>
                         <div id="diagScore" class="hidden"></div>
                         <div id="diagResult" class="hidden"></div>
-                        <div class="lab-actions">
-                            <button type="button" class="btn-soft act-go" data-go="1"><i class="fa-solid fa-arrow-left mr-1"></i> Anterior</button>
+                        <div id="diagActions" class="lab-actions">
+                            <button type="button" class="btn-soft act-go" data-go="1"><i class="fa-solid fa-arrow-left mr-1"></i> Volver al caso</button>
                             <button id="diagVerify" type="button" class="btn-main"><i class="fa-solid fa-check mr-1"></i> Verificar</button>
                             <button id="diagNext" type="button" class="btn-main" disabled>Continuar <i class="fa-solid fa-arrow-right ml-1"></i></button>
                         </div>
@@ -590,7 +595,7 @@
                     <div class="section-card no-hover">
                         <p class="kicker">Recursos</p>
                         <h2 class="pane-title">📦 Recursos de apoyo</h2>
-                        <p class="mt-3 text-sm m-0">Un video, una metodología, un marco de referencia y una herramienta de IA para profundizar en el tema. Usa el botón o escanea el código QR.</p>
+                        <p class="mt-3 text-sm m-0">Un video, una metodología, un marco de referencia y tres herramientas de IA para profundizar en el tema. Usa el botón o escanea el código QR.</p>
                     </div>
                     <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div class="section-card res-card border-l-4">
@@ -628,6 +633,24 @@
                                 <a class="btn-main btn-link" href="https://miro.com/es/ai/" target="_blank" rel="noopener">Abrir herramienta <i class="fa-solid fa-arrow-up-right-from-square ml-2"></i></a>
                             </div>
                             <div class="qr-box"><img src="img/qr-04.png" alt="Código QR de Miro AI" width="90" height="90" loading="lazy" style="width:90px;height:90px;"><span>Escanear</span></div>
+                        </div>
+                        <div class="section-card res-card border-l-4">
+                            <div class="res-body">
+                                <span class="res-type"><i class="fa-solid fa-robot mr-1" style="color:#10a37f;"></i> Herramienta de IA · Asistente conversacional</span>
+                                <h3 class="res-title">ChatGPT</h3>
+                                <p class="res-desc">Úsalo para redactar los mensajes de comunicación del cambio: un borrador para cada grupo de interés (gerencia, líderes y equipos) con la misma visión. Útil para la fase 3 del plan de la actividad.</p>
+                                <a class="btn-main btn-link" href="https://chatgpt.com/" target="_blank" rel="noopener">Abrir herramienta <i class="fa-solid fa-arrow-up-right-from-square ml-2"></i></a>
+                            </div>
+                            <div class="qr-box"><img src="img/qr-10.png" alt="Código QR de ChatGPT" width="90" height="90" loading="lazy" style="width:90px;height:90px;"><span>Escanear</span></div>
+                        </div>
+                        <div class="section-card res-card border-l-4">
+                            <div class="res-body">
+                                <span class="res-type"><i class="fa-solid fa-robot mr-1" style="color:#d97706;"></i> Herramienta de IA · Asistente conversacional</span>
+                                <h3 class="res-title">Claude</h3>
+                                <p class="res-desc">Úsalo para redactar y ajustar los mensajes de comunicación del cambio según cada grupo de interés, y para anticipar las preguntas o resistencias que podrían generar.</p>
+                                <a class="btn-main btn-link" href="https://claude.ai/" target="_blank" rel="noopener">Abrir herramienta <i class="fa-solid fa-arrow-up-right-from-square ml-2"></i></a>
+                            </div>
+                            <div class="qr-box"><img src="img/qr-11.png" alt="Código QR de Claude" width="90" height="90" loading="lazy" style="width:90px;height:90px;"><span>Escanear</span></div>
                         </div>
                     </div>
                 </section>
@@ -675,15 +698,6 @@
                                 <a class="bib-link mt-3" href="https://softland.com/mx/tendencias-del-software-de-recursos-humanos-en-mexico/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver documento</a>
                             </div>
                             <div class="qr-box"><img src="img/qr-08.png" alt="Código QR del artículo de Softland" width="90" height="90" loading="lazy" style="width:90px;height:90px;"><span>Escanear</span></div>
-                        </div>
-                        <div class="section-card res-card border-l-4">
-                            <div class="bib-icon"><i class="fa-solid fa-newspaper"></i></div>
-                            <div class="res-body">
-                                <p class="bib-author">Cascio, J. (2020, 29 de abril).</p>
-                                <p class="bib-title"><em>Facing the age of chaos.</em> Medium.</p>
-                                <a class="bib-link mt-3" href="https://medium.com/@cascio/facing-the-age-of-chaos-b00687b1f51d" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver documento</a>
-                            </div>
-                            <div class="qr-box"><img src="img/qr-09.png" alt="Código QR del artículo de Jamais Cascio sobre BANI" width="90" height="90" loading="lazy" style="width:90px;height:90px;"><span>Escanear</span></div>
                         </div>
                     </div>
                 </section>

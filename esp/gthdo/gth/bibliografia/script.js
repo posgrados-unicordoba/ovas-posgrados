@@ -2,6 +2,146 @@
 
   const items = [
     {
+      tema: "t01",
+      title: "Gestión del Talento Humano: el nuevo papel de los recursos humanos",
+      type: "libro",
+      accent: "",
+      citationHtml: "Chiavenato, I. (2020). <em>Gestión del Talento Humano: el nuevo papel de los recursos humanos</em>. McGraw-Hill.",
+      note: "Búsqueda en Google Académico.",
+      url: "https://scholar.google.com/scholar?q=Chiavenato%20Gestion%20del%20Talento%20Humano%20nuevo%20papel%20recursos%20humanos",
+      qr: 'img/qr-09.png'
+    },
+    {
+      tema: "t01",
+      title: "Human Resource Champions",
+      type: "libro",
+      accent: "teal",
+      citationHtml: "Ulrich, D. (1997). <em>Human Resource Champions</em>. Harvard Business School Press.",
+      note: "Búsqueda en Google Académico.",
+      url: "https://scholar.google.com/scholar?q=Ulrich%20Human%20Resource%20Champions",
+      qr: 'img/qr-10.png'
+    },
+    {
+      tema: "t01",
+      title: "Administración de Recursos Humanos",
+      type: "libro",
+      accent: "aqua",
+      citationHtml: "Werther, W., &amp; Davis, K. (2008). <em>Administración de Recursos Humanos</em>. McGraw-Hill.",
+      note: "Búsqueda en Google Académico.",
+      url: "https://scholar.google.com/scholar?q=Werther%20Davis%20Administracion%20de%20Recursos%20Humanos",
+      qr: 'img/qr-11.png'
+    },
+    {
+      tema: "t01",
+      title: "Dirección del talento humano en la empresa",
+      type: "libro",
+      accent: "deep",
+      citationHtml: "Redondo Urina, A. E. (s. f.). <em>Dirección del talento humano en la empresa</em>.",
+      note: "Búsqueda en Google Académico.",
+      url: "https://scholar.google.com/scholar?q=Redondo%20Urina%20Direccion%20talento%20humano%20empresa",
+      qr: 'img/qr-12.png'
+    },
+    {
+      tema: "t02",
+      title: "Desarrollo del talento humano basado en competencias",
+      type: "libro",
+      accent: "",
+      citationHtml: "Alles, M. (2015). <em>Desarrollo del talento humano basado en competencias</em>. Ediciones Granica.",
+      note: "Búsqueda en Google Académico.",
+      url: "https://scholar.google.com/scholar?q=Alles%20Desarrollo%20del%20Talento%20Humano%20basado%20en%20Competencias",
+      qr: 'img/qr-13.png'
+    },
+    {
+      tema: "t02",
+      title: "Educación superior en América Latina: reflexiones y perspectivas en Administración",
+      type: "informe",
+      accent: "teal",
+      citationHtml: "Proyecto Tuning América Latina. (2014). <em>Educación superior en América Latina: reflexiones y perspectivas en Administración</em> (Informe final: competencias en Administración). Universidad de Deusto.",
+      note: "Acceso libre a la edición en inglés.",
+      url: "https://tuningacademy.org/wp-content/uploads/2014/09/Tuning-A-Latina-2013-Administration-ENGL-DIG1.pdf",
+      qr: 'img/qr-14.png'
+    },
+    {
+      tema: "t02",
+      title: "La inteligencia emocional",
+      type: "libro",
+      accent: "aqua",
+      citationHtml: "Goleman, D. (2004). <em>La inteligencia emocional</em>. Editorial Objetiva.",
+      note: "Búsqueda en Google Académico.",
+      url: "https://scholar.google.com/scholar?q=Goleman%20La%20Inteligencia%20Emocional",
+      qr: 'img/qr-15.png'
+    },
+    {
+      tema: "t02",
+      title: "Programas de onboarding: 90 días para alcanzar el éxito en tus equipos",
+      type: "web",
+      accent: "deep",
+      citationHtml: "Equipo Humano. (2022, 23 de marzo). <em>Programas de onboarding: 90 días para alcanzar el éxito en tus equipos</em>. Equipo Humano.",
+      note: "",
+      url: "https://www.equipohumano.com/programas-de-onboarding-90-dias-para-alcanzar-el-exito-en-tus-equipos/",
+      qr: 'img/qr-16.png'
+    },
+    {
+      tema: "t02",
+      title: "Gestión estratégica del talento humano en el sector público",
+      type: "libro",
+      accent: "",
+      citationHtml: "Sanabria Pulido, P. P. (Comp.). (2015). <em>Gestión estratégica del talento humano en el sector público: estado del arte, diagnóstico y recomendaciones para el caso colombiano</em>. Ediciones Uniandes.",
+      note: "",
+      url: "https://funcionpublica.gov.co/eva/admon/files/empresas/ZW1wcmVzYV83Ng==/imagenes/3189/Gesti%C3%B3n%20estrat%C3%A9gica%20del%20talento%20humano%20en%20el%20sector%20p%C3%BAblico%20estado%20del%20arte%2C%20diagn%C3%B3stico%20y%20recomendaciones%20para%20el%20caso%20colombiano.pdf",
+      qr: 'img/qr-17.png'
+    },
+    {
+      tema: "t03",
+      title: "Putting the Service-Profit Chain to Work",
+      type: "articulo",
+      accent: "teal",
+      citationHtml: "Heskett, J. L., Jones, T. O., Loveman, G. W., Sasser, W. E., Jr., &amp; Schlesinger, L. A. (1994). Putting the Service-Profit Chain to Work. <em>Harvard Business Review</em>.",
+      note: "Reeditado por HBR en 2008.",
+      url: "https://hbr.org/2008/07/putting-the-service-profit-chain-to-work",
+      qr: 'img/qr-18.png'
+    },
+    {
+      tema: "t03",
+      title: "The HR Value Proposition",
+      type: "libro",
+      accent: "aqua",
+      citationHtml: "Ulrich, D., &amp; Brockbank, W. (2005). <em>The HR Value Proposition</em>. Harvard Business School Press.",
+      note: "Ficha del libro.",
+      url: "https://www.rbl.net/insights/books/the-hr-value-proposition",
+      qr: 'img/qr-19.png'
+    },
+    {
+      tema: "t03",
+      title: "Comportamiento organizacional: cómo lograr un cambio cultural a través de gestión por competencias",
+      type: "libro",
+      accent: "deep",
+      citationHtml: "Alles, M. (2007). <em>Comportamiento organizacional: cómo lograr un cambio cultural a través de gestión por competencias</em>. Ediciones Granica.",
+      note: "Ficha del libro.",
+      url: "https://www.marcialpons.es/libros/comportamiento-organizacional/9789506414993/",
+      qr: 'img/qr-20.png'
+    },
+    {
+      tema: "t03",
+      title: "Desafíos y estrategias en la gestión del talento humano en Colombia",
+      type: "articulo",
+      accent: "",
+      citationHtml: "Softland Colombia. (2025, 9 de mayo). Desafíos y estrategias en la gestión del talento humano en Colombia. <em>Softland</em>.",
+      note: "",
+      url: "https://softland.com/co/desafios-y-estrategias-en-la-gestion-del-talento-humano-en-colombia/",
+      qr: 'img/qr-21.png'
+    },
+    {
+      tema: "t03",
+      title: "HR Transformation Services: transformación del talento humano alineada a la estrategia y la aceleración digital",
+      type: "informe",
+      accent: "teal",
+      citationHtml: "PwC Colombia. (2025). <em>HR Transformation Services: transformación del talento humano alineada a la estrategia y la aceleración digital</em>. PwC.",
+      note: "",
+      url: "https://www.pwc.com/co/es/advisory/gestion-del-talento/PwC-HR-TRANSFORMATION-SERVICES-2025.pdf",
+      qr: 'img/qr-22.png'
+    },
+    {
       tema: "t04",
       title: "Investing in People: Financial Impact of Human Resource Initiatives",
       type: "libro",
@@ -84,6 +224,9 @@
   ];
 
   const temaMeta = {
+    t01: 'Unidad 1 · Tema 1',
+    t02: 'Unidad 1 · Tema 2',
+    t03: 'Unidad 1 · Tema 3',
     t04: 'Unidad 1 · Tema 4',
     t05: 'Unidad 1 · Tema 5'
   };
