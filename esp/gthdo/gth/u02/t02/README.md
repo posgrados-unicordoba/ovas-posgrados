@@ -19,4 +19,5 @@
 ## Historial
 | Versión | Fecha | Cambio |
 |---|---|---|
+| 1.1 | 2026-12-02 | Actividad: las 8 partidas del paso 1 se muestran de 2 en 2 (criterio 3). Recursos: se agregan ChatGPT y Claude |
 | 1.0 | 2026-12-01 | Versión inicial (migración al repositorio) |

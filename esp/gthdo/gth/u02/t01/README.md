@@ -19,4 +19,5 @@
 ## Historial
 | Versión | Fecha | Cambio |
 |---|---|---|
+| 1.1 | 2026-12-02 | Recursos: se agregan ChatGPT y Claude como asistentes de IA, con su uso en el tema |
 | 1.0 | 2026-12-01 | Versión inicial (migración al repositorio) |
