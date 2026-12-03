@@ -333,6 +333,14 @@ if (!js.includes(MARCA_TECLADO)) {
   hechos.push('Agregué la navegación con teclado: foco visible, aria-expanded, foco al contenido nuevo, y tarjetas y pestañas con Enter y flechas.');
 }
 
+// --- Altura automática dentro de Moodle ------------------------------------
+// El OVA avisa su alto a Moodle para que el iframe crezca y no haya scroll interno.
+const MARCA_ALTURA = 'Altura automática dentro de Moodle';
+if (!js.includes(MARCA_ALTURA)) {
+  js = `${js.replace(/\s+$/, '')}\n\n${leer(join(dirname(fileURLToPath(import.meta.url)), 'accesibilidad', 'altura.js')).replace(/\s+$/, '')}`;
+  hechos.push('Agregué la altura automática: dentro de Moodle el OVA se ve completo, sin scroll interno.');
+}
+
 // --- Escribir archivos ----------------------------------------------------
 const cabecera = (que) => `/* ${que} del OVA ${codigoDe(p)}. */\n\n`;
 writeFileSync(join(destino, 'index.html'), html);
