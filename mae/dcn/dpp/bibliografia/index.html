@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Referencias bibliográficas — Desarrollo profesional del profesor de Ciencias Naturales</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="iconos.css">
+<link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="tailwind.css">
+</head>
+<body class="p-4 md:p-8">
+
+<div id="ova-embed">
+  <div class="refs-shell max-w-6xl mx-auto">
+
+    <header class="refs-header p-8 relative overflow-hidden">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 relative z-10">
+        <div>
+          <div class="flex items-center gap-3 mb-2">
+            <div class="header-icon-badge">
+              <i class="fa-solid fa-book-bookmark"></i>
+            </div>
+            <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight text-white">Referencias bibliográficas</h1>
+          </div>
+          <p class="text-white/90 font-medium text-sm md:text-base">Desarrollo profesional del profesor de Ciencias Naturales — Maestría en Didáctica de las Ciencias Naturales</p>
+          <p class="text-white font-semibold text-sm md:text-base mt-1"><i class="fa-solid fa-layer-group mr-1"></i> Unidades 1, 2 y 3 · Bibliografía del curso</p>
+          <div class="flex flex-wrap gap-4 mt-4 text-[11px] uppercase tracking-wider font-semibold text-white/80">
+            <span class="flex items-center gap-1"><i class="fa-solid fa-graduation-cap text-sm"></i> Universidad de Córdoba</span>
+            <span class="flex items-center gap-1"><i class="fa-solid fa-map-pin text-sm"></i> Montería</span>
+          </div>
+        </div>
+        <div class="no-print flex gap-2">
+          <button type="button" class="print-btn" data-print>
+            <i class="fa-solid fa-print"></i> Imprimir referencias
+          </button>
+        </div>
+      </div>
+      <div class="header-glow-warm"></div>
+      <div class="header-glow-green"></div>
+    </header>
+
+    <div class="intro-note px-8 py-5">
+      <p>
+        Estas son las <strong>8 referencias orientadoras</strong> de Desarrollo profesional del profesor de Ciencias Naturales,
+        organizadas por unidad. La <strong>Unidad 1</strong> aborda la didáctica de las ciencias como empresa racional y el saber
+        didáctico; la <strong>Unidad 2</strong>, la enseñanza reflexiva y los saberes docentes; y la <strong>Unidad 3</strong>, el
+        conocimiento didáctico del contenido (CDC). Cada tarjeta incluye un enlace a la publicación y su código QR para
+        consultarla desde el celular.
+      </p>
+    </div>
+
+    <div class="px-8 pt-8">
+      <section class="filter-panel mb-8">
+        <p class="filter-label mb-2">Buscar</p>
+        <input id="reference-search" type="search" aria-label="Buscar referencias" placeholder="Escribe autor, título o palabra clave" class="search-input" autocomplete="off" />
+        <p class="filter-label mt-5 mb-2">Filtrar por unidad</p>
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar por unidad">
+          <button class="filter-chip is-active" type="button" data-unit="" aria-pressed="true">
+            <i class="fa-solid fa-layer-group"></i> Todas
+          </button>
+          <button class="filter-chip" type="button" data-unit="1" aria-pressed="false">
+            <i class="fa-solid fa-compass"></i> Unidad 1
+          </button>
+          <button class="filter-chip" type="button" data-unit="2" aria-pressed="false">
+            <i class="fa-solid fa-seedling"></i> Unidad 2
+          </button>
+          <button class="filter-chip" type="button" data-unit="3" aria-pressed="false">
+            <i class="fa-solid fa-shapes"></i> Unidad 3
+          </button>
+        </div>
+        <p class="filter-label mt-5 mb-2">Filtrar por tipo</p>
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar por tipo">
+          <button class="filter-chip is-active" type="button" data-type="" aria-pressed="true">
+            <i class="fa-solid fa-layer-group"></i> Todos
+          </button>
+          <button class="filter-chip" type="button" data-type="libro" aria-pressed="false">
+            <i class="fa-solid fa-book"></i> Libros
+          </button>
+          <button class="filter-chip" type="button" data-type="articulo" aria-pressed="false">
+            <i class="fa-solid fa-file-lines"></i> Artículos
+          </button>
+        </div>
+      </section>
+
+      <section class="refs-grid pb-10" id="references-container" aria-live="polite">
+      <article class="reference-card fade-in" data-type="articulo" data-units="1" style="--delay: 0ms">
+        <div class="flex items-start justify-between gap-2">
+          <div class="flex-1 min-w-0">
+            <p class="ref-eyebrow">Unidad 1 · Referencia 01</p>
+            <h3 class="ref-title">La didáctica de las ciencias: una empresa racional</h3>
+          </div>
+          <span class="type-pill type-pill--articulo">Artículo</span>
+        </div>
+        <p class="ref-citation">Aliberas, J., Gutiérrez, R., e Izquierdo, M. (1989). La didáctica de las ciencias: una empresa racional. Enseñanza de las Ciencias, 7(3), 277-284.</p>
+        <div class="ref-actions">
+          <a href="https://raco.cat/index.php/Ensenanza/article/view/51275" target="_blank" rel="noopener noreferrer" class="ref-link">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver fuente
+          </a>
+          <div class="qr-box">
+            <img src="img/qr-01.png" alt="Código QR para acceder a: La didáctica de las ciencias: una empresa racional" style="width:160px;height:160px;">
+          </div>
+        </div>
+      </article>
+      <article class="reference-card fade-in reference-card--teal" data-type="libro" data-units="1 2" style="--delay: 45ms">
+        <div class="flex items-start justify-between gap-2">
+          <div class="flex-1 min-w-0">
+            <p class="ref-eyebrow">Unidades 1 y 2 · Referencia 02</p>
+            <h3 class="ref-title">El saber didáctico</h3>
+          </div>
+          <span class="type-pill type-pill--libro">Libro</span>
+        </div>
+        <p class="ref-citation">Camilloni, A., Cols, E., Basabe, L., y Feeney, S. (2008). El saber didáctico. Buenos Aires: Paidós.</p>
+        <div class="ref-actions">
+          <a href="https://archive.org/details/camilloni-a.-comp.-2010-el-saber-didactico" target="_blank" rel="noopener noreferrer" class="ref-link">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver fuente
+          </a>
+          <div class="qr-box">
+            <img src="img/qr-02.png" alt="Código QR para acceder a: El saber didáctico" style="width:160px;height:160px;">
+          </div>
+        </div>
+      </article>
+      <article class="reference-card fade-in reference-card--info" data-type="articulo" data-units="1" style="--delay: 90ms">
+        <div class="flex items-start justify-between gap-2">
+          <div class="flex-1 min-w-0">
+            <p class="ref-eyebrow">Unidad 1 · Referencia 03</p>
+            <h3 class="ref-title">La investigación sobre la formación de profesores desde la perspectiva del cambio didáctico</h3>
+          </div>
+          <span class="type-pill type-pill--articulo">Artículo</span>
+        </div>
+        <p class="ref-citation">Mosquera, C. J. (2011). La investigación sobre la formación de profesores desde la perspectiva del cambio didáctico. Magis, Revista Internacional de Investigación en Educación, 3(6), 265-282.</p>
+        <div class="ref-actions">
+          <a href="https://revistas.javeriana.edu.co/index.php/MAGIS/article/view/3541" target="_blank" rel="noopener noreferrer" class="ref-link">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver fuente
+          </a>
+          <div class="qr-box">
+            <img src="img/qr-03.png" alt="Código QR para acceder a: La investigación sobre la formación de profesores desde la perspectiva del cambio didáctico" style="width:160px;height:160px;">
+          </div>
+        </div>
+      </article>
+      <article class="reference-card fade-in" data-type="libro" data-units="2" style="--delay: 135ms">
+        <div class="flex items-start justify-between gap-2">
+          <div class="flex-1 min-w-0">
+            <p class="ref-eyebrow">Unidad 2 · Referencia 04</p>
+            <h3 class="ref-title">L'ensenyament reflexiu a l'educació superior</h3>
+          </div>
+          <span class="type-pill type-pill--libro">Libro</span>
+        </div>
+        <p class="ref-citation">Medina, J. L., Jarauta, B., y Imbernón, F. (2010). L'ensenyament reflexiu a l'educació superior. Barcelona: ICE-Octaedro.</p>
+        <div class="ref-actions">
+          <a href="https://octaedromx.com/libro/la-ensenanza-reflexiva-en-la-educacion-superior/" target="_blank" rel="noopener noreferrer" class="ref-link">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver fuente
+          </a>
+          <div class="qr-box">
+            <img src="img/qr-04.png" alt="Código QR para acceder a: L&#x27;ensenyament reflexiu a l&#x27;educació superior" style="width:160px;height:160px;">
+          </div>
+        </div>
+      </article>
+      <article class="reference-card fade-in reference-card--warm" data-type="libro" data-units="2" style="--delay: 180ms">
+        <div class="flex items-start justify-between gap-2">
+          <div class="flex-1 min-w-0">
+            <p class="ref-eyebrow">Unidad 2 · Referencia 05</p>
+            <h3 class="ref-title">Los saberes del docente y su desarrollo profesional</h3>
+          </div>
+          <span class="type-pill type-pill--libro">Libro</span>
+        </div>
+        <p class="ref-citation">Tardif, M. (2004). Los saberes del docente y su desarrollo profesional (Vol. 97). Madrid: Narcea ediciones.</p>
+        <div class="ref-actions">
+          <a href="https://archive.org/details/tardif-2014-los-saberes-del-docente-y-su-desarrollo-profesional" target="_blank" rel="noopener noreferrer" class="ref-link">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver fuente
+          </a>
+          <div class="qr-box">
+            <img src="img/qr-05.png" alt="Código QR para acceder a: Los saberes del docente y su desarrollo profesional" style="width:160px;height:160px;">
+          </div>
+        </div>
+      </article>
+      <article class="reference-card fade-in reference-card--warm" data-type="articulo" data-units="3" style="--delay: 225ms">
+        <div class="flex items-start justify-between gap-2">
+          <div class="flex-1 min-w-0">
+            <p class="ref-eyebrow">Unidad 3 · Referencia 06</p>
+            <h3 class="ref-title">Conocimiento y enseñanza: fundamentos de la nueva reforma</h3>
+          </div>
+          <span class="type-pill type-pill--articulo">Artículo</span>
+        </div>
+        <p class="ref-citation">Shulman, L. S. (2011). Conocimiento y enseñanza: fundamentos de la nueva reforma. Profesorado, Revista de Currículum y Formación del Profesorado.</p>
+        <div class="ref-actions">
+          <a href="https://recyt.fecyt.es/index.php/profesorado/article/view/42675" target="_blank" rel="noopener noreferrer" class="ref-link">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver fuente
+          </a>
+          <div class="qr-box">
+            <img src="img/qr-06.png" alt="Código QR para acceder a: Conocimiento y enseñanza: fundamentos de la nueva reforma" style="width:160px;height:160px;">
+          </div>
+        </div>
+      </article>
+      <article class="reference-card fade-in reference-card--info" data-type="articulo" data-units="3" style="--delay: 270ms">
+        <div class="flex items-start justify-between gap-2">
+          <div class="flex-1 min-w-0">
+            <p class="ref-eyebrow">Unidad 3 · Referencia 07</p>
+            <h3 class="ref-title">Intereses de los profesores en formación posgradual, una mirada desde el CDC en química</h3>
+          </div>
+          <span class="type-pill type-pill--articulo">Artículo</span>
+        </div>
+        <p class="ref-citation">Delgado, J., y Ariza, L. (2025). Intereses de los profesores en formación posgradual, una mirada desde el CDC en química. Tecné, Episteme y Didaxis: TED, (57).</p>
+        <div class="ref-actions">
+          <a href="https://revistas.upn.edu.co/index.php/TED/article/view/21954" target="_blank" rel="noopener noreferrer" class="ref-link">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver fuente
+          </a>
+          <div class="qr-box">
+            <img src="img/qr-07.png" alt="Código QR para acceder a: Intereses de los profesores en formación posgradual, una mirada desde el CDC en química" style="width:160px;height:160px;">
+          </div>
+        </div>
+      </article>
+      <article class="reference-card fade-in reference-card--teal" data-type="libro" data-units="3" style="--delay: 315ms">
+        <div class="flex items-start justify-between gap-2">
+          <div class="flex-1 min-w-0">
+            <p class="ref-eyebrow">Unidad 3 · Referencia 08</p>
+            <h3 class="ref-title">Re-examining Pedagogical Content Knowledge in Science Education</h3>
+          </div>
+          <span class="type-pill type-pill--libro">Libro</span>
+        </div>
+        <p class="ref-citation">Berry, A., Friedrichsen, P., &amp; Loughran, J. (Eds.). (2015). Re-examining Pedagogical Content Knowledge in Science Education (1st ed.). Routledge.</p>
+        <div class="ref-actions">
+          <a href="https://doi.org/10.4324/9781315735665" target="_blank" rel="noopener noreferrer" class="ref-link">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver fuente
+          </a>
+          <div class="qr-box">
+            <img src="img/qr-08.png" alt="Código QR para acceder a: Re-examining Pedagogical Content Knowledge in Science Education" style="width:160px;height:160px;">
+          </div>
+        </div>
+      </article>
+      <div class="empty-state" id="references-empty" hidden>No hay referencias para mostrar con los filtros seleccionados.</div>
+      </section>
+    </div>
+
+    <footer class="refs-footer px-6 py-6">
+      <div class="flex flex-col md:flex-row justify-end items-center gap-4">
+        <div class="text-right">
+          <p class="footer-line-strong">Universidad de Córdoba</p>
+          <p class="footer-line">Maestría en Didáctica de las Ciencias Naturales · Desarrollo profesional del profesor de Ciencias Naturales</p>
+          <p class="footer-line">Creado por: Centro de Innovación en TIC para el apoyo de la Docencia CINTIA</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="https://elens.ecodestudio.dev/elens.js"></script>
+</body>
+</html>
