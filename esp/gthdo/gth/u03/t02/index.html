@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 2: Estrategias de diseño de sistemas de aprendizaje organizacional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="iconos.css">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="tailwind.css">
+</head>
+<body>
+<div id="ova-embed">
+    <div class="mobile-header">
+        <div class="flex items-center gap-4">
+            <div class="logo-orb" style="width:82px;height:82px;margin:0;"><img src="img/logo.webp" alt="CINTIA - Centro de Innovación en TIC para Apoyo a la Academia"></div>
+            <div>
+                <p class="eyebrow">Especialización en Gerencia del Talento Humano y Desarrollo Organizacional</p>
+                <h1 class="text-green-800 font-extrabold text-lg m-0">Gerencia del Talento Humano</h1>
+            </div>
+        </div>
+        <select id="mobile-nav" class="mt-4 w-full rounded-xl border border-slate-300 bg-white p-3 font-semibold text-slate-700" aria-label="Navegación del OVA">
+            <option value="introduccion">Introducción</option>
+            <option value="objetivos">Objetivos</option>
+            <option value="contenido">Contenido</option>
+            <option value="actividad">Actividades</option>
+            <option value="evaluacion">Autoevaluación</option>
+            <option value="recursos">Recursos</option>
+            <option value="bibliografia">Bibliografía</option>
+        </select>
+    </div>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand-shell">
+                <div class="logo-orb"><img src="img/logo.webp" alt="CINTIA - Centro de Innovación en TIC para Apoyo a la Academia"></div>
+                <div class="brand-copy">
+                    <p class="eyebrow">Especialización en Gerencia del Talento Humano y Desarrollo Organizacional</p>
+                    <h1>Gerencia del Talento Humano</h1>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="sidebar-link active" data-target="introduccion"><i class="fa-solid fa-users-viewfinder"></i> Introducción</a>
+                <a href="#" class="sidebar-link" data-target="objetivos"><i class="fa-solid fa-bullseye"></i> Objetivos</a>
+                <a href="#" class="sidebar-link" data-target="contenido"><i class="fa-solid fa-sitemap"></i> Contenido</a>
+                <a href="#" class="sidebar-link" data-target="actividad"><i class="fa-solid fa-sliders"></i> Actividades</a>
+                <a href="#" class="sidebar-link" data-target="evaluacion"><i class="fa-solid fa-clipboard-check"></i> Autoevaluación</a>
+                <a href="#" class="sidebar-link" data-target="recursos"><i class="fa-solid fa-box-open"></i> Recursos</a>
+                <a href="#" class="sidebar-link" data-target="bibliografia"><i class="fa-solid fa-book-open"></i> Bibliografía</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+            <div class="content-stage">
+                <!-- ================= INTRODUCCIÓN ================= -->
+                <section id="introduccion" class="content-pane active">
+                    <div class="hero">
+                        <p class="text-sm font-bold uppercase tracking-widest opacity-90"><i class="fa-solid fa-diagram-project mr-2"></i>Unidad 3 - Tema 2</p>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight mt-3 mb-4">Estrategias de diseño de sistemas de aprendizaje organizacional</h2>
+                        <p class="text-lg leading-relaxed opacity-95">Una organización que aprende es aquella donde las personas expanden continuamente su aptitud para crear los resultados que desean. Este tema profundiza en las "Cinco Disciplinas" de Peter Senge y en las arquitecturas tecnológicas modernas (LMS vs. LXP).</p>
+                    </div>
+                    <div class="section-card mt-6">
+                        <h3 class="text-2xl font-extrabold" style="color: var(--heading)">🎯 Propósito formativo</h3>
+                        <p class="mt-4 leading-relaxed">El especialista aprenderá a diseñar ecosistemas de aprendizaje que no solo entreguen cursos, sino que fomenten el pensamiento sistémico y la co-creación de visiones compartidas, pilares fundamentales para la transformación institucional.</p>
+                    </div>
+                    <div class="section-card mt-6">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Ruta del tema</p>
+                        <h3 class="mt-3 text-2xl font-extrabold" style="color: var(--heading)">De la organización que aprende al aprendizaje en el flujo de trabajo</h3>
+                        <div class="consultant-route">
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-building-user"></i></div>
+                                <h4>Organización que aprende</h4>
+                                <span class="route-tag">Aptitud para crear resultados</span>
+                                <p>Las personas expanden continuamente su aptitud para crear los resultados que desean.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-cubes"></i></div>
+                                <h4>Las cinco disciplinas</h4>
+                                <span class="route-tag">Pilares de Senge</span>
+                                <p>Pensamiento sistémico, dominio personal, modelos mentales, visión compartida y aprendizaje en equipo.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-right-left"></i></div>
+                                <h4>De LMS a LXP</h4>
+                                <span class="route-tag">Del curso a la experiencia</span>
+                                <p>El LMS administra cursos obligatorios; la LXP centra la experiencia en el usuario.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                                <h4>IA y personalización</h4>
+                                <span class="route-tag">Rutas a la medida</span>
+                                <p>Algoritmos recomiendan contenido según el perfil y las necesidades de reskilling.</p>
+                            </div>
+                            <div class="route-stop">
+                                <div class="route-node"><i class="fa-solid fa-chart-pie"></i></div>
+                                <h4>Modelo 70:20:10</h4>
+                                <span class="route-tag">Aprender haciendo</span>
+                                <p>70 % experiencia, 20 % aprendizaje social y 10 % educación formal.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 grid md:grid-cols-3 gap-4">
+                        <div class="mini-card">
+                            <div class="hover-indicator"><i class="fa-solid fa-arrow-right"></i></div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-lg flex items-center justify-center" style="background: var(--surface-soft); color: var(--accent);"><i class="fa-solid fa-lightbulb text-lg"></i></div>
+                                <h4 class="font-bold" style="color: var(--heading)">Pregunta central</h4>
+                            </div>
+                            <p class="text-sm" style="color: var(--text)">¿Cómo diseñar un sistema de aprendizaje que no solo entregue cursos, sino que haga aprender al equipo?</p>
+                            <div class="hover-content">
+                                <p class="text-xs" style="color: var(--text)">La pregunta invita a pasar de la lógica de "entregar cursos" a la de construir capacidad de aprendizaje colectiva.</p>
+                            </div>
+                        </div>
+                        <div class="mini-card">
+                            <div class="hover-indicator"><i class="fa-solid fa-arrow-right"></i></div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-lg flex items-center justify-center" style="background: var(--surface-soft); color: var(--accent);"><i class="fa-solid fa-route text-lg"></i></div>
+                                <h4 class="font-bold" style="color: var(--heading)">Enfoque</h4>
+                            </div>
+                            <p class="text-sm" style="color: var(--text)">Las cinco disciplinas de Senge, las plataformas LXP con IA y el modelo 70:20:10.</p>
+                            <div class="hover-content">
+                                <p class="text-xs" style="color: var(--text)">Tres miradas complementarias: la cultura que aprende, la tecnología que personaliza y la mezcla que ubica el aprendizaje en el trabajo.</p>
+                            </div>
+                        </div>
+                        <div class="mini-card">
+                            <div class="hover-indicator"><i class="fa-solid fa-arrow-right"></i></div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-lg flex items-center justify-center" style="background: var(--surface-soft); color: var(--accent);"><i class="fa-solid fa-award text-lg"></i></div>
+                                <h4 class="font-bold" style="color: var(--heading)">Producto esperado</h4>
+                            </div>
+                            <p class="text-sm" style="color: var(--text)">Un diagnóstico de un equipo, un plan de aprendizaje con su mezcla 70:20:10 y su plataforma, y una justificación propia.</p>
+                            <div class="hover-content">
+                                <p class="text-xs" style="color: var(--text)">Lo construirás en el simulador de la sección Actividades y podrás exportarlo.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= OBJETIVOS ================= -->
+                <section id="objetivos" class="content-pane">
+                    <div class="section-card">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Objetivos de aprendizaje</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">🎯 Metas del Tema 2</h2>
+                        <p class="mt-5 leading-relaxed text-lg">Al finalizar este tema, el especialista será capaz de aplicar las cinco disciplinas de Peter Senge para diagnosticar y mejorar la capacidad de aprendizaje sistémico de un equipo, diseñar arquitecturas de aprendizaje híbridas que integren plataformas LXP con personalización basada en Inteligencia Artificial, e implementar el modelo 70:20:10 para optimizar el desarrollo de competencias en el flujo diario de trabajo.</p>
+                    </div>
+                    <div class="mt-6 grid md:grid-cols-3 gap-6">
+                        <div class="section-card" style="border-left: 6px solid #D8EBF8;">
+                            <h3 class="font-bold text-lg" style="color: var(--heading)"><i class="fa-solid fa-cubes mr-2" style="color: #17a2b8;"></i>Aplicar</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Las cinco disciplinas de Senge para diagnosticar y mejorar la capacidad de aprendizaje de un equipo.</p>
+                        </div>
+                        <div class="section-card" style="border-left: 6px solid #D8EBF8;">
+                            <h3 class="font-bold text-lg" style="color: var(--heading)"><i class="fa-solid fa-wand-magic-sparkles mr-2" style="color: #17a2b8;"></i>Diseñar</h3>
+                            <p class="mt-2 text-sm leading-relaxed">Arquitecturas de aprendizaje híbridas con plataformas LXP y personalización con IA.</p>
+                        </div>
+                        <div class="section-card" style="border-left: 6px solid #D8EBF8;">
+                            <h3 class="font-bold text-lg" style="color: var(--heading)"><i class="fa-solid fa-chart-pie mr-2" style="color: #17a2b8;"></i>Implementar</h3>
+                            <p class="mt-2 text-sm leading-relaxed">El modelo 70:20:10 para desarrollar competencias en el flujo diario de trabajo.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= CONTENIDO ================= -->
+                <section id="contenido" class="content-pane">
+                    <div class="section-card">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Contenido desarrollado</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">📚 Tres partes fundamentales</h2>
+                        <p class="mt-4 leading-relaxed">Este tema aborda las <strong>estrategias de diseño de sistemas de aprendizaje organizacional</strong>: las cinco disciplinas de la organización inteligente, las arquitecturas LXP con Inteligencia Artificial y el modelo 70:20:10 del aprendizaje experiencial.</p>
+                    </div>
+
+                    <!-- Frase destacada -->
+                    <div class="mt-6 p-6 rounded-xl" style="background: linear-gradient(135deg, var(--heading) 0%, var(--accent-deep) 100%); color: white;">
+                        <div class="flex items-start gap-4">
+                            <i class="fa-solid fa-quote-left text-3xl opacity-50"></i>
+                            <div>
+                                <p class="text-lg font-medium italic">"Una organización que aprende es aquella donde las personas expanden continuamente su aptitud para crear los resultados que desean."</p>
+                                <p class="mt-2 text-sm opacity-80">— Idea central del tema, a partir de Peter Senge</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Cards: tres ideas clave -->
+                    <div class="mt-8 section-card">
+                        <h3 class="text-xl font-bold mb-2" style="color: var(--heading)">🔄 Tres ideas clave</h3>
+                        <p class="text-xs mb-6" style="color: #6c757d;"><i class="fa-solid fa-hand-pointer mr-1"></i>Pasa el cursor o toca cada tarjeta para ver el detalle.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+                            <div class="flip-card flip-tall" tabindex="0" role="button" aria-label="Las cinco disciplinas de Senge: ver detalle">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <div class="flip-big">5</div>
+                                        <i class="fa-solid fa-cubes text-2xl mb-3"></i>
+                                        <h4 class="font-bold text-sm uppercase tracking-wide">Las cinco disciplinas de Senge</h4>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <i class="fa-solid fa-cubes text-xl mb-2" style="color: #374151;"></i>
+                                        <h4 class="font-bold text-sm mb-2" style="color: #374151;">Las cinco disciplinas</h4>
+                                        <p class="text-xs leading-relaxed">Pensamiento sistémico (entender el todo), dominio personal (crecimiento individual), modelos mentales (revisión de supuestos), visión compartida (meta común) y aprendizaje en equipo (diálogo).</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="flip-card flip-tall" tabindex="0" role="button" aria-label="De LMS a LXP: ver detalle">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <div class="flip-big">LMS → LXP</div>
+                                        <i class="fa-solid fa-right-left text-2xl mb-3"></i>
+                                        <h4 class="font-bold text-sm uppercase tracking-wide">De LMS a LXP</h4>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <i class="fa-solid fa-right-left text-xl mb-2" style="color: #374151;"></i>
+                                        <h4 class="font-bold text-sm mb-2" style="color: #374151;">Del curso a la experiencia</h4>
+                                        <p class="text-xs leading-relaxed">El LMS se centra en la administración y el cumplimiento de cursos obligatorios. La LXP ofrece una experiencia centrada en el usuario, donde algoritmos de IA recomiendan contenido según su perfil y sus necesidades de reskilling.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="flip-card flip-tall" tabindex="0" role="button" aria-label="El modelo 70:20:10: ver detalle">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <div class="flip-big">70:20:10</div>
+                                        <i class="fa-solid fa-chart-pie text-2xl mb-3"></i>
+                                        <h4 class="font-bold text-sm uppercase tracking-wide">El modelo 70:20:10</h4>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <i class="fa-solid fa-chart-pie text-xl mb-2" style="color: #374151;"></i>
+                                        <h4 class="font-bold text-sm mb-2" style="color: #374151;">Aprender haciendo</h4>
+                                        <p class="text-xs leading-relaxed">El 70 % del aprendizaje viene de la experiencia práctica en tareas desafiantes, el 20 % del aprendizaje social (mentores, redes internas) y solo el 10 % de la educación formal.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Acordeón de las Tres Partes -->
+                    <div class="mt-6 section-card">
+                        <h3 class="text-xl font-bold mb-6" style="color: var(--heading)">📖 Desarrollo Temático</h3>
+                        <div class="space-y-3">
+                            <div class="border rounded-lg overflow-hidden" style="border-color: var(--line);">
+                                <button class="accordion-btn w-full px-5 py-4 text-left font-semibold flex justify-between items-center" style="background: var(--surface-soft); color: #374151;">
+                                    <span><i class="fa-solid fa-cubes mr-2" style="color: #374151;"></i>Parte 1: Las 5 disciplinas de la organización inteligente</span>
+                                    <i class="fa-solid fa-chevron-down transition-transform"></i>
+                                </button>
+                                <div class="accordion-content hidden px-5 py-4 bg-white">
+                                    <p class="text-sm leading-relaxed">Peter Senge revolucionó el management al proponer que el aprendizaje organizacional depende de cinco pilares: Pensamiento Sistémico (entender el todo), Dominio Personal (crecimiento individual), Modelos Mentales (revisión de supuestos), Visión Compartida (meta común) y Aprendizaje en Equipo (diálogo). El gerente debe actuar como un facilitador que ayuda a los colaboradores a "desaprender" creencias obsoletas que limitan la innovación. En 2025, el pensamiento sistémico es vital para comprender cómo las decisiones en talento humano afectan no solo la nómina, sino la sostenibilidad social y el clima emocional de toda la organización.</p>
+                                </div>
+                            </div>
+                            <div class="border rounded-lg overflow-hidden" style="border-color: var(--line);">
+                                <button class="accordion-btn w-full px-5 py-4 text-left font-semibold flex justify-between items-center" style="background: var(--surface-soft); color: #374151;">
+                                    <span><i class="fa-solid fa-wand-magic-sparkles mr-2" style="color: #374151;"></i>Parte 2: Arquitecturas LXP (Learning Experience Platform) e IA</span>
+                                    <i class="fa-solid fa-chevron-down transition-transform"></i>
+                                </button>
+                                <div class="accordion-content hidden px-5 py-4 bg-white">
+                                    <p class="text-sm leading-relaxed">El modelo tradicional de LMS (Learning Management System), centrado en la administración y cumplimiento de cursos obligatorios, está siendo superado por las LXP. Estas plataformas ofrecen una experiencia centrada en el usuario, similar a "Netflix", donde algoritmos de IA recomiendan contenido (videos, artículos, podcasts) basado en el perfil y las necesidades de reskilling del empleado en tiempo real. El especialista debe saber configurar estas rutas de aprendizaje para que sean autónomas, motivadoras y personalizadas, permitiendo que el colaborador dirija su propio desarrollo profesional de acuerdo con el proyecto de vida promovido por el PEI de la Universidad de Córdoba.</p>
+                                </div>
+                            </div>
+                            <div class="border rounded-lg overflow-hidden" style="border-color: var(--line);">
+                                <button class="accordion-btn w-full px-5 py-4 text-left font-semibold flex justify-between items-center" style="background: var(--surface-soft); color: #374151;">
+                                    <span><i class="fa-solid fa-chart-pie mr-2" style="color: #374151;"></i>Parte 3: El modelo 70:20:10 y el aprendizaje experiencial</span>
+                                    <i class="fa-solid fa-chevron-down transition-transform"></i>
+                                </button>
+                                <div class="accordion-content hidden px-5 py-4 bg-white">
+                                    <p class="text-sm leading-relaxed">La formación efectiva no ocurre solo en el aula. El modelo 70:20:10 sostiene que el 70 % del aprendizaje proviene de la experiencia práctica en tareas desafiantes, el 20 % del aprendizaje social (mentores, redes internas) y solo el 10 % de la educación formal. El diseño de sistemas de aprendizaje debe priorizar proyectos de "acción-reflexión" y comunidades de práctica. La tecnología facilita este modelo mediante herramientas de microaprendizaje en el flujo de trabajo (learning in the flow of work), donde el empleado accede a una cápsula de conocimiento justo en el momento en que debe resolver un problema operativo.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Metodología y actividades (formato 088) -->
+                    <div class="mt-6 grid md:grid-cols-2 gap-6">
+                        <div class="section-card">
+                            <h3 class="text-lg font-bold mb-3" style="color: var(--heading)"><i class="fa-solid fa-chalkboard-user mr-2"></i>Metodología</h3>
+                            <ul class="list-disc list-inside text-sm leading-relaxed space-y-1">
+                                <li>Aprendizaje Basado en Problemas (ABP)</li>
+                                <li>Aprendizaje Basado en Proyectos</li>
+                                <li>Learning by Doing</li>
+                                <li>Aprendizaje autónomo centrado en el estudiante</li>
+                                <li>Evaluación continua sumativa y formativa</li>
+                            </ul>
+                        </div>
+                        <div class="section-card">
+                            <h3 class="text-lg font-bold mb-3" style="color: var(--heading)"><i class="fa-solid fa-user-graduate mr-2"></i>Trabajo independiente</h3>
+                            <ul class="list-disc list-inside text-sm leading-relaxed space-y-1">
+                                <li>Lecturas asignadas</li>
+                                <li>Indagación y profundización</li>
+                                <li>Tareas y ejercicios prácticos</li>
+                                <li>Preparación para evaluaciones</li>
+                                <li>Participación en foros</li>
+                                <li>Proyectos y trabajos de curso</li>
+                                <li>Presentación y sustentación oral</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= ACTIVIDAD: SIMULADOR ================= -->
+                <section id="actividad" class="content-pane">
+                    <div class="section-card" style="padding: 24px;">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Práctica · Simulador</p>
+                        <h2 class="mt-3 text-2xl md:text-3xl font-extrabold" style="color: var(--heading)">🎯 El plan de aprendizaje de Sinú Cercano</h2>
+                        <div class="scene-card mt-4">
+                            <div class="scene-icon"><i class="fa-solid fa-headset"></i></div>
+                            <div>
+                                <p class="text-xs font-bold tracking-widest text-slate-500 uppercase m-0">Escena inicial</p>
+                                <p class="mt-2 text-sm md:text-base leading-relaxed m-0" style="color: var(--text);">Equipo de Servicio al Cliente de la Cooperativa Sinú Cercano: 24 personas en 3 turnos. Tú diriges talento humano y debes diseñar su sistema de aprendizaje. Primero diagnostica el equipo; después diseña el plan.</p>
+                                <div class="scene-chips">
+                                    <span class="scene-chip"><i class="fa-solid fa-users mr-1"></i>24 personas</span>
+                                    <span class="scene-chip"><i class="fa-solid fa-clock-rotate-left mr-1"></i>3 turnos</span>
+                                    <span class="scene-chip"><i class="fa-solid fa-building-columns mr-1"></i>Cooperativa</span>
+                                </div>
+                            </div>
+                        </div>
+                        <details class="how-details mt-4">
+                            <summary><i class="fa-solid fa-circle-question"></i> Objetivo y cómo funciona</summary>
+                            <p class="mt-2 text-sm leading-relaxed"><strong>Objetivo:</strong> aplicar las cinco disciplinas para diagnosticar un equipo, y diseñar un plan de aprendizaje con el modelo 70:20:10 y una plataforma (LMS o LXP), justificando la decisión.</p>
+                            <p class="mt-2 text-sm leading-relaxed">Avanza paso a paso: diagnosticas el equipo con las cinco disciplinas de Senge, diseñas el plan moviendo la mezcla 70:20:10 y eligiendo la plataforma, y ves de inmediato cómo cambia la capacidad de aprendizaje proyectada en el gráfico de radar. <strong>No hay una respuesta única</strong>: las alertas te invitan a revisar el plan, pero tú decides.</p>
+                        </details>
+                        <div class="fiction-note mt-4"><i class="fa-solid fa-circle-info mt-0.5"></i><span>El equipo, las observaciones y las cifras del simulador son ficticios y sirven solo para practicar.</span></div>
+                    </div>
+
+                    <div class="sim-grid">
+                        <!-- Columna del asistente por pasos -->
+                        <div class="sim-controls">
+                            <div class="section-card stepper-card" id="stepperCard" style="padding: 22px;">
+                                <div class="stepper" role="tablist" aria-label="Pasos de la actividad">
+                                    <button type="button" class="step-pill" role="tab" data-step="diag"><span class="sp-num">1</span><span class="sp-txt">Diagnóstico</span></button>
+                                    <button type="button" class="step-pill" role="tab" data-step="plan"><span class="sp-num">2</span><span class="sp-txt">Plan</span></button>
+                                    <button type="button" class="step-pill mobile-step" role="tab" data-step="res"><span class="sp-num">3</span><span class="sp-txt">Resultados</span></button>
+                                    <button type="button" class="step-pill" role="tab" data-step="just"><span class="sp-num">3</span><span class="sp-txt">Justificación e IA</span></button>
+                                </div>
+                                <div class="step-progress" aria-hidden="true"><div id="stepBar"></div></div>
+
+                                <!-- Paso 1: Diagnóstico -->
+                                <div class="step-panel" id="panel-diag" role="tabpanel">
+                                    <div class="block-head"><span class="block-num"><i class="fa-solid fa-magnifying-glass" style="font-size:0.85rem;"></i></span><h3>Diagnóstico del equipo</h3></div>
+                                    <p class="text-xs m-0" style="color: #6c757d;">Revisa una disciplina a la vez y mueve el deslizador de 0 a 10 según lo que observas. No hay un valor correcto: es tu lectura de la situación.</p>
+                                    <div class="disc-chips" id="discChips" aria-label="Disciplinas"></div>
+                                    <div id="diagSliders"></div>
+                                </div>
+
+                                <!-- Paso 2: Plan -->
+                                <div class="step-panel" id="panel-plan" role="tabpanel" hidden>
+                                    <div class="block-head"><span class="block-num"><i class="fa-solid fa-sliders" style="font-size:0.85rem;"></i></span><h3>Diseño del plan</h3></div>
+                                    <p class="text-xs m-0" style="color: #6c757d;">Reparte el tiempo de aprendizaje del equipo. Los tres porcentajes siempre suman 100 %: la formación formal se calcula sola.</p>
+
+                                <div class="mix-row">
+                                    <label for="mixE" class="mix-label"><span><span class="dot seg-e"></span> Experiencia práctica <small>(tareas desafiantes)</small></span><span class="val-pill" id="mixEVal" style="background:#569151;">40 %</span></label>
+                                    <input type="range" id="mixE" class="sim-range" min="0" max="100" step="5" value="40" style="--fill:#569151;" aria-valuetext="40 %">
+                                </div>
+                                <div class="mix-row">
+                                    <label for="mixS" class="mix-label"><span><span class="dot seg-s"></span> Aprendizaje social <small>(mentores, redes internas)</small></span><span class="val-pill" id="mixSVal" style="background:#17a2b8;">30 %</span></label>
+                                    <input type="range" id="mixS" class="sim-range" min="0" max="60" step="5" value="30" style="--fill:#17a2b8;" aria-valuetext="30 %">
+                                    <div class="range-ends"><span>0 %</span><span id="mixSMax">Máximo: 60 %</span></div>
+                                </div>
+                                <div class="formal-box" aria-live="polite"><span><span class="dot seg-f"></span> Formación formal (cursos y capacitaciones)</span><b id="mixFVal">30 %</b></div>
+
+                                <div class="stack-bar" aria-hidden="true">
+                                    <div class="stack-seg seg-e" id="segE" style="width:40%">40 %</div>
+                                    <div class="stack-seg seg-s" id="segS" style="width:30%">30 %</div>
+                                    <div class="stack-seg seg-f" id="segF" style="width:30%">30 %</div>
+                                </div>
+                                <div class="ref-bar" aria-hidden="true" title="Referencia 70:20:10">
+                                    <div class="seg-e" style="width:70%"></div><div class="seg-s" style="width:20%"></div><div class="seg-f" style="width:10%"></div>
+                                </div>
+                                <div class="stack-legend"><span><i class="fa-solid fa-arrow-up"></i> Tu mezcla</span><span><i class="fa-solid fa-ruler-horizontal"></i> Referencia 70:20:10 (barra delgada)</span></div>
+
+                                <fieldset class="mt-5" style="border:none;padding:0;margin-left:0;margin-right:0;">
+                                    <legend class="mix-label" style="padding:0;">Plataforma</legend>
+                                    <div class="platform-group">
+                                        <label class="platform-opt">
+                                            <input type="radio" name="platform" value="LMS" checked>
+                                            <span class="platform-card">
+                                                <span class="pc-title"><span><i class="fa-solid fa-list-check mr-2" style="color:#6c757d;"></i>LMS</span><span class="pc-check"><i class="fa-solid fa-check"></i></span></span>
+                                                <p>Administra cursos obligatorios.</p>
+                                            </span>
+                                        </label>
+                                        <label class="platform-opt">
+                                            <input type="radio" name="platform" value="LXP">
+                                            <span class="platform-card">
+                                                <span class="pc-title"><span><i class="fa-solid fa-wand-magic-sparkles mr-2" style="color:#7c3aed;"></i>LXP</span><span class="pc-check"><i class="fa-solid fa-check"></i></span></span>
+                                                <p>Rutas personalizadas con IA y microaprendizaje en el flujo de trabajo.</p>
+                                            </span>
+                                        </label>
+                                    </div>
+                                </fieldset>
+                                </div>
+
+                                <!-- Paso 3 (solo pantallas pequeñas): Resultados -->
+                                <div class="step-panel" id="panel-res" role="tabpanel" hidden></div>
+
+                                <!-- Paso final: Justificación e IA -->
+                                <div class="step-panel" id="panel-just" role="tabpanel" hidden>
+                                    <div class="block-head"><span class="block-num"><i class="fa-solid fa-pen-to-square" style="font-size:0.85rem;"></i></span><h3>Tu justificación</h3></div>
+                        <p class="text-sm mt-2" style="color: var(--text);">En una o dos frases, explica por qué elegiste esta mezcla y esta plataforma para este equipo. Menciona la disciplina que más quieres mejorar.</p>
+                        <div class="field-panel">
+                            <label for="justifInput" class="text-xs font-bold uppercase tracking-wide" style="color: #6c757d;">Tu justificación (mínimo 100 y máximo 300 caracteres)</label>
+                            <textarea id="justifInput" maxlength="300" rows="4" class="mt-2 w-full rounded-lg p-3 text-sm" style="border: 1px solid var(--line); background: var(--surface);" placeholder="Ejemplo de inicio: Elegí esta mezcla porque..."></textarea>
+                            <div class="flex justify-between flex-wrap gap-2 mt-1">
+                                <span id="justifMissing" class="text-xs font-semibold" style="color: #dc2626;" aria-live="polite">Faltan 100 caracteres</span>
+                                <span id="justifCounter" class="text-xs" style="color: #6c757d;">0/300 caracteres</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-3 mt-4">
+                            <button id="buildPrompt" type="button" class="btn-main" disabled><i class="fa-solid fa-wand-magic-sparkles mr-1"></i> Armar mi prompt</button>
+                        </div>
+
+                        <!-- Exportar el plan -->
+                        <div id="exportZone" class="hidden mt-5 p-4 rounded-xl" style="background: #f1f8f0; border: 1px solid #b7dbb3;">
+                            <p class="text-sm font-bold m-0" style="color: var(--accent-deep);"><i class="fa-solid fa-circle-check mr-1"></i> ¡Actividad completada! Tu plan está listo para tu entrega.</p>
+                            <p class="text-xs mt-1 mb-0" style="color: var(--text);">Exporta tu diagnóstico, tu plan, la proyección y tu justificación.</p>
+                            <div class="export-bar">
+                                <button id="planCopy" type="button" class="copy-btn"><i class="fa-solid fa-copy"></i> Copiar mi plan</button>
+                                <button id="planWord" type="button" class="copy-btn"><i class="fa-solid fa-file-word" style="color:#2563eb;"></i> Descargar Word</button>
+                                <button id="planPdf" type="button" class="copy-btn"><i class="fa-solid fa-file-pdf" style="color:#dc2626;"></i> Descargar PDF</button>
+                            </div>
+                            <p id="planMsg" class="text-xs mt-2 mb-0 font-semibold" style="color: var(--accent);" role="status" aria-live="polite"></p>
+                        </div>
+
+                        <!-- Prompt -->
+                        <div id="promptZone" class="hidden mt-6">
+                            <h3 class="text-lg font-extrabold" style="color: var(--heading);"><i class="fa-solid fa-robot mr-2"></i>El prompt para tu IA</h3>
+                            <div class="ai-note mt-3"><i class="fa-solid fa-circle-info mt-0.5"></i><span>Copia este prompt y pégalo en la IA que prefieras (ChatGPT, Gemini, Claude, Copilot u otra). No incluyas datos confidenciales de tu organización real. La IA puede equivocarse: contrasta lo que te diga con el contenido de esta guía. Esta parte es opcional y el OVA no evalúa lo que la IA responda.</span></div>
+                            <label for="promptOutput" class="sr-only">Prompt generado</label>
+                            <textarea id="promptOutput" class="prompt-box mt-3" readonly></textarea>
+                            <div class="flex flex-wrap gap-3 mt-2 items-center">
+                                <button type="button" class="copy-btn" data-copy="promptOutput"><i class="fa-solid fa-copy"></i> Copiar prompt</button>
+                                <span class="text-xs" style="color:#6c757d;">El prompt se actualiza solo si cambias tu diagnóstico, tu plan o tu justificación.</span>
+                            </div>
+
+                            <h3 class="text-lg font-extrabold mt-6" style="color: var(--heading);"><i class="fa-solid fa-comments mr-2"></i>Para seguir conversando con tu IA</h3>
+                            <ul class="q-list" id="aiQuestions"></ul>
+                            <p class="text-xs mt-3" style="color: var(--text);">Elige las que quieras, o escribe las tuyas. Pídele a la IA que te responda con ejemplos de organizaciones colombianas.</p>
+                        </div>
+                                </div>
+
+                                <!-- Navegación entre pasos -->
+                                <div class="step-nav">
+                                    <button id="stepPrev" type="button" class="btn-soft"><i class="fa-solid fa-arrow-left mr-1"></i> <span>Anterior</span></button>
+                                    <button id="stepNext" type="button" class="btn-main"><span>Siguiente</span> <i class="fa-solid fa-arrow-right ml-1"></i></button>
+                                    <button id="simRestart" type="button" class="btn-main" style="display:none;"><i class="fa-solid fa-rotate-left mr-1"></i> Reiniciar actividad</button>
+                                </div>
+
+                                <!-- Barra en vivo (pantallas de una columna) -->
+                                <div class="live-bar" id="liveBar" aria-hidden="true">
+                                    <span>Promedio <b id="liveAvg">5,0 → 7,7</b></span>
+                                    <span>Cercanía <b id="liveNear">70 %</b></span>
+                                    <a href="#" id="liveGo">Ver radar <i class="fa-solid fa-chart-simple"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Columna de resultados (en pantallas pequeñas se mueve al paso "Resultados") -->
+                        <div class="sim-aside-slot" id="simAsideSlot">
+                        <div class="sim-aside" id="simAside">
+                            <div class="section-card" style="padding: 22px;">
+                                <div class="block-head"><span class="block-num" style="background:#17a2b8;"><i class="fa-solid fa-chart-simple" style="font-size:0.85rem;"></i></span><h3>Capacidad de aprendizaje</h3></div>
+                                <div class="radar-wrap mt-2">
+                                    <svg id="radarSvg" viewBox="-60 -8 540 410" role="img" aria-labelledby="radarTitle radarDesc">
+                                        <title id="radarTitle">Gráfico de radar de las cinco disciplinas</title>
+                                        <desc id="radarDesc">Compara los valores de hoy con los proyectados con el plan. Los valores exactos están en la tabla debajo del gráfico.</desc>
+                                    </svg>
+                                </div>
+                                <div class="radar-legend">
+                                    <span><svg width="28" height="10" aria-hidden="true"><line x1="0" y1="5" x2="28" y2="5" stroke="#6c757d" stroke-width="2.5" stroke-dasharray="5 4"/></svg>Hoy</span>
+                                    <span><svg width="28" height="12" aria-hidden="true"><rect x="0" y="1" width="28" height="10" rx="2" fill="rgba(86,145,81,0.3)" stroke="#3d6a3a" stroke-width="2.5"/></svg>Con el plan</span>
+                                </div>
+
+                                <div class="stat-grid" aria-live="polite">
+                                    <div class="stat-tile"><p class="stat-label">Capacidad de aprendizaje promedio</p><p class="stat-value" id="statAvg">5,0 → 7,7</p></div>
+                                    <div class="stat-tile"><p class="stat-label">Disciplina más débil tras el plan</p><p class="stat-value" id="statWeak">—</p></div>
+                                    <div class="stat-tile"><p class="stat-label">Cercanía al modelo 70:20:10</p><p class="stat-value" id="statNear">70 %</p></div>
+                                </div>
+
+                                <div class="alerts-box" id="alertsBox" aria-live="polite">
+                                    <h4><i class="fa-solid fa-magnifying-glass-chart"></i>Lecturas de tu plan</h4>
+                                    <div id="alertsList"></div>
+                                </div>
+
+                                <details class="values-details">
+                                    <summary><i class="fa-solid fa-table"></i> Ver tabla de valores (Hoy y Con el plan)</summary>
+                                    <table class="values-table">
+                                        <caption class="sr-only">Valores de cada disciplina hoy y con el plan</caption>
+                                        <thead><tr><th scope="col">Disciplina</th><th scope="col" class="num">Hoy</th><th scope="col" class="num">Con el plan</th></tr></thead>
+                                        <tbody id="valuesBody"></tbody>
+                                    </table>
+                                </details>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= AUTOEVALUACIÓN ================= -->
+                <section id="evaluacion" class="content-pane">
+                    <div class="section-card">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Autoevaluación</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">✅ Autoevaluación del Tema 2</h2>
+                        <p class="mt-4 leading-relaxed">Responde las 5 preguntas de selección múltiple sobre las cinco disciplinas de Senge, las plataformas LMS y LXP, y el modelo 70:20:10. Al pulsar <strong>Verificar</strong> verás tu puntaje y la retroalimentación de cada respuesta. Esta autoevaluación no es calificable.</p>
+                    </div>
+                    <div class="section-card mt-6">
+                        <div id="quiz-box">
+                            <div class="flex justify-between items-center gap-4">
+                                <h3 id="quiz-title" class="text-xl font-extrabold" style="color: var(--heading);">Pregunta 1</h3>
+                                <span id="quiz-progress" class="text-sm font-bold" style="color: var(--text);">1/5</span>
+                            </div>
+                            <p id="quiz-text" class="mt-4 text-lg font-semibold" style="color: var(--text);"></p>
+                            <div id="quiz-options" class="mt-5 space-y-3" role="radiogroup"></div>
+                            <div id="quiz-message" class="mt-3 text-xs font-semibold" style="color: #dc2626; min-height: 1.25rem;"></div>
+                            <div class="mt-6 flex justify-between gap-3">
+                                <button id="quiz-prev" type="button" class="btn-soft">Anterior</button>
+                                <button id="quiz-next" type="button" class="btn-main">Siguiente</button>
+                            </div>
+                        </div>
+                        <div id="quiz-results" class="hidden mt-6 p-5 rounded-2xl" style="background: var(--surface-soft); border: 1px solid var(--accent);">
+                            <h3 class="text-xl font-extrabold" style="color: var(--heading);">Autoevaluación completada</h3>
+                            <p class="mt-2 font-semibold" style="color: var(--text);">Puntaje: <span id="quiz-score">0</span>/<span id="quiz-total">5</span></p>
+                            <p id="quiz-feedback" class="mt-2" style="color: var(--text);"></p>
+                            <div id="quiz-review" class="mt-5 space-y-3"></div>
+                            <button id="quiz-restart" type="button" class="btn-main mt-5">Reiniciar</button>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 p-6 rounded-xl" style="background: linear-gradient(135deg, var(--heading) 0%, var(--accent-deep) 100%); color: white;">
+                        <div class="flex items-start gap-4">
+                            <i class="fa-solid fa-flag-checkered text-3xl opacity-60"></i>
+                            <div>
+                                <p class="font-bold text-lg m-0">Cierre del tema</p>
+                                <p class="mt-2 mb-0 leading-relaxed">Ya puedes diagnosticar la capacidad de aprendizaje de un equipo con las cinco disciplinas de Senge y diseñar un plan con el modelo 70:20:10 y una plataforma LXP. En la siguiente guía (Tema 3 de la Unidad 3) vas a ver cómo abrir la innovación a ideas externas con la innovación abierta, los laboratorios de co-creación y los ecosistemas regionales.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= RECURSOS ================= -->
+                <section id="recursos" class="content-pane">
+                    <div class="section-card">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Recursos</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">📦 Videos y lecturas de apoyo</h2>
+                        <p class="mt-3 text-sm" style="color: var(--text);">Recursos gratuitos para profundizar en las cinco disciplinas de Senge, el modelo 70:20:10 y la diferencia entre LMS y LXP. Haz clic para acceder o escanea el QR con tu celular. Las guías del tema piden apoyarte en asistentes de IA como ChatGPT y Claude: al final encontrarás cómo usarlos en este tema. No ingreses datos personales ni confidenciales y verifica con las fuentes lo que te respondan.</p>
+                    </div>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                        <!-- Recurso 1: Video Senge -->
+                        <div class="section-card border-l-4 hover:shadow-lg transition-shadow" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1">
+                                    <h3 class="font-bold text-sm flex items-center gap-2" style="color: var(--heading)">
+                                        <i class="fa-brands fa-youtube" style="color: #ff0000; font-size: 1em;"></i> Las 5 disciplinas de Peter Senge
+                                    </h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Video en español que explica las cinco disciplinas de la organización inteligente, como refuerzo de la Parte 1 y del diagnóstico del simulador.</p>
+                                    <a href="https://www.youtube.com/watch?v=hhVeVk-2Btc" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">
+                                        Abrir recurso
+                                    </a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="img/qr-01.png" alt="QR video Las 5 disciplinas de Peter Senge" class="rounded" style="width:80px;height:80px; border: 1px solid var(--line);" width="80" height="80">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recurso 2: Video 70:20:10 -->
+                        <div class="section-card border-l-4 hover:shadow-lg transition-shadow" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1">
+                                    <h3 class="font-bold text-sm flex items-center gap-2" style="color: var(--heading)">
+                                        <i class="fa-brands fa-youtube" style="color: #ff0000; font-size: 1em;"></i> Modelo de aprendizaje 70 20 10
+                                    </h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Video en español (Assessment Center México) sobre cómo se distribuye el aprendizaje entre experiencia, aprendizaje social y formación formal (Parte 3).</p>
+                                    <a href="https://www.youtube.com/watch?v=oj2_9s35DZY" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">
+                                        Abrir recurso
+                                    </a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="img/qr-02.png" alt="QR video Modelo de aprendizaje 70 20 10" class="rounded" style="width:80px;height:80px; border: 1px solid var(--line);" width="80" height="80">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recurso 3: easygenerator -->
+                        <div class="section-card border-l-4 hover:shadow-lg transition-shadow" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1">
+                                    <h3 class="font-bold text-sm flex items-center gap-2" style="color: var(--heading)">
+                                        <i class="fa-solid fa-file-lines" style="color: #2563eb; font-size: 1em;"></i> Guía del modelo 70:20:10 (easygenerator)
+                                    </h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Guía en español sobre el origen del modelo, sus críticas, sus beneficios y los pasos para implementarlo en la empresa.</p>
+                                    <a href="https://www.easygenerator.com/es/guias/modelo-70-20-10/" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">
+                                        Abrir recurso
+                                    </a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="img/qr-03.png" alt="QR guía modelo 70:20:10 easygenerator" class="rounded" style="width:80px;height:80px; border: 1px solid var(--line);" width="80" height="80">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recurso 4: isEazy -->
+                        <div class="section-card border-l-4 hover:shadow-lg transition-shadow" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1">
+                                    <h3 class="font-bold text-sm flex items-center gap-2" style="color: var(--heading)">
+                                        <i class="fa-solid fa-right-left" style="color: #7c3aed; font-size: 1em;"></i> LMS vs. LXP (isEazy)
+                                    </h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Artículo en español que compara ambas plataformas y orienta la elección para la formación corporativa (Parte 2 y selector de plataforma del simulador).</p>
+                                    <a href="https://www.iseazy.com/es/blog/lms-vs-lxp/" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">
+                                        Abrir recurso
+                                    </a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="img/qr-04.png" alt="QR artículo LMS vs LXP isEazy" class="rounded" style="width:80px;height:80px; border: 1px solid var(--line);" width="80" height="80">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="section-card border-l-4 hover:shadow-lg transition-shadow" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1">
+                                    <h3 class="font-bold text-sm flex items-center gap-2" style="color: var(--heading)">
+                                        <i class="fa-solid fa-lightbulb" style="color: #0f766e; font-size: 1em;"></i> ChatGPT (OpenAI): asistente de IA para el análisis
+                                    </h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Pídele que diseñe una ruta de aprendizaje con el modelo 70-20-10 para una competencia de tu trabajo y revisa si las proporciones tienen sentido.</p>
+                                    <a href="https://chatgpt.com/" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">
+                                        Abrir recurso
+                                    </a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="img/qr-07.png" alt="Código QR de ChatGPT" class="rounded" style="width:80px;height:80px; border: 1px solid var(--line);" width="80" height="80">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="section-card border-l-4 hover:shadow-lg transition-shadow" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-3">
+                                <div class="flex-1">
+                                    <h3 class="font-bold text-sm flex items-center gap-2" style="color: var(--heading)">
+                                        <i class="fa-solid fa-lightbulb" style="color: #0f766e; font-size: 1em;"></i> Claude (Anthropic): asistente de IA para el análisis
+                                    </h3>
+                                    <p class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Úsalo para analizar tu equipo con las cinco disciplinas de Senge y para comparar qué aportaría una LXP frente a un LMS en tu organización.</p>
+                                    <a href="https://claude.ai/" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg text-white btn-main" style="text-decoration: none;">
+                                        Abrir recurso
+                                    </a>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="img/qr-08.png" alt="Código QR de Claude" class="rounded" style="width:80px;height:80px; border: 1px solid var(--line);" width="80" height="80">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Reto opcional con IA (sin enlace externo) -->
+                    <div class="section-card mt-4" style="border-left: 6px solid #ddd6fe;">
+                        <h3 class="font-bold text-sm flex items-center gap-2" style="color: var(--heading)"><i class="fa-solid fa-robot" style="color:#7c3aed;"></i> Reto opcional con tu IA (ChatGPT, Gemini, Claude o Copilot)</h3>
+                        <p id="aiChallenge" class="mt-2 text-xs leading-relaxed" style="color: var(--text);">Diseña una ruta de microaprendizaje de cuatro semanas para desarrollar una competencia en mi trabajo. Luego clasifica cada actividad como experiencia práctica, aprendizaje social o formación formal, según el modelo 70:20:10.</p>
+                        <button type="button" class="copy-btn mt-2" data-copy-text="aiChallenge"><i class="fa-solid fa-copy"></i> Copiar reto</button>
+                    </div>
+                </section>
+
+                <!-- ================= BIBLIOGRAFÍA ================= -->
+                <section id="bibliografia" class="content-pane">
+                    <div class="section-card">
+                        <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Bibliografía</p>
+                        <h2 class="mt-4 text-3xl font-extrabold" style="color: var(--heading)">📖 Referencias bibliográficas</h2>
+                        <p class="mt-3 text-sm" style="color: var(--text);">Escanea el QR o usa los enlaces para acceder directamente a cada referencia. Todos los accesos son gratuitos.</p>
+                    </div>
+                    <div class="mt-6 space-y-4">
+
+                        <!-- Ref 1: Senge -->
+                        <div class="section-card border-l-4 hover:shadow-md transition-shadow" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);">
+                                    <i class="fa-solid fa-book"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="font-bold text-sm" style="color: var(--heading);">Senge, P. (2025).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">La quinta disciplina: El arte y la práctica de la organización abierta al aprendizaje (edición actualizada). <span class="not-italic text-xs" style="color: #6c757d;">(búsqueda gratuita en Google Académico)</span></p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://scholar.google.com/scholar?q=Senge%20La%20Quinta%20Disciplina%20El%20arte%20y%20la%20pr%C3%A1ctica%20de%20la%20organizaci%C3%B3n%20abierta%20al%20aprendizaje" target="_blank" rel="noopener" class="bib-link">
+                                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver en Google Académico
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="img/qr-05.png" alt="QR Senge La quinta disciplina" class="rounded" style="width:90px;height:90px; border: 1px solid var(--line);" width="90" height="90">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Ref 2: easygenerator -->
+                        <div class="section-card border-l-4 hover:shadow-md transition-shadow" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);">
+                                    <i class="fa-solid fa-book"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="font-bold text-sm" style="color: var(--heading);">easygenerator (2024).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">Modelo 70:20:10: la guía definitiva [Guía del modelo 70-20-10 para el desarrollo de talento].</p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://www.easygenerator.com/es/guias/modelo-70-20-10/" target="_blank" rel="noopener" class="bib-link">
+                                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver documento
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="img/qr-03.png" alt="QR easygenerator modelo 70:20:10" class="rounded" style="width:90px;height:90px; border: 1px solid var(--line);" width="90" height="90">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Ref 3: isEazy -->
+                        <div class="section-card border-l-4 hover:shadow-md transition-shadow" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);">
+                                    <i class="fa-solid fa-book"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="font-bold text-sm" style="color: var(--heading);">isEazy (2025).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">LMS vs. LXP: ¿Cuál es la mejor opción para tu empresa? [El dilema de la formación corporativa].</p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://www.iseazy.com/es/blog/lms-vs-lxp/" target="_blank" rel="noopener" class="bib-link">
+                                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver documento
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="img/qr-04.png" alt="QR isEazy LMS vs LXP" class="rounded" style="width:90px;height:90px; border: 1px solid var(--line);" width="90" height="90">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Ref 4: UCEMA -->
+                        <div class="section-card border-l-4 hover:shadow-md transition-shadow" style="border-color: var(--accent);">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center text-xl" style="color: var(--accent);">
+                                    <i class="fa-solid fa-book"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="font-bold text-sm" style="color: var(--heading);">UCEMA (2025).</p>
+                                    <p class="italic text-sm leading-relaxed mt-1">Estrategias de Aprendizaje Organizacional y Learning Analytics. <span class="not-italic text-xs" style="color: #6c757d;">(descripción pública del programa)</span></p>
+                                    <div class="mt-3 flex flex-wrap gap-3">
+                                        <a href="https://ucema.edu.ar/educacion-ejecutiva/estrategias-aprendizaje-organizacional" target="_blank" rel="noopener" class="bib-link">
+                                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver documento
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="qr-box flex-shrink-0 flex flex-col items-center gap-1">
+                                    <img src="img/qr-06.png" alt="QR UCEMA Estrategias de Aprendizaje Organizacional" class="rounded" style="width:90px;height:90px; border: 1px solid var(--line);" width="90" height="90">
+                                    <p class="text-xs" style="color: #6c757d;">Escanear</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <footer class="mt-10 pb-10 text-center">
+                    <p class="text-slate-600 font-medium">Creado por:</p>
+                    <p class="font-bold text-lg" style="color: var(--heading)">Centro de Innovación en TIC para el Apoyo a la Academia, CINTIA</p>
+                    <p class="text-slate-500 text-sm">Universidad de Córdoba</p>
+                </footer>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script src="https://elens.ecodestudio.dev/elens.js"></script>
+</body>
+</html>
