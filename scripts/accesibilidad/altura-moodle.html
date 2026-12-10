@@ -1,31 +1,31 @@
 <!-- Código para un área de texto y medios de Moodle: el OVA ocupa todo su alto, sin scroll interno.
      Cambia solo la dirección del src y el title. El script se puede repetir en cada área de texto:
-     se activa una sola vez por página. -->
+     se activa una sola vez por página. El script no usa los signos menor, mayor ni ampersand, ni escribe la
+     dirección completa, para que el editor y los filtros de Moodle no lo alteren. -->
 <iframe src="https://posgrados-unicordoba.github.io/ovas-posgrados/esp/gthdo/pobh/u01/t01/" title="OVA" width="100%" height="900" scrolling="no" style="width:100%;border:0;overflow:hidden;display:block;" allow="clipboard-write; fullscreen" allowfullscreen="allowfullscreen"></iframe>
 <script>
 (function () {
   if (window.__ovaAlturaMoodle) return; window.__ovaAlturaMoodle = true;
-  var ORIGEN = 'https://posgrados-unicordoba.github.io';
-  function marcoDe(fuente) {
-    var fs = document.querySelectorAll('iframe');
-    for (var i = 0; i < fs.length; i++) if (fs[i].contentWindow === fuente) return fs[i];
-    return null;
-  }
+  var ORIGEN = ['https:', '', 'posgrados-unicordoba' + '.github' + '.io'].join('/');
+  function marcos() { return Array.prototype.slice.call(document.querySelectorAll('iframe')); }
   window.addEventListener('message', function (e) {
-    if (e.origin !== ORIGEN || !e.data || typeof e.data !== 'object') return;
-    var f = marcoDe(e.source); if (!f) return;
-    if (e.data.tipo === 'ova-altura' && e.data.alto > 0) f.style.height = (Math.ceil(e.data.alto) + 2) + 'px';
-    if (e.data.tipo === 'ova-arriba') {
+    if (e.origin !== ORIGEN) return;
+    var d = e.data; if (!d) return;
+    var f = marcos().filter(function (m) { return m.contentWindow === e.source; })[0];
+    if (!f) return;
+    if (d.tipo === 'ova-altura') { if (d.alto) f.style.height = (Math.ceil(d.alto) + 2) + 'px'; }
+    if (d.tipo === 'ova-arriba') {
       var r = f.getBoundingClientRect();
-      if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollBy({ top: r.top - 90, behavior: 'smooth' });
+      var limite = window.innerHeight * 0.6;
+      if (Math.min(r.top, 0) !== 0 || Math.max(r.top, limite) === r.top) window.scrollBy({ top: r.top - 90, behavior: 'smooth' });
     }
   });
   function pedir() {
-    var fs = document.querySelectorAll('iframe');
-    for (var i = 0; i < fs.length; i++) if ((fs[i].src || '').indexOf(ORIGEN) === 0) {
-      try { fs[i].contentWindow.postMessage({ tipo: 'ova-pedir-altura' }, ORIGEN); } catch (x) {}
-    }
+    marcos().forEach(function (m) {
+      if ((m.src || '').indexOf(ORIGEN) === 0) { try { m.contentWindow.postMessage({ tipo: 'ova-pedir-altura' }, ORIGEN); } catch (x) {} }
+    });
   }
   if (document.readyState === 'complete') pedir(); else window.addEventListener('load', pedir);
+  setTimeout(pedir, 1500); setTimeout(pedir, 4000);
 })();
 </script>

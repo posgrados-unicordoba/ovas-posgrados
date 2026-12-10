@@ -883,10 +883,16 @@
   if (window.self === window.top || window.__ovaAltura) return;
   window.__ovaAltura = true;
   // Dentro del iframe, nada debe depender del alto de la pantalla: si no, el OVA nunca se achica.
-  var estilo = document.createElement('style');
-  estilo.textContent = 'html,body{height:auto!important;min-height:0!important;overflow:hidden!important}'
-    + '#ova-embed,#ova-embed .layout,.min-h-screen{min-height:0!important}';
-  (document.head || document.documentElement).appendChild(estilo);
+  // Solo se quita el scroll cuando Moodle confirma que tiene el script que ajusta el iframe.
+  // Con un iframe sin ese script, el OVA conserva su scroll de siempre.
+  var conMoodle = false;
+  function ajustarParaMoodle() {
+    if (conMoodle) return; conMoodle = true;
+    var estilo = document.createElement('style');
+    estilo.textContent = 'html,body{height:auto!important;min-height:0!important;overflow:hidden!important}'
+      + '#ova-embed,#ova-embed .layout,.min-h-screen{min-height:0!important}';
+    (document.head || document.documentElement).appendChild(estilo);
+  }
   var ultimo = 0, pendiente = false;
   function medir() {
     var alto = 0;
@@ -902,7 +908,7 @@
     // Unos píxeles de holgura por los márgenes que se salen del último bloque.
     return Math.ceil(alto) + 8;
   }
-  function avisar(forzar) {
+  function avisar(forzar) { if (!conMoodle) { pendiente = false; return; }
     pendiente = false;
     var alto = medir();
     if (!alto || (!forzar && Math.abs(alto - ultimo) < 2)) return;
@@ -911,7 +917,7 @@
   }
   function pedir() { if (!pendiente) { pendiente = true; requestAnimationFrame(function () { avisar(false); }); } }
   // Al cambiar de sección, la página de Moodle sube hasta el comienzo del OVA.
-  function arriba() { window.parent.postMessage({ tipo: 'ova-arriba' }, '*'); }
+  function arriba() { if (!conMoodle) return; window.parent.postMessage({ tipo: 'ova-arriba' }, '*'); }
   function iniciar() {
     if ('ResizeObserver' in window) {
       var ro = new ResizeObserver(pedir);
@@ -931,7 +937,7 @@
     avisar(true);
   }
   window.addEventListener('message', function (e) {
-    if (e.source === window.parent && e.data && e.data.tipo === 'ova-pedir-altura') avisar(true);
+    if (e.source === window.parent && e.data && e.data.tipo === 'ova-pedir-altura') { ajustarParaMoodle(); avisar(true); }
   });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();

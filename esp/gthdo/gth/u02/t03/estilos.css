@@ -235,4 +235,7 @@
 #ova-embed .flip-card-front, #ova-embed .flip-card-back { position: relative; grid-area: 1 / 1; height: auto; }
 #ova-embed .flip-card-back h4 { margin-top: 0; }
 #ova-embed .flip-card-back p { margin-top: 0; margin-bottom: 0; }
-
+/* La tarjeta no se sale de su columna: si una palabra no cabe, se parte con guion en vez de ensanchar la tarjeta. */
+#ova-embed .flip-card, #ova-embed .flip-card-inner { grid-template-columns: minmax(0, 1fr); min-width: 0; }
+#ova-embed .flip-card-front, #ova-embed .flip-card-back { min-width: 0; padding-left: 12px; padding-right: 12px; }
+#ova-embed .flip-card-front h4, #ova-embed .flip-card-back h4 { overflow-wrap: anywhere; hyphens: auto; }

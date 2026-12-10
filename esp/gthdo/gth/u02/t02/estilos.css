@@ -405,3 +405,7 @@
 #ova-embed .pantallas-aviso { margin: 0 0 .5rem; font-size: .875rem; font-weight: 700; color: var(--heading, #2f5d2b); }
 #ova-embed .pantallas-nav .pantallas-aviso { margin: 0; }
 #ova-embed .pantallas-nav button:disabled { opacity: .45; cursor: not-allowed; }
+/* La tarjeta no se sale de su columna: si una palabra no cabe, se parte con guion en vez de ensanchar la tarjeta. */
+#ova-embed .flip-card, #ova-embed .flip-card-inner { grid-template-columns: minmax(0, 1fr); min-width: 0; }
+#ova-embed .flip-card-front, #ova-embed .flip-card-back { min-width: 0; padding-left: 12px; padding-right: 12px; }
+#ova-embed .flip-card-front h4, #ova-embed .flip-card-back h4 { overflow-wrap: anywhere; hyphens: auto; }

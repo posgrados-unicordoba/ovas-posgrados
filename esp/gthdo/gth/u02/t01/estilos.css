@@ -428,3 +428,7 @@ body { margin: 0; }
 
 /* Cajas de la actividad con borde de 2 px y buen contraste (baja visión). */
 #ova-embed #actividad .section-card { border: 2px solid #6c757d; }
+/* La tarjeta no se sale de su columna: si una palabra no cabe, se parte con guion en vez de ensanchar la tarjeta. */
+#ova-embed .flip-card, #ova-embed .flip-card-inner { grid-template-columns: minmax(0, 1fr); min-width: 0; }
+#ova-embed .flip-card-front, #ova-embed .flip-card-back { min-width: 0; padding-left: 12px; padding-right: 12px; }
+#ova-embed .flip-card-front h4, #ova-embed .flip-card-back h4 { overflow-wrap: anywhere; hyphens: auto; }
