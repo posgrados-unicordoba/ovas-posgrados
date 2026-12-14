@@ -365,7 +365,8 @@ for (const dir of ovas) {
     err(r, `El index.html tiene ${estilosEnLinea} bloque(s) <style>. Los estilos deben ir en estilos.css.`,
       'Mueve el contenido de cada <style> a estilos.css y borra el bloque del HTML.');
   const scriptsEnLinea = [...htmlLimpio.matchAll(/<script(?![^>]*\bsrc=)([^>]*)>([\s\S]*?)<\/script>/gi)]
-    .filter((m) => !/application\/ld\+json/i.test(m[1]) && m[2].trim());
+    // Los bloques de datos (type="application/json", "text/template"…) no son código: pueden quedarse en el HTML.
+    .filter((m) => !/\btype=["'](?!(?:text|application)\/javascript["']|module["'])[^"']+["']/i.test(m[1]) && m[2].trim());
   if (scriptsEnLinea.length)
     err(r, `El index.html tiene ${scriptsEnLinea.length} bloque(s) <script> con código. Todo el JavaScript debe ir en script.js.`,
       'Mueve el código de cada <script> a script.js (en el mismo orden) y deja solo <script src="script.js"></script>.');

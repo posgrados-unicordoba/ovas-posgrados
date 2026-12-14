@@ -55,7 +55,8 @@ function pantallasDeDos(cfg) {
     b.type = 'button'; b.className = clase; b.textContent = texto;
     return b;
   }
-  function visible() { return !cfg.paso || !cfg.paso.classList.contains('hidden'); }
+  // cfg.visible: función propia cuando los pasos se muestran con otra clase (por ejemplo, .active).
+  function visible() { return cfg.visible ? cfg.visible() : (!cfg.paso || !cfg.paso.classList.contains('hidden')); }
 
   if (!cfg.siguiente) {
     var nav = document.createElement('div');
@@ -112,6 +113,11 @@ function pantallasDeDos(cfg) {
       cfg.siguiente.textContent = actual < paginas - 1 ? 'Siguiente' : textoBase;
     }
     if (cfg.anterior && actual > 0 && visible()) cfg.anterior.disabled = false;
+    // Si el paso deshabilita Siguiente (por ejemplo, en el último paso), se habilita mientras queden pantallas.
+    if (cfg.siguiente && visible()) {
+      if (actual < paginas - 1) cfg.siguiente.disabled = false;
+      else if (cfg.ultimoPaso) cfg.siguiente.disabled = true;
+    }
     if (enfocar) {
       var g = grupos[actual * POR][0];
       var campo = g.querySelector('textarea, select, input') || g.querySelector('button') || g;
