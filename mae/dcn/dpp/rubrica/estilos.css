@@ -1,0 +1,172 @@
+/* Estilos propios del OVA dcn-dpp-rubrica. */
+
+#ova-embed {
+  --heading: #14532d;
+  --heading-2: #1b5e20;
+  --accent: #5b9c46;
+  --accent-deep: #1b5e20;
+  --bg: #f4f9f2;
+  --surface-soft: #eaf6e6;
+  --line: #cfe6c8;
+  --warm: #d9822e;
+  --warm-deep: #a85f1c;
+  --warm-soft: #faead2;
+  --info: #1f6fb2;
+  --accent-teal: #0e7c86;
+  --accent-teal-deep: #0b5f66;
+  --accent-plum: #9c3f6b;
+  --accent-plum-deep: #7a2f52;
+  --ink: #1f2d23;
+
+  font-family: 'Poppins', sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+#ova-embed h1, #ova-embed h2, #ova-embed h3 {
+  font-family: 'Poppins', sans-serif;
+}
+
+#ova-embed .rubrica-shell {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(20, 83, 45, 0.14);
+  border: 1px solid rgba(91, 156, 70, 0.25);
+}
+
+/* ---------- Header ---------- */
+#ova-embed .rubrica-header {
+  background: linear-gradient(135deg, var(--heading) 0%, var(--heading-2) 55%, var(--accent) 100%);
+  position: relative;
+  overflow: hidden;
+}
+#ova-embed .header-icon-badge {
+  width: 2.5rem; height: 2.5rem;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #faead2;
+  font-size: 1.1rem;
+}
+#ova-embed .header-glow-warm {
+  position: absolute; top: -6rem; left: -6rem;
+  width: 18rem; height: 18rem;
+  background: var(--warm); opacity: 0.25;
+  border-radius: 9999px; filter: blur(60px);
+}
+#ova-embed .header-glow-green {
+  position: absolute; bottom: -8rem; right: -6rem;
+  width: 20rem; height: 20rem;
+  background: var(--accent); opacity: 0.3;
+  border-radius: 9999px; filter: blur(70px);
+}
+#ova-embed .print-btn {
+  display: flex; align-items: center; gap: 0.5rem;
+  background: #faead2; color: var(--heading);
+  padding: 0.65rem 1.25rem; border-radius: 0.75rem;
+  font-weight: 700; font-size: 0.85rem;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+  border: 1px solid var(--warm-soft);
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+#ova-embed .print-btn:hover { background: #ffffff; }
+#ova-embed .print-btn:active { transform: scale(0.96); }
+
+/* ---------- Info strip + intro ---------- */
+#ova-embed .info-strip {
+  background: var(--warm-soft);
+  border-bottom: 1px solid rgba(216, 130, 46, 0.25);
+  color: var(--warm-deep);
+}
+#ova-embed .intro-note {
+  border-bottom: 1px solid rgba(91, 156, 70, 0.2);
+  color: #2f3f34; font-size: 0.92rem; line-height: 1.6;
+  background: var(--bg);
+}
+#ova-embed .intro-note strong { color: var(--heading); }
+
+/* ---------- Tabla ---------- */
+#ova-embed .rubrica-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.84rem;
+}
+#ova-embed .rubrica-table th {
+  background: var(--surface-soft);
+  color: var(--heading);
+  padding: 1rem 0.9rem;
+  border-bottom: 2px solid var(--line);
+  text-align: center;
+  vertical-align: bottom;
+}
+#ova-embed .rubrica-table th.crit-col { text-align: left; min-width: 220px; font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; }
+#ova-embed .level-col { min-width: 170px; }
+#ova-embed .level-name { display: block; font-weight: 800; font-size: 0.85rem; }
+#ova-embed .level-range { display: block; margin-top: 0.2rem; font-size: 0.72rem; font-weight: 600; color: #5c6f61; }
+#ova-embed .level-col--pre { background: #f6ecec; color: #8a3a3a; }
+#ova-embed .level-col--low { background: var(--warm-soft); color: var(--warm-deep); }
+#ova-embed .level-col--mid { background: #e6f0f8; color: var(--info); }
+#ova-embed .level-col--top { background: var(--heading); color: #ffffff; }
+#ova-embed .level-col--top .level-range { color: rgba(255,255,255,0.85); }
+
+#ova-embed .crit-row td { border-bottom: 1px solid var(--line); }
+#ova-embed .crit-row:nth-child(even) td { background: #fbfdfa; }
+#ova-embed .crit-cell { padding: 1rem 0.9rem; vertical-align: top; background: #ffffff; }
+#ova-embed .crit-title { margin: 0; font-weight: 700; color: var(--heading); line-height: 1.4; }
+#ova-embed .crit-badge {
+  flex-shrink: 0;
+  width: 1.7rem; height: 1.7rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 0.55rem;
+  color: #ffffff; font-weight: 800; font-size: 0.8rem;
+}
+#ova-embed .crit-badge--1 { background: var(--accent); }
+#ova-embed .crit-badge--2 { background: var(--info); }
+#ova-embed .crit-badge--3 { background: var(--warm); }
+#ova-embed .crit-badge--4 { background: var(--accent-plum); }
+
+#ova-embed .level-cell {
+  padding: 1rem 0.9rem;
+  vertical-align: top;
+  color: #3f4f43;
+  line-height: 1.5;
+}
+#ova-embed .level-cell--top { background: rgba(91, 156, 70, 0.08) !important; color: var(--heading); font-weight: 500; }
+
+/* ---------- Footer ---------- */
+#ova-embed .rubrica-footer {
+  background: var(--bg);
+  border-top: 1px solid rgba(91, 156, 70, 0.2);
+}
+#ova-embed .footer-line-strong {
+  font-size: 0.7rem; font-weight: 800;
+  text-transform: uppercase; letter-spacing: 0.04em;
+  color: var(--heading); margin: 0;
+}
+#ova-embed .footer-line { font-size: 0.65rem; color: #5c6f61; margin: 0; }
+
+/* ---------- Impresión ---------- */
+@media print {
+  @page { size: landscape; margin: 1cm; }
+  .no-print { display: none !important; }
+  body { background: #fff !important; padding: 0 !important; margin: 0 !important; }
+  #ova-embed .rubrica-shell { max-width: 100% !important; margin: 0 !important; border: none !important; box-shadow: none !important; border-radius: 0 !important; }
+  #ova-embed .rubrica-header, #ova-embed .rubrica-table th, #ova-embed .level-cell--top, #ova-embed .crit-badge { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  #ova-embed .crit-row { break-inside: avoid; }
+}
+
+#ova-embed :focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+
+/* ===== Navegación con teclado (criterio 1 de CINTIA) =====
+   Lo agrega scripts/migrar-ova.mjs (plantilla: scripts/accesibilidad/teclado.css). */
+/* Foco visible: al navegar con Tab se ve en qué elemento está el estudiante. */
+#ova-embed :focus-visible { outline: 3px solid var(--accent-deep, #2f5d2b); outline-offset: 3px; border-radius: 6px; }
+#ova-embed .flip-card:focus-visible, #ova-embed .mini-card:focus-visible { outline-offset: 4px; }
+/* Los títulos que reciben el foco al cambiar de sección no muestran el recuadro. */
+#ova-embed [data-foco-titulo]:focus { outline: none; }
+/* Lo que se revelaba solo con el mouse también se revela con el teclado. */
+#ova-embed .mini-card:focus-within .hover-indicator { opacity: 1; }
+#ova-embed .mini-card:focus-within .hover-content { max-height: 200px; opacity: 1; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line, #e2e8f0); }
