@@ -22,3 +22,4 @@
 | Versión | Fecha | Cambio |
 |---|---|---|
 | 1.0 | 2026-12-14 | Versión inicial (migración al repositorio) |
+| 1.1 | 2026-12-14 | Autoevaluación: opciones de largo parejo (la correcta ya no es siempre la más larga) y explicación de cada respuesta en la revisión final |

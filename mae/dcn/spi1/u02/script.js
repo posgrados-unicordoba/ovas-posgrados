@@ -1196,7 +1196,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
                 if (correct) score++;
                 const reviewItem = document.createElement('div');
                 reviewItem.className = correct ? 'p-3 rounded-lg bg-green-50 border border-green-200' : 'p-3 rounded-lg bg-red-50 border border-red-200';
-                reviewItem.innerHTML = `<p class="font-bold">${i + 1}. ${q.question}</p><p class="text-sm mt-1">Tu respuesta: ${q.options[userAnswers[i]] || 'Sin responder'}</p>${!correct ? `<p class="text-sm text-green-700">Correcta: ${q.options[q.correct]}</p>` : ''}`;
+                reviewItem.innerHTML = `<p class="font-bold">${i + 1}. ${q.question}</p><p class="text-sm mt-1">Tu respuesta: ${q.options[userAnswers[i]] || 'Sin responder'}</p>${!correct ? `<p class="text-sm text-green-700">Correcta: ${q.options[q.correct]}</p>` : ''}${q.explicacion ? `<p class="text-sm mt-1 text-slate-700">${q.explicacion}</p>` : ''}`;
                 quizReview.appendChild(reviewItem);
             });
             quizScore.textContent = score;
