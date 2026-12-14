@@ -130,7 +130,10 @@ html = html.replace(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi, (todo, attrs, cue
     if (!existsSync(join(origen, r))) return todo;
     consumidos.add(r);
     codigo = leer(join(origen, r));
-  } else if (/application\/ld\+json/i.test(attrs) || !cuerpo.trim()) return todo;
+  } else if (!cuerpo.trim()) return todo;
+  // Los bloques de datos (type="application/json", "text/template"…) no son JavaScript: se quedan en el HTML,
+  // porque el código los lee desde ahí (por ejemplo, las preguntas de la autoevaluación).
+  if (/\btype=["'](?!(?:text|application)\/javascript["']|module["'])[^"']+["']/i.test(attrs)) return todo;
   if (/^\s*tailwind\.config\s*=/.test(codigo)) { configTailwind = true; return ''; }
   scripts.push(codigo.replace(/^\n/, '').replace(/\s+$/, ''));
   return `<!--@@SCRIPT${scripts.length - 1}@@-->`;
