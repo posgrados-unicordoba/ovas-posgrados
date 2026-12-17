@@ -267,7 +267,7 @@ for (const dir of ovas) {
   // 3) Nombres de archivos y carpetas, y tamaño
   const contenido = listar(dir);
   for (const a of contenido) {
-    if (a.ruta === 'README.md') continue;
+    if (a.nombre === 'README.md') continue; // también el README de un complemento (uNN/actividades/README.md)
     if (!NOMBRE_VALIDO.test(a.nombre))
       err(r, `El nombre "${a.ruta}" tiene mayúsculas, tildes, ñ, espacios, guion bajo u otros caracteres no permitidos.`,
         'Renómbralo en minúsculas, sin tildes ni ñ, con guion medio como separador (ej: img/mapa-procesos.png), y corrige su referencia en el HTML.');

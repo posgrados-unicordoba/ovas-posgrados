@@ -1,0 +1,131 @@
+/* Estilos propios del OVA dcn-hye-bibliografia. */
+
+    body {
+      font-family: 'Source Sans Pro', sans-serif;
+      background-color: #faf8f5;
+      color: #3d2e1f;
+      line-height: 1.6;
+      min-height: 100%;
+      background:
+        radial-gradient(900px 320px at 8% -12%, rgba(183, 121, 31, 0.12), transparent 60%),
+        radial-gradient(700px 320px at 96% 6%, rgba(20, 83, 45, 0.1), transparent 55%),
+        linear-gradient(120deg, rgba(107, 79, 42, 0.06), transparent 60%),
+        repeating-linear-gradient(90deg, rgba(107, 79, 42, 0.025), rgba(107, 79, 42, 0.025) 1px, transparent 1px, transparent 140px),
+        #faf8f5;
+      background-attachment: fixed;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .vintage-header {
+      background: linear-gradient(135deg, #14532d 0%, #6b4f2a 56%, #b7791f 100%);
+      border-bottom: 1px solid rgba(255, 250, 240, 0.35);
+      box-shadow: 0 12px 30px rgba(74, 50, 18, 0.16);
+    }
+
+    .filter-panel {
+      background: rgba(255, 250, 240, 0.94);
+      border: 1px solid #d7b98a;
+      border-radius: 22px;
+      padding: 1.5rem;
+      box-shadow: 0 1px 14px rgba(74, 50, 18, 0.08);
+    }
+
+    #references-container {
+      grid-auto-rows: 1fr;
+      align-items: stretch;
+    }
+
+    .reference-card {
+      position: relative;
+      border: 1px solid #d7b98a;
+      background: linear-gradient(180deg, rgba(255, 252, 244, 0.98), rgba(250, 239, 212, 0.92));
+      box-shadow: 0 10px 22px rgba(74, 50, 18, 0.08);
+      height: 100%;
+      min-height: 340px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.35s cubic-bezier(0.3, 0.7, 0.4, 1), box-shadow 0.35s ease, opacity 0.25s ease;
+      border-radius: 20px;
+      padding: 22px;
+    }
+
+    .card-citation {
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 6;
+      line-clamp: 6;
+    }
+
+    .card-actions {
+      margin-top: auto;
+    }
+
+    .reference-card:hover {
+      transform: translateY(-6px) scale(1.01);
+      box-shadow: 0 18px 30px -20px rgba(74, 50, 18, 0.12);
+    }
+
+    .fade-in {
+      animation: fadeIn 0.55s cubic-bezier(0.3, 0.7, 0.4, 1) both;
+      animation-delay: var(--delay, 0ms);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .filter-chip {
+      border: 1px solid #d7b98a;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+      box-shadow: 0 10px 20px -16px rgba(74, 50, 18, 0.4);
+    }
+
+    .filter-chip:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 16px 26px -18px rgba(74, 50, 18, 0.5);
+    }
+
+    .filter-chip.is-active {
+      background: rgba(20, 83, 45, 0.11);
+      border-color: #b7791f;
+      color: #14532d;
+      box-shadow: 0 18px 30px -20px rgba(183, 121, 31, 0.5);
+    }
+
+    .type-pill {
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .reference-card:hover .type-pill {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 20px -18px rgba(74, 50, 18, 0.4);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+/* ===== Navegación con teclado (criterio 1 de CINTIA) =====
+   Lo agrega scripts/migrar-ova.mjs (plantilla: scripts/accesibilidad/teclado.css). */
+/* Foco visible: al navegar con Tab se ve en qué elemento está el estudiante. */
+#ova-embed :focus-visible { outline: 3px solid var(--accent-deep, #2f5d2b); outline-offset: 3px; border-radius: 6px; }
+#ova-embed .flip-card:focus-visible, #ova-embed .mini-card:focus-visible { outline-offset: 4px; }
+/* Los títulos que reciben el foco al cambiar de sección no muestran el recuadro. */
+#ova-embed [data-foco-titulo]:focus { outline: none; }
+/* Lo que se revelaba solo con el mouse también se revela con el teclado. */
+#ova-embed .mini-card:focus-within .hover-indicator { opacity: 1; }
+#ova-embed .mini-card:focus-within .hover-content { max-height: 200px; opacity: 1; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line, #e2e8f0); }
