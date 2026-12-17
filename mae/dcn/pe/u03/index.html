@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procesos Evaluativos en las Ciencias Naturales - Unidad 3</title>
+    
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="iconos.css">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="tailwind.css">
+</head>
+<body>
+    <div id="ova-embed" class="min-h-screen bg-white">
+        <div class="flex items-stretch min-h-screen">
+            <!-- Sidebar -->
+            <aside class="sidebar hidden md:flex md:flex-col md:sticky md:top-0 md:min-h-screen self-stretch">
+                <div class="brand-shell">
+                    <div class="logo-orb">
+                        <img src="img/logo.webp" alt="Logo Maestría" loading="lazy">
+                    </div>
+                    <div class="brand-copy">
+                        <p class="eyebrow">Maestría en Didáctica de las Ciencias Naturales</p>
+                        <h1>Procesos evaluativos en las ciencias naturales</h1>
+                    </div>
+                </div>
+
+                <nav class="sidebar-nav" aria-label="Secciones">
+                    <a href="#introduccion" class="sidebar-link active" data-target="introduccion" aria-controls="introduccion" aria-current="page"><span class="nav-icon">🚀</span><span>Introducción</span></a>
+                    <a href="#objetivos" class="sidebar-link" data-target="objetivos" aria-controls="objetivos"><span class="nav-icon">🎯</span><span>Objetivos</span></a>
+                    <a href="#contenido" class="sidebar-link" data-target="contenido" aria-controls="contenido"><span class="nav-icon">📚</span><span>Contenido</span></a>
+                    <a href="#actividad" class="sidebar-link" data-target="actividad" aria-controls="actividad"><span class="nav-icon">✍️</span><span>Actividades</span></a>
+                    <a href="#evaluacion" class="sidebar-link" data-target="evaluacion" aria-controls="evaluacion"><span class="nav-icon">✔️</span><span>Autoevaluación</span></a>
+                    <a href="#recursos" class="sidebar-link" data-target="recursos" aria-controls="recursos"><span class="nav-icon">📖</span><span>Recursos</span></a>
+                    <a href="#bibliografia" class="sidebar-link" data-target="bibliografia" aria-controls="bibliografia"><span class="nav-icon">📚</span><span>Bibliografía</span></a>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="flex-1 px-4 sm:px-6 md:px-8 py-6 bg-white">
+                <div class="w-full max-w-6xl mx-auto">
+                <!-- Mobile Header -->
+                <div class="md:hidden mb-6 flex flex-col items-center">
+                    <div style="width: 100px; height: 100px;" class="p-2 flex items-center justify-center bg-white rounded-full shadow-lg transition-shadow duration-300 hover:shadow-green-400 mb-2">
+                        <img src="img/logo.webp" alt="Logo Maestría" class="w-5/6 h-5/6 object-contain rounded-full" loading="lazy">
+                    </div>
+                    <div class="text-center mb-4">
+                        <p class="uppercase text-slate-500 leading-snug font-bold" style="font-size: 0.72rem; letter-spacing: 0.08em;">Maestría en Didáctica de las Ciencias Naturales</p>
+                        <p class="mt-2 font-bold" style="font-size: 1.3rem; line-height: 1.3; color: #166534;">Procesos evaluativos en las ciencias naturales</p>
+                    </div>
+                    <select id="mobile-nav" class="w-full mt-2 p-2 border rounded-md bg-white shadow-sm" aria-label="Secciones">
+                        <option value="introduccion">🚀 Introducción</option>
+                        <option value="objetivos">🎯 Objetivos</option>
+                        <option value="contenido">📚 Contenido</option>
+                        <option value="actividad">✍️ Actividades</option>
+                        <option value="evaluacion">✔️ Autoevaluación</option>
+                        <option value="recursos">📖 Recursos</option>
+                        <option value="bibliografia">📚 Bibliografía</option>
+                    </select>
+                </div>
+
+                <div id="content-stage" class="content-stage">
+
+            <!-- Introducción -->
+                    <div id="introduccion" class="content-pane active">
+                        <div class="bg-white rounded-2xl border border-slate-100 shadow-sm px-6 py-6 sm:px-10 sm:py-10">
+                            <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Introducción de la unidad</p>
+                            <h2 class="mt-4 mb-4 text-[2rem] font-extrabold text-green-800 leading-[1.3]">Postulados actitudinales de la evaluación para el aprendizaje en ciencias</h2>
+                        </div>
+
+                        <div class="mt-6">
+                            <p class="text-slate-700 leading-relaxed mb-4">La Unidad 3 se sitúa en la frontera de la innovación educativa, donde la evaluación deja de ser un acto de control para convertirse en un ejercicio ético de autonomía y mejora continua.</p>
+                            <p class="text-slate-700 leading-relaxed mb-4">En esta etapa, el maestrante explorará cómo los postulados actitudinales transforman la cultura del aula, permitiendo que el estudiante se convierta en dueño de su propio proceso mediante la metacognición y la autorregulación.</p>
+                            <p class="text-slate-700 leading-relaxed mb-6">El eje articulador será el Portafolio Digital de Evidencias desde un enfoque socioformativo, entendido no como una simple carpeta de trabajos, sino como una herramienta que permite reconstruir el aprendizaje, identificar áreas de oportunidad y socializar el desarrollo del talento. Complementaremos esta visión con el uso de la Inteligencia Artificial (IA), explorando cómo herramientas como Eduaide.ai o Perusall pueden potenciar la retroalimentación inmediata y la argumentación científica.</p>
+                        </div>
+                        <div class="mt-6 p-4 bg-green-50 border-l-4 border-green-500 rounded-r-lg">
+                            <p class="text-green-800 font-semibold">Pregunta orientadora</p>
+                            <p class="text-green-800 mt-2">¿Cómo integro portafolios, rúbricas, retroalimentación e IA para que la evaluación promueva autonomía y mejora continua?</p>
+                        </div>
+                        <div class="speech-controls mb-4 p-3 bg-green-100 rounded-lg flex items-center flex-wrap gap-2 mt-4" data-target="introduccion">
+                            <button class="play-btn bg-green-600 hover:bg-green-700 text-white font-medium py-1 px-4 rounded-full flex items-center">Audio</button>
+                            <button class="pause-btn bg-yellow-500 hover:bg-yellow-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Pausar</button>
+                            <button class="stop-btn bg-red-500 hover:bg-red-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Detener</button>
+                        </div>
+                    </div>
+
+            <!-- Contenido -->
+                    <div id="objetivos" class="content-pane">
+                        <div class="bg-white rounded-2xl border border-slate-100 shadow-sm px-6 py-6 sm:px-10 sm:py-10">
+                            <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Objetivos de aprendizaje</p>
+                            <h2 class="mt-4 mb-4 text-[2rem] font-extrabold text-green-800 leading-[1.3]">Resultados que orientan la unidad</h2>
+                        </div>
+
+                        <div class="mt-10 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 sm:p-8">
+                            <div class="inline-flex items-center rounded-full bg-green-100 px-4 py-2 text-sm font-semibold text-green-800">Objetivo general</div>
+                            <p class="mt-4 text-slate-700 leading-relaxed">Proponer un sistema de evaluación de los aprendizajes en ciencias naturales que favorezca procesos de metacognición y autorregulación, integrando herramientas análogas y digitales.</p>
+                        </div>
+
+                        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
+                                <div class="inline-flex items-center justify-center rounded-full bg-green-100 px-8 py-2 text-sm font-semibold text-green-800">Instrumentos</div>
+                                <h3 class="mt-5 text-xl font-bold text-green-800 leading-snug">Diseñar y validar rúbricas y portafolios</h3>
+                                <p class="mt-4 text-slate-600 leading-relaxed">Promover autoevaluación y coevaluación desde el enfoque socioformativo.</p>
+                            </div>
+
+                            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
+                                <div class="inline-flex items-center justify-center rounded-full bg-green-100 px-8 py-2 text-sm font-semibold text-green-800">Retroalimentación</div>
+                                <h3 class="mt-5 text-xl font-bold text-green-800 leading-snug">Valorar la retroalimentación como oportunidad</h3>
+                                <p class="mt-4 text-slate-600 leading-relaxed">Orientar el aprendizaje con estrategias descriptivas y diálogos reflexivos.</p>
+                            </div>
+
+                            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
+                                <div class="inline-flex items-center justify-center rounded-full bg-green-100 px-8 py-2 text-sm font-semibold text-green-800">IA</div>
+                                <h3 class="mt-5 text-xl font-bold text-green-800 leading-snug">Incorporar éticamente herramientas de IA</h3>
+                                <p class="mt-4 text-slate-600 leading-relaxed">Personalizar la enseñanza y optimizar el seguimiento del estudiante en ciencias.</p>
+                            </div>
+                        </div>
+                        <div class="speech-controls mb-4 p-3 bg-green-100 rounded-lg flex items-center flex-wrap gap-2 mt-4" data-target="objetivos">
+                            <button class="play-btn bg-green-600 hover:bg-green-700 text-white font-medium py-1 px-4 rounded-full flex items-center">Audio</button>
+                            <button class="pause-btn bg-yellow-500 hover:bg-yellow-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Pausar</button>
+                            <button class="stop-btn bg-red-500 hover:bg-red-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Detener</button>
+                        </div>
+                    </div>
+
+            <!-- Actividades -->
+                    <div id="contenido" class="content-pane">
+                        <div class="bg-white rounded-2xl border border-slate-100 shadow-sm px-6 py-6 sm:px-10 sm:py-10">
+                            <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Contenido central</p>
+                            <h2 class="mt-4 mb-4 text-[2rem] font-extrabold text-green-800 leading-[1.3]">Contenido temático</h2>
+                        </div>
+
+                        <p class="mt-6 text-slate-700 leading-relaxed">Esta unidad integra procedimientos evaluativos, retroalimentación, instrumentos (rúbricas/portafolio), IA y construcción de autonomía. Explora cada componente desde el mapa y abre su descripción.</p>
+
+                        <div class="mt-6 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 sm:p-8">
+                            <div id="u3-mapa-contenido"></div>
+                            <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Mapa interactivo</p>
+                            <div class="mt-6 relative">
+                                <svg class="absolute inset-0 w-full h-full" viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true">
+                                    <line x1="50" y1="16" x2="18" y2="34" stroke="#cbd5e1" stroke-width="1" />
+                                    <line x1="50" y1="16" x2="50" y2="34" stroke="#cbd5e1" stroke-width="1" />
+                                    <line x1="50" y1="16" x2="82" y2="34" stroke="#cbd5e1" stroke-width="1" />
+                                    <line x1="34" y1="34" x2="34" y2="54" stroke="#cbd5e1" stroke-width="1" />
+                                    <line x1="66" y1="34" x2="66" y2="54" stroke="#cbd5e1" stroke-width="1" />
+                                </svg>
+
+                                <div class="relative grid grid-cols-1 gap-4">
+                                    <div class="flex justify-center">
+                                        <a href="#u3-mapa-contenido" class="inline-flex items-center justify-center text-center px-5 py-3 rounded-2xl border border-green-200 bg-green-50 text-green-900 font-semibold shadow-sm">Contenido temático</a>
+                                    </div>
+
+                                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                        <a href="#u3-contenido-1" class="inline-flex items-center justify-center text-center px-4 py-3 rounded-2xl border border-slate-200 bg-white text-slate-700 font-semibold shadow-sm hover:bg-green-50 hover:border-green-200 transition-colors">Nuevos procedimientos</a>
+                                        <a href="#u3-contenido-2" class="inline-flex items-center justify-center text-center px-4 py-3 rounded-2xl border border-slate-200 bg-white text-slate-700 font-semibold shadow-sm hover:bg-green-50 hover:border-green-200 transition-colors">Retroalimentación</a>
+                                        <a href="#u3-contenido-3" class="inline-flex items-center justify-center text-center px-4 py-3 rounded-2xl border border-slate-200 bg-white text-slate-700 font-semibold shadow-sm hover:bg-green-50 hover:border-green-200 transition-colors">Rúbricas y portafolios</a>
+                                    </div>
+
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                        <a href="#u3-contenido-4" class="inline-flex items-center justify-center text-center px-4 py-3 rounded-2xl border border-slate-200 bg-white text-slate-700 font-semibold shadow-sm hover:bg-green-50 hover:border-green-200 transition-colors">IA en ciencias naturales</a>
+                                        <a href="#u3-contenido-5" class="inline-flex items-center justify-center text-center px-4 py-3 rounded-2xl border border-slate-200 bg-white text-slate-700 font-semibold shadow-sm hover:bg-green-50 hover:border-green-200 transition-colors">Autonomía e identidad</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 grid gap-5">
+                            <details id="u3-contenido-1" data-accordion="u3-contenidos" class="bg-white border border-green-200 rounded-xl p-5 shadow-sm">
+                                <summary class="flex items-center justify-between font-semibold text-green-800 cursor-pointer">
+                                    <span>Nuevos procedimientos de evaluación: más allá de las pruebas tradicionales</span>
+                                    <span class="accordion-toggle h-7 w-7 rounded-full border border-green-200 flex items-center justify-center text-green-700">+</span>
+                                </summary>
+                                <div class="mt-4 text-slate-700 space-y-3">
+                                    <p>Explora estrategias evaluativas centradas en evidencias, procesos y desempeño auténtico: la evaluación como acompañamiento, no como control.</p>
+                                </div>
+                            </details>
+
+                            <details id="u3-contenido-2" data-accordion="u3-contenidos" class="bg-white border border-green-200 rounded-xl p-5 shadow-sm">
+                                <summary class="flex items-center justify-between font-semibold text-green-800 cursor-pointer">
+                                    <span>La retroalimentación como motor del aprendizaje: estrategias orientadoras y diálogos reflexivos</span>
+                                    <span class="accordion-toggle h-7 w-7 rounded-full border border-green-200 flex items-center justify-center text-green-700">+</span>
+                                </summary>
+                                <div class="mt-4 text-slate-700 space-y-3">
+                                    <p>Profundiza en retroalimentación descriptiva, orientadora y oportuna para cerrar brechas entre el estado actual y la meta de aprendizaje.</p>
+                                </div>
+                            </details>
+
+                            <details id="u3-contenido-3" data-accordion="u3-contenidos" class="bg-white border border-green-200 rounded-xl p-5 shadow-sm">
+                                <summary class="flex items-center justify-between font-semibold text-green-800 cursor-pointer">
+                                    <span>Rúbricas y portafolios: instrumentos para la autonomía, la coevaluación y la titulación</span>
+                                    <span class="accordion-toggle h-7 w-7 rounded-full border border-green-200 flex items-center justify-center text-green-700">+</span>
+                                </summary>
+                                <div class="mt-4 text-slate-700 space-y-3">
+                                    <p>Comprende cómo las rúbricas y el portafolio socioformativo permiten visibilizar criterios, dar seguimiento al progreso y fortalecer autorregulación.</p>
+                                </div>
+                            </details>
+
+                            <details id="u3-contenido-4" data-accordion="u3-contenidos" class="bg-white border border-green-200 rounded-xl p-5 shadow-sm">
+                                <summary class="flex items-center justify-between font-semibold text-green-800 cursor-pointer">
+                                    <span>Inteligencia Artificial en ciencias naturales: retroalimentación automática, PhET y evaluación de la argumentación</span>
+                                    <span class="accordion-toggle h-7 w-7 rounded-full border border-green-200 flex items-center justify-center text-green-700">+</span>
+                                </summary>
+                                <div class="mt-4 text-slate-700 space-y-3">
+                                    <p>Revisa usos educativos de IA para personalizar retroalimentación, diseñar ítems y valorar argumentación, cuidando la ética y la privacidad.</p>
+                                </div>
+                            </details>
+
+                            <details id="u3-contenido-5" data-accordion="u3-contenidos" class="bg-white border border-green-200 rounded-xl p-5 shadow-sm">
+                                <summary class="flex items-center justify-between font-semibold text-green-800 cursor-pointer">
+                                    <span>Autonomía e identidad: la evaluación como proceso de construcción del ser</span>
+                                    <span class="accordion-toggle h-7 w-7 rounded-full border border-green-200 flex items-center justify-center text-green-700">+</span>
+                                </summary>
+                                <div class="mt-4 text-slate-700 space-y-3">
+                                    <p>Integra la evaluación como práctica ética: normalización del error, autoestima, metacognición y construcción de autonomía del estudiante.</p>
+                                </div>
+                            </details>
+                        </div>
+
+                        <div class="speech-controls mb-4 p-3 bg-green-100 rounded-lg flex items-center flex-wrap gap-2 mt-6" data-target="contenido">
+                            <button class="play-btn bg-green-600 hover:bg-green-700 text-white font-medium py-1 px-4 rounded-full flex items-center">Audio</button>
+                            <button class="pause-btn bg-yellow-500 hover:bg-yellow-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Pausar</button>
+                            <button class="stop-btn bg-red-500 hover:bg-red-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Detener</button>
+                        </div>
+                    </div>
+
+            <!-- Objetivos -->
+                    <div id="actividad" class="content-pane">
+                        <div class="bg-white rounded-2xl border-2 border-slate-100 shadow-sm px-6 py-6 sm:px-10 sm:py-10">
+                            <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Actividades</p>
+                            <h2 class="mt-4 mb-4 text-[2rem] font-extrabold text-green-800 leading-[1.3]">Actividades de la Unidad 3</h2>
+                        </div>
+                        <p class="mt-6 text-slate-700 leading-relaxed mb-6">El desarrollo de esta unidad es eminentemente práctico y propositivo, integrando herramientas de vanguardia (IA) con la reflexión ética y pedagógica. Las evidencias producidas en las estaciones de IA se integrarán en tu Portafolio Digital.</p>
+
+                        <div class="mb-6">
+                            <div class="flex flex-col sm:flex-row gap-2" role="tablist" aria-label="Paginación de actividades">
+                                <button type="button" class="activity-subnav-btn bg-green-600 text-white font-semibold py-2 px-5 rounded-full" data-activity-section="act-a1" aria-selected="true">Actividad 1</button>
+                                <button type="button" class="activity-subnav-btn bg-white text-slate-700 font-semibold py-2 px-5 rounded-full border border-slate-200" data-activity-section="act-a2" aria-selected="false">Actividad 2</button>
+                                <button type="button" class="activity-subnav-btn bg-white text-slate-700 font-semibold py-2 px-5 rounded-full border border-slate-200" data-activity-section="act-a3" aria-selected="false">Actividad 3</button>
+                                <button type="button" class="activity-subnav-btn bg-white text-slate-700 font-semibold py-2 px-5 rounded-full border border-slate-200" data-activity-section="act-seg" aria-selected="false">Seguimiento</button>
+                            </div>
+                        </div>
+
+                        <div id="act-a1" class="activity-section space-y-6">
+                            <div class="bg-white rounded-2xl border-2 border-slate-100 shadow-sm p-6 sm:p-8">
+                                <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Actividad 1</p>
+                                <h3 class="mt-4 text-2xl font-extrabold text-green-800 leading-tight">Recorrido Virtual “Estaciones de IA para la Evaluación en Ciencias”</h3>
+                                <p class="mt-4 text-slate-700 leading-relaxed"><strong>Propósito:</strong> Explorar y aplicar herramientas de Inteligencia Artificial para potenciar la retroalimentación y la argumentación científica.</p>
+                                <p class="mt-3 text-slate-700 leading-relaxed"><strong>Dinámica:</strong> Navega por el recorrido virtual y cumple los retos de las estaciones. Guarda en este OVA enlaces y/o evidencias de los resultados para integrarlos luego en tu Portafolio Digital (Actividad 2).</p>
+
+                                <div class="mt-5">
+                                    <a class="btn-sue" href="https://posgrados-unicordoba.github.io/ovas-posgrados/mae/dcn/pe/rubrica/#u3" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>Presione aquí para ver la rúbrica</a>
+                                </div>
+                                <div class="mt-5 flex flex-col sm:flex-row gap-2">
+                                    <a class="btn-sue" href="recursos/guia-recorrido-virtual-ia.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>Abrir recurso base (Genially - guía)</a>
+                                    <a class="btn-sue" href="recursos/guia-recorrido-virtual-ia.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>Ver listado de estaciones (PDF)</a>
+                                </div>
+
+                                <div class="mt-6 rounded-2xl border-2 border-slate-200 bg-slate-50 p-5">
+                                    <p class="text-sm font-semibold text-slate-700">Reto por estaciones (marca las que completaste)</p>
+                                    <p class="mt-3 block text-sm text-slate-700 font-medium">Estas estaciones son obligatorias para la unidad:</p>
+                                    <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3" id="u3-a1-emociones">
+                                        <label class="flex items-center gap-3 bg-white border border-slate-200 rounded-xl px-4 py-3">
+                                            <input type="checkbox" value="eduaide" class="u3-a1-emocion">
+                                            <span class="text-sm font-semibold text-slate-700">Estación 5: Eduaide.ai</span>
+                                        </label>
+                                        <label class="flex items-center gap-3 bg-white border border-slate-200 rounded-xl px-4 py-3">
+                                            <input type="checkbox" value="phet" class="u3-a1-emocion">
+                                            <span class="text-sm font-semibold text-slate-700">Estación 6: PhET + IA</span>
+                                        </label>
+                                        <label class="flex items-center gap-3 bg-white border border-slate-200 rounded-xl px-4 py-3">
+                                            <input type="checkbox" value="perusall" class="u3-a1-emocion">
+                                            <span class="text-sm font-semibold text-slate-700">Estación 7: Perusall</span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="mt-6 space-y-4">
+                                    <div class="bg-white rounded-2xl border-2 border-slate-200 p-5">
+                                        <div class="flex items-start justify-between gap-3">
+                                            <label class="block text-sm font-semibold text-slate-700" for="u3-a1-prompt-1">Reto 1 (Estación 5 - Eduaide.ai): evidencia y reflexión</label>
+                                        </div>
+                                        <textarea id="u3-a1-prompt-1" maxlength="500" class="mt-3 w-full min-h-[90px] p-3 border rounded-lg bg-white resize-none" placeholder="Escribe aquí..." data-autosize></textarea>
+                                        <div class="mt-2 flex justify-end">
+                                            <span class="text-xs font-semibold text-slate-500" data-counter-for="u3-a1-prompt-1">0/500</span>
+                                        </div>
+                                        <p class="mt-2 text-xs text-slate-500">Pega un enlace o describe brevemente el resultado: retroalimentación generada y cómo la ajustarías pedagógicamente.</p>
+                                    </div>
+
+                                    <div class="bg-white rounded-2xl border-2 border-slate-200 p-5">
+                                        <div class="flex items-start justify-between gap-3">
+                                            <label class="block text-sm font-semibold text-slate-700" for="u3-a1-prompt-2">Reto 2 (Estación 6 - PhET + IA): 2 preguntas evaluativas</label>
+                                        </div>
+                                        <textarea id="u3-a1-prompt-2" maxlength="700" class="mt-3 w-full min-h-[90px] p-3 border rounded-lg bg-white resize-none" placeholder="Escribe aquí..." data-autosize></textarea>
+                                        <div class="mt-2 flex justify-end">
+                                            <span class="text-xs font-semibold text-slate-500" data-counter-for="u3-a1-prompt-2">0/700</span>
+                                        </div>
+                                        <p class="mt-2 text-xs text-slate-500">Indica la simulación elegida (link/nombre) y redacta dos preguntas que indaguen comprensión científica (no memoria).</p>
+                                    </div>
+
+                                    <div class="bg-white rounded-2xl border-2 border-slate-200 p-5">
+                                        <div class="flex items-start justify-between gap-3">
+                                            <label class="block text-sm font-semibold text-slate-700" for="u3-a1-prompt-3">Reto 3 (Estación 7 - Perusall): lectura colaborativa y argumentación</label>
+                                        </div>
+                                        <textarea id="u3-a1-prompt-3" maxlength="700" class="mt-3 w-full min-h-[90px] p-3 border rounded-lg bg-white resize-none" placeholder="Escribe aquí..." data-autosize></textarea>
+                                        <div class="mt-2 flex justify-end">
+                                            <span class="text-xs font-semibold text-slate-500" data-counter-for="u3-a1-prompt-3">0/700</span>
+                                        </div>
+                                        <p class="mt-2 text-xs text-slate-500">Registra el texto leído, el tipo de intervención realizada y qué evidencia de argumentación pudiste valorar.</p>
+                                    </div>
+                                </div>
+
+                                <div class="mt-6 bg-white rounded-2xl border-2 border-slate-200 p-5">
+                                    <div class="flex flex-col sm:flex-row gap-3 items-start sm:items-center">
+                                        <button id="u3-a1-generate" type="button" class="bg-green-600 text-white font-semibold py-2 px-5 rounded-full hover:bg-green-700 transition-colors">Consolidar evidencias</button>
+                                        <button id="u3-a1-copy" type="button" class="bg-gray-500 text-white font-semibold py-2 px-5 rounded-full hover:bg-gray-600 transition-colors">Copiar</button>
+                                        <button id="u3-a1-export" type="button" class="bg-white text-slate-700 font-semibold py-2 px-5 rounded-full border border-slate-200 hover:bg-slate-50 transition-colors">Exportar</button>
+                                        <p id="u3-a1-status" class="text-sm font-semibold"></p>
+                                    </div>
+                                    <textarea id="u3-a1-draft" class="hidden" readonly></textarea>
+                                </div>
+                                <p class="mt-5 text-slate-700 leading-relaxed font-semibold">Instrucciones:</p>
+                                <ul class="list-disc pl-6 text-slate-700 space-y-2 mt-2">
+                                    <li>Realiza los tres retos y registra aquí evidencias (enlaces o descripciones).</li>
+                                    <li>Conserva tus evidencias: serán insumo directo del Portafolio Digital (Actividad 2).</li>
+                                    <li>Procura un uso ético: no compartas datos personales de estudiantes en herramientas externas.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div id="act-a2" class="activity-section space-y-6 hidden">
+                            <div class="bg-white rounded-2xl border-2 border-slate-100 shadow-sm p-6 sm:p-8">
+                                <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Actividad 2</p>
+                                <h3 class="mt-4 text-2xl font-extrabold text-green-800 leading-tight">Construcción del Portafolio Digital de Evidencias (Enfoque socioformativo)</h3>
+                                <p class="mt-4 text-slate-700 leading-relaxed"><strong>Propósito:</strong> Sistematizar el proceso de aprendizaje de las tres unidades para demostrar el desarrollo del talento y la mejora continua.</p>
+                                <p class="mt-3 text-slate-700 leading-relaxed"><strong>Descripción:</strong> El portafolio no es solo una carpeta de archivos: es un documento que reconstruye el desempeño y explicita reflexión, evidencia y mejora.</p>
+
+                                <div class="mt-6 rounded-2xl border-2 border-slate-200 bg-slate-50 p-5">
+                                    <p class="text-sm font-semibold text-slate-700">Componentes del portafolio (selecciona los que vas a estructurar)</p>
+                                    <div class="mt-4 flex flex-wrap gap-2" id="u3-a2-escenas">
+                                        <button type="button" class="u3-chip px-4 py-2 rounded-full border border-slate-200 bg-white text-sm font-semibold text-slate-700" data-value="seleccion de competencias">Selección de competencias (RAU)</button>
+                                        <button type="button" class="u3-chip px-4 py-2 rounded-full border border-slate-200 bg-white text-sm font-semibold text-slate-700" data-value="sistematizacion de evidencias">Sistematización de evidencias</button>
+                                        <button type="button" class="u3-chip px-4 py-2 rounded-full border border-slate-200 bg-white text-sm font-semibold text-slate-700" data-value="reflexion y analisis">Reflexión y análisis</button>
+                                        <button type="button" class="u3-chip px-4 py-2 rounded-full border border-slate-200 bg-white text-sm font-semibold text-slate-700" data-value="propuesta de mejora">Propuesta de mejora</button>
+                                    </div>
+                                    <label class="mt-5 block text-sm font-semibold text-slate-700" for="u3-a2-escena-otra">Otro componente (opcional)</label>
+                                    <input id="u3-a2-escena-otra" class="mt-2 w-full p-3 border rounded-lg bg-white" placeholder="Ej: glosario, bitácora, anexos">
+                                </div>
+
+                                <div class="mt-6 space-y-4">
+                                    <div class="bg-white rounded-2xl border-2 border-slate-200 p-5">
+                                        <div class="flex items-start justify-between gap-3">
+                                            <label class="block text-sm font-semibold text-slate-700" for="u3-a2-prompt-1">1) Selección de competencias (RAU)</label>
+                                        </div>
+                                        <textarea id="u3-a2-prompt-1" maxlength="500" class="mt-3 w-full min-h-[90px] p-3 border rounded-lg bg-white resize-none" placeholder="Escribe aquí..." data-autosize></textarea>
+                                        <div class="mt-2 flex justify-end">
+                                            <span class="text-xs font-semibold text-slate-500" data-counter-for="u3-a2-prompt-1">0/500</span>
+                                        </div>
+                                    </div>
+                                    <div class="bg-white rounded-2xl border-2 border-slate-200 p-5">
+                                        <div class="flex items-start justify-between gap-3">
+                                            <label class="block text-sm font-semibold text-slate-700" for="u3-a2-prompt-2">2) Sistematización de evidencias</label>
+                                        </div>
+                                        <textarea id="u3-a2-prompt-2" maxlength="700" class="mt-3 w-full min-h-[90px] p-3 border rounded-lg bg-white resize-none" placeholder="Escribe aquí..." data-autosize></textarea>
+                                        <div class="mt-2 flex justify-end">
+                                            <span class="text-xs font-semibold text-slate-500" data-counter-for="u3-a2-prompt-2">0/700</span>
+                                        </div>
+                                    </div>
+                                    <div class="bg-white rounded-2xl border-2 border-slate-200 p-5">
+                                        <div class="flex items-start justify-between gap-3">
+                                            <label class="block text-sm font-semibold text-slate-700" for="u3-a2-prompt-3">3) Reflexión y propuesta de mejora</label>
+                                        </div>
+                                        <textarea id="u3-a2-prompt-3" maxlength="700" class="mt-3 w-full min-h-[90px] p-3 border rounded-lg bg-white resize-none" placeholder="Escribe aquí..." data-autosize></textarea>
+                                        <div class="mt-2 flex justify-end">
+                                            <span class="text-xs font-semibold text-slate-500" data-counter-for="u3-a2-prompt-3">0/700</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mt-6 bg-white rounded-2xl border-2 border-slate-200 p-5">
+                                    <div class="flex flex-col sm:flex-row gap-3 items-start sm:items-center">
+                                        <button id="u3-a2-generate" type="button" class="bg-green-600 text-white font-semibold py-2 px-5 rounded-full hover:bg-green-700 transition-colors">Generar borrador de portafolio</button>
+                                        <button id="u3-a2-copy" type="button" class="bg-gray-500 text-white font-semibold py-2 px-5 rounded-full hover:bg-gray-600 transition-colors">Copiar</button>
+                                        <div class="relative" id="u3-a2-export-wrap">
+                                            <button id="u3-a2-export" type="button" class="bg-white text-slate-700 font-semibold py-2 px-5 rounded-full border border-slate-200 hover:bg-slate-50 transition-colors" aria-haspopup="menu" aria-expanded="false">Exportar</button>
+                                            <div id="u3-a2-export-menu" class="hidden absolute z-20 mt-2 w-44 rounded-xl border border-slate-200 bg-white shadow-lg overflow-hidden" role="menu" aria-label="Opciones de exportación">
+                                                <button id="u3-a2-export-txt" type="button" class="w-full text-left px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" role="menuitem">TXT</button>
+                                                <button id="u3-a2-export-word" type="button" class="w-full text-left px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" role="menuitem">Word</button>
+                                                <button id="u3-a2-export-pdf" type="button" class="w-full text-left px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50" role="menuitem">PDF</button>
+                                            </div>
+                                        </div>
+                                        <p id="u3-a2-status" class="text-sm font-semibold"></p>
+                                    </div>
+                                    <textarea id="u3-a2-draft" class="hidden" readonly></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="act-a3" class="activity-section space-y-6 hidden">
+                            <div class="bg-white rounded-2xl border-2 border-slate-100 shadow-sm p-6 sm:p-8">
+                                <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Actividad 3</p>
+                                <h3 class="mt-4 text-2xl font-extrabold text-green-800 leading-tight">Taller de Coevaluación y “Corregulación” entre Pares</h3>
+                                <p class="mt-4 text-slate-700 leading-relaxed"><strong>Propósito:</strong> Institucionalizar estrategias donde los compañeros detecten disfunciones, juzguen producciones y aconsejen cambios para mejorar el portafolio.</p>
+                                <p class="mt-3 text-slate-700 leading-relaxed"><strong>Descripción:</strong> Intercambien sus bocetos de portafolio y realicen un ejercicio de valoración mutua. La meta es que el “corrector” identifique incoherencias en el trabajo ajeno y, con ello, reconozca mejor las propias.</p>
+
+                                <div class="mt-8 rounded-2xl border-2 border-slate-200 bg-slate-50 p-5">
+                                    <p class="text-sm font-semibold text-slate-700">Taller de coevaluación y corregulación (registro por momentos)</p>
+                                    <div class="mt-4 flex flex-col sm:flex-row gap-2" role="tablist" aria-label="Momentos del taller">
+                                        <button id="u3-a3-tab-m1" type="button" class="u3-a3-tab bg-green-600 text-white font-semibold py-2 px-5 rounded-full" data-step="m1" aria-controls="u3-a3-panel-m1" aria-selected="true">Momento 1</button>
+                                        <button id="u3-a3-tab-m2" type="button" class="u3-a3-tab bg-white text-slate-700 font-semibold py-2 px-5 rounded-full border border-slate-200" data-step="m2" aria-controls="u3-a3-panel-m2" aria-selected="false">Momento 2</button>
+                                        <button id="u3-a3-tab-m3" type="button" class="u3-a3-tab bg-white text-slate-700 font-semibold py-2 px-5 rounded-full border border-slate-200" data-step="m3" aria-controls="u3-a3-panel-m3" aria-selected="false">Momento 3</button>
+                                    </div>
+
+                                    <div class="mt-5">
+                                        <div id="u3-a3-panel-m1" class="u3-a3-panel" role="tabpanel" aria-labelledby="u3-a3-tab-m1">
+                                            <div class="bg-white rounded-2xl border-2 border-slate-200 p-5">
+                                                <div class="flex items-start justify-between gap-3">
+                                                    <p class="text-sm font-semibold text-slate-700">Momento 1 (Preparación)</p>
+                                                </div>
+                                                <p class="mt-2 text-sm text-slate-600">Define qué vas a coevaluar y con qué criterios (rúbrica/portafolio). Indica el foco: coherencia, evidencias, reflexión y mejora.</p>
+                                                <textarea id="u3-a3-m1-text" maxlength="900" class="mt-4 w-full min-h-[120px] p-3 border rounded-lg bg-white resize-none" placeholder="Escribe aquí..." data-autosize></textarea>
+                                                <div class="mt-2 flex justify-end">
+                                                    <span class="text-xs font-semibold text-slate-500" data-counter-for="u3-a3-m1-text">0/900</span>
+                                                </div>
+
+                                                <div class="mt-5 flex flex-col sm:flex-row gap-3 items-start sm:items-center">
+                                                    <button id="u3-a3-m1-generate" type="button" class="bg-green-600 text-white font-semibold py-2 px-5 rounded-full hover:bg-green-700 transition-colors">Organizar registro</button>
+                                                    <button id="u3-a3-m1-copy" type="button" class="bg-gray-500 text-white font-semibold py-2 px-5 rounded-full hover:bg-gray-600 transition-colors">Copiar</button>
+                                                    <p id="u3-a3-m1-status" class="text-sm font-semibold"></p>
+                                                </div>
+                                                <label class="mt-5 block text-sm font-semibold text-slate-700" for="u3-a3-m1-draft">Registro para el portafolio</label>
+                                                <textarea id="u3-a3-m1-draft" class="mt-3 w-full min-h-[160px] p-3 border rounded-lg bg-white resize-none" readonly data-autosize></textarea>
+                                            </div>
+                                        </div>
+
+                                        <div id="u3-a3-panel-m2" class="u3-a3-panel hidden" role="tabpanel" aria-labelledby="u3-a3-tab-m2">
+                                            <div class="bg-white rounded-2xl border-2 border-slate-200 p-5">
+                                                <div class="flex items-start justify-between gap-3">
+                                                    <p class="text-sm font-semibold text-slate-700">Momento 2 (Coevaluación)</p>
+                                                </div>
+                                                <p class="mt-2 text-sm text-slate-600">Registra el análisis del portafolio de tu par: evidencia revisada, fortalezas, incoherencias y sugerencias concretas para mejorar.</p>
+                                                <div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-3">
+                                                    <div class="md:col-span-1">
+                                                        <label class="block text-sm font-semibold text-slate-700" for="u3-a3-m2-aut">Documento evaluado</label>
+                                                        <input id="u3-a3-m2-aut" class="mt-2 w-full p-3 border rounded-lg bg-white" placeholder="Ej: Portafolio de (iniciales)">
+                                                    </div>
+                                                    <div>
+                                                        <label class="block text-sm font-semibold text-slate-700" for="u3-a3-m2-year">Criterio</label>
+                                                        <input id="u3-a3-m2-year" class="mt-2 w-full p-3 border rounded-lg bg-white" placeholder="Ej: coherencia evidencia-RAU">
+                                                    </div>
+                                                    <div>
+                                                        <label class="block text-sm font-semibold text-slate-700" for="u3-a3-m2-idea">Sugerencia clave</label>
+                                                        <input id="u3-a3-m2-idea" class="mt-2 w-full p-3 border rounded-lg bg-white" placeholder="Ej: evidenciar mejora con versiones">
+                                                    </div>
+                                                </div>
+                                                <textarea id="u3-a3-m2-text" maxlength="1100" class="mt-4 w-full min-h-[120px] p-3 border rounded-lg bg-white resize-none" placeholder="Escribe aquí..." data-autosize></textarea>
+                                                <div class="mt-2 flex justify-end">
+                                                    <span class="text-xs font-semibold text-slate-500" data-counter-for="u3-a3-m2-text">0/1100</span>
+                                                </div>
+
+                                                <div class="mt-5 flex flex-col sm:flex-row gap-3 items-start sm:items-center">
+                                                    <button id="u3-a3-m2-generate" type="button" class="bg-green-600 text-white font-semibold py-2 px-5 rounded-full hover:bg-green-700 transition-colors">Organizar registro</button>
+                                                    <button id="u3-a3-m2-copy" type="button" class="bg-gray-500 text-white font-semibold py-2 px-5 rounded-full hover:bg-gray-600 transition-colors">Copiar</button>
+                                                    <p id="u3-a3-m2-status" class="text-sm font-semibold"></p>
+                                                </div>
+                                                <label class="mt-5 block text-sm font-semibold text-slate-700" for="u3-a3-m2-draft">Registro para el portafolio</label>
+                                                <textarea id="u3-a3-m2-draft" class="mt-3 w-full min-h-[160px] p-3 border rounded-lg bg-white resize-none" readonly data-autosize></textarea>
+                                            </div>
+                                        </div>
+
+                                        <div id="u3-a3-panel-m3" class="u3-a3-panel hidden" role="tabpanel" aria-labelledby="u3-a3-tab-m3">
+                                            <div class="bg-white rounded-2xl border-2 border-slate-200 p-5">
+                                                <div class="flex items-start justify-between gap-3">
+                                                    <p class="text-sm font-semibold text-slate-700">Momento 3 (Corregulación)</p>
+                                                </div>
+                                                <p class="mt-2 text-sm text-slate-600">Con base en lo recibido, redacta tu plan de mejora: qué ajustes harás al portafolio y cómo usarás la retroalimentación como oportunidad didáctica.</p>
+                                                <div class="mt-5">
+                                                    <a class="btn-sue" href="recursos/taller-5-vinculando-rubricas.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>Presione aquí para ver el recurso (rúbricas)</a>
+                                                </div>
+                                                <textarea id="u3-a3-m3-text" maxlength="1500" class="mt-4 w-full min-h-[140px] p-3 border rounded-lg bg-white resize-none" placeholder="Escribe aquí..." data-autosize></textarea>
+                                                <div class="mt-2 flex justify-end">
+                                                    <span class="text-xs font-semibold text-slate-500" data-counter-for="u3-a3-m3-text">0/1500</span>
+                                                </div>
+
+                                                <div class="mt-5 flex flex-col sm:flex-row gap-3 items-start sm:items-center">
+                                                    <button id="u3-a3-m3-generate" type="button" class="bg-green-600 text-white font-semibold py-2 px-5 rounded-full hover:bg-green-700 transition-colors">Organizar registro</button>
+                                                    <button id="u3-a3-m3-copy" type="button" class="bg-gray-500 text-white font-semibold py-2 px-5 rounded-full hover:bg-gray-600 transition-colors">Copiar</button>
+                                                    <p id="u3-a3-m3-status" class="text-sm font-semibold"></p>
+                                                </div>
+                                                <label class="mt-5 block text-sm font-semibold text-slate-700" for="u3-a3-m3-draft">Registro para el portafolio</label>
+                                                <textarea id="u3-a3-m3-draft" class="mt-3 w-full min-h-[160px] p-3 border rounded-lg bg-white resize-none" readonly data-autosize></textarea>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="act-seg" class="activity-section space-y-6 hidden">
+                            <div class="bg-white rounded-2xl border-2 border-slate-100 shadow-sm p-5 sm:p-6">
+                                <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Herramientas</p>
+                                <h3 class="mt-3 text-xl font-extrabold text-green-800 leading-tight">Guardar y retomar tu avance</h3>
+                                <p class="mt-3 text-slate-700 leading-relaxed">Usa estos botones para guardar tu borrador en este dispositivo. No se envía información a la plataforma.</p>
+                                <div class="mt-5 flex flex-col sm:flex-row gap-3 items-start sm:items-center">
+                                    <button id="u3-save" type="button" class="bg-green-600 text-white font-semibold py-2 px-5 rounded-full hover:bg-green-700 transition-colors">Guardar</button>
+                                    <button id="u3-restore" type="button" class="bg-gray-500 text-white font-semibold py-2 px-5 rounded-full hover:bg-gray-600 transition-colors">Restaurar</button>
+                                    <button id="u3-clear" type="button" class="bg-red-500 text-white font-semibold py-2 px-5 rounded-full hover:bg-red-600 transition-colors">Limpiar</button>
+                                    <p id="u3-save-status" class="text-sm font-semibold"></p>
+                                </div>
+                            </div>
+
+                            <div class="bg-white rounded-2xl border-2 border-slate-100 shadow-sm p-6 sm:p-8">
+                                <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Checklist</p>
+                                <h3 class="mt-4 text-2xl font-extrabold text-green-800 leading-tight">Seguimiento de entrega</h3>
+                                <p class="mt-3 text-slate-700 leading-relaxed">Marca lo que ya completaste.</p>
+                                <div class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <label class="flex items-start gap-3 bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                        <input id="u3-check-foro" type="checkbox" class="mt-1">
+                                        <span class="text-slate-700"><strong>Estaciones IA (Actividad 1)</strong><br><span class="text-slate-600">Completé los 3 retos (Eduaide.ai, PhET + IA, Perusall) y registré evidencias.</span></span>
+                                    </label>
+                                    <label class="flex items-start gap-3 bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                        <input id="u3-check-prewiki" type="checkbox" class="mt-1">
+                                        <span class="text-slate-700"><strong>Portafolio digital (Actividad 2)</strong><br><span class="text-slate-600">Organicé evidencias y redacté reflexión + propuesta de mejora.</span></span>
+                                    </label>
+                                    <label class="flex items-start gap-3 bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                        <input id="u3-check-wiki" type="checkbox" class="mt-1">
+                                        <span class="text-slate-700"><strong>Coevaluación/corregulación (Actividad 3)</strong><br><span class="text-slate-600">Realicé coevaluación a un par y dejé plan de mejora propio.</span></span>
+                                    </label>
+                                    <label class="flex items-start gap-3 bg-slate-50 border border-slate-200 rounded-xl p-4">
+                                        <input id="u3-check-rubrica" type="checkbox" class="mt-1">
+                                        <span class="text-slate-700"><strong>Rúbrica revisada</strong><br><span class="text-slate-600">Leí los criterios de valoración antes de entregar.</span></span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="speech-controls mb-4 p-3 bg-green-100 rounded-lg flex items-center flex-wrap gap-2 mt-4" data-target="actividad">
+                            <button class="play-btn bg-green-600 hover:bg-green-700 text-white font-medium py-1 px-4 rounded-full flex items-center">Audio</button>
+                            <button class="pause-btn bg-yellow-500 hover:bg-yellow-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Pausar</button>
+                            <button class="stop-btn bg-red-500 hover:bg-red-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Detener</button>
+                        </div>
+                    </div>
+
+            <!-- Autoevaluación -->
+                    <div id="evaluacion" class="content-pane">
+                        <div class="bg-white rounded-2xl border border-slate-100 shadow-sm px-6 py-6 sm:px-10 sm:py-10">
+                            <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Autoevaluación</p>
+                            <h2 class="mt-4 mb-4 text-[2rem] font-extrabold text-green-800 leading-[1.3]">Cuestionario de autoevaluación - Unidad 3</h2>
+                        </div>
+                        <p class="mt-6 text-slate-700 leading-relaxed mb-6">Instrucción: Seleccione la respuesta que mejor refleje los postulados actitudinales y tecnológicos de la evaluación para el aprendizaje trabajados en esta unidad final.</p>
+
+                        <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 sm:p-8">
+                            <div class="space-y-6">
+                                <div class="quiz-question" data-correct="c" data-explicacion="Desde la socioformación (Tobón), el portafolio une enseñanza y evaluación: el estudiante mejora sus evidencias y reflexiona sobre ellas. Acumular trabajos para una nota o cambiar solo el formato del examen no cumple ese propósito.">
+                                    <p class="font-semibold text-slate-800 mb-3">1. Sentido del Portafolio Socioformativo (Basado en Tobón, 2017). Desde el enfoque de la socioformación, el portafolio de evidencias se define fundamentalmente como:</p>
+                                    <div class="space-y-2">
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q1" value="a" class="mr-3">A. Una carpeta física o digital donde se acumulan cronológicamente todos los trabajos realizados durante el semestre para asignar una nota sumativa al final del curso.</label>
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q1" value="b" class="mr-3">B. Un instrumento administrativo que reemplaza al examen tradicional para reducir el estrés del estudiante, aunque mantiene sin cambios la lógica de la calificación.</label>
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q1" value="c" class="mr-3">C. Un proceso que articula la didáctica con la evaluación, enfocado en el desarrollo del talento mediante el mejoramiento continuo de las evidencias y la reflexión.</label>
+                                    </div>
+                                    <p class="mt-3 text-sm font-medium" data-feedback></p>
+                                </div>
+
+                                <div class="quiz-question" data-correct="a" data-explicacion="Para Sanmartí, revisar el trabajo de otro con criterios compartidos ayuda a ver errores que luego se reconocen en el propio trabajo (corregulación). No se trata de ahorrar tiempo al docente ni de competir por la nota.">
+                                    <p class="font-semibold text-slate-800 mb-3">2. Coevaluación y “Corregulación” (Basado en Sanmartí, 2007). ¿Por qué se considera que la coevaluación entre pares es una estrategia potente para la autorregulación?</p>
+                                    <div class="space-y-2">
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q2" value="a" class="mr-3">A. Porque al evaluar el trabajo de un compañero, el estudiante suele ser más crítico y detecta incoherencias que luego le permiten reconocer mejor sus propios errores.</label>
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q2" value="b" class="mr-3">B. Porque permite que el docente delegue en los estudiantes la función de calificar, con lo que ahorra tiempo en la corrección de trabajos extensos y complejos del curso.</label>
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q2" value="c" class="mr-3">C. Porque genera una competencia sana entre los estudiantes para ver quién obtiene los mejores niveles de desempeño según los criterios de la rúbrica del curso.</label>
+                                    </div>
+                                    <p class="mt-3 text-sm font-medium" data-feedback></p>
+                                </div>
+
+                                <div class="quiz-question" data-correct="b" data-explicacion="Herramientas como Eduaide.ai o Perusall sirven para dar retroalimentación oportuna y ajustada a cada estudiante. No reemplazan el juicio del docente ni buscan preguntas de memoria para aprobar exámenes.">
+                                    <p class="font-semibold text-slate-800 mb-3">3. Inteligencia Artificial en la Evaluación de Ciencias (Basado en recursos de la Unidad 3). En el marco de la enseñanza de las ciencias, el uso de herramientas de IA como Eduaide.ai o Perusall tiene como propósito principal:</p>
+                                    <div class="space-y-2">
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q3" value="a" class="mr-3">A. Reemplazar la lectura crítica del docente por algoritmos que califican automáticamente los ensayos, de modo que la nota llegue al estudiante sin necesidad de una revisión humana previa.</label>
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q3" value="b" class="mr-3">B. Potenciar la retroalimentación inmediata y la personalización del aprendizaje, permitiendo que el estudiante reciba comentarios específicos para mejorar su desempeño en tiempo real.</label>
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q3" value="c" class="mr-3">C. Facilitar el diseño de preguntas de memoria sobre datos científicos, con el fin de asegurar que todos los alumnos aprueben los exámenes estatales y mejore el resultado de la institución.</label>
+                                    </div>
+                                    <p class="mt-3 text-sm font-medium" data-feedback></p>
+                                </div>
+
+                                <div class="quiz-question" data-correct="a" data-explicacion="Anijovich plantea que la retroalimentación es una oportunidad cuando describe lo logrado y orienta el siguiente paso hacia la meta. Una nota sin comentarios o una corrección mecánica no ayudan a cerrar esa brecha.">
+                                    <p class="font-semibold text-slate-800 mb-3">4. La Retroalimentación como “Oportunidad” (Basado en Anijovich, 2017). Para que la retroalimentación sea realmente una oportunidad de aprendizaje, el docente debe asegurar que esta sea:</p>
+                                    <div class="space-y-2">
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q4" value="a" class="mr-3">A. Descriptiva y orientadora, brindando sugerencias concretas que ayuden al estudiante a cerrar la brecha entre su estado actual y la meta de aprendizaje.</label>
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q4" value="b" class="mr-3">B. Puntuada inmediatamente, ya que los estudiantes solo prestan atención a los comentarios del docente cuando estos van acompañados de una nota numérica.</label>
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q4" value="c" class="mr-3">C. Unilateral, de manera que el docente señale los errores para que el alumno los corrija mecánicamente siguiendo el modelo que se le entregó.</label>
+                                    </div>
+                                    <p class="mt-3 text-sm font-medium" data-feedback></p>
+                                </div>
+
+                                <div class="quiz-question" data-correct="c" data-explicacion="El sistema de evaluación que integra rúbricas, portafolios e IA busca que el estudiante regule su propio aprendizaje con autonomía. Depender del juicio externo o limitarse a cumplir formatos va en sentido contrario.">
+                                    <p class="font-semibold text-slate-800 mb-3">5. Ética y Autonomía (Basado en Formato 088). El objetivo final de proponer un sistema de evaluación que integre rúbricas, portafolios e IA es lograr que el estudiante de ciencias naturales:</p>
+                                    <div class="space-y-2">
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q5" value="a" class="mr-3">A. Dependa cada vez más del juicio externo del docente y de las herramientas de IA para validar lo que aprende en el curso.</label>
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q5" value="b" class="mr-3">B. Cumpla rigurosamente con los tiempos y formatos de entrega establecidos en la plataforma virtual para cada una de las unidades.</label>
+                                        <label class="block bg-gray-50 p-3 rounded-lg border border-gray-200 cursor-pointer"><input type="radio" name="u3q5" value="c" class="mr-3">C. Construya su propia identidad y autonomía, siendo capaz de autorregular sus procesos de aprendizaje de forma consciente.</label>
+                                    </div>
+                                    <p class="mt-3 text-sm font-medium" data-feedback></p>
+                                </div>
+                            </div>
+
+                            <div class="mt-6 flex flex-col sm:flex-row gap-3 items-start sm:items-center">
+                                <button id="u3-quiz-check" type="button" class="bg-green-600 text-white font-semibold py-2 px-5 rounded-full hover:bg-green-700 transition-colors">Verificar</button>
+                                <button id="u3-quiz-reset" type="button" class="bg-gray-500 text-white font-semibold py-2 px-5 rounded-full hover:bg-gray-600 transition-colors">Reiniciar</button>
+                                <p id="u3-quiz-result" class="text-sm font-semibold"></p>
+                            </div>
+
+                            <p class="mt-6 text-slate-700 leading-relaxed text-sm">Nota para el maestrante: Este ejercicio cierra su proceso formativo en el curso. Al finalizar, integre estos resultados y su reflexión en su Portafolio Digital de Evidencias, contrastándolos con su concepto inicial de evaluación de la Unidad 1.</p>
+                        </div>
+                        
+                        <div class="speech-controls mb-4 p-3 bg-green-100 rounded-lg flex items-center flex-wrap gap-2 mt-4" data-target="evaluacion">
+                            <button class="play-btn bg-green-600 hover:bg-green-700 text-white font-medium py-1 px-4 rounded-full flex items-center">Audio</button>
+                            <button class="pause-btn bg-yellow-500 hover:bg-yellow-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Pausar</button>
+                            <button class="stop-btn bg-red-500 hover:bg-red-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Detener</button>
+                        </div>
+                    </div>
+
+            <!-- Recursos -->
+                    <div id="recursos" class="content-pane">
+                        <div class="bg-white rounded-2xl border border-slate-100 shadow-sm px-6 py-6 sm:px-10 sm:py-10">
+                            <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Recursos</p>
+                            <h2 class="mt-4 mb-4 text-[2rem] font-extrabold text-green-800 leading-[1.3]">Recursos de apoyo - Unidad 3</h2>
+                        </div>
+                        <p class="mt-6 text-slate-700 leading-relaxed mb-6">Para el desarrollo de los postulados actitudinales y la integración tecnológica, se han seleccionado recursos que fomentan la interactividad y la reflexión.</p>
+
+                        <div class="grid gap-5">
+                            <details data-accordion="u3-recursos" class="bg-white border border-green-200 rounded-xl p-5 shadow-sm">
+                                <summary class="flex items-center justify-between font-semibold text-green-800 cursor-pointer">
+                                    <span>Recurso interactivo central</span>
+                                    <span class="accordion-toggle h-7 w-7 rounded-full border border-green-200 flex items-center justify-center text-green-700">+</span>
+                                </summary>
+                                <div class="mt-4 text-slate-700 space-y-3">
+                                    <p class="text-slate-600 leading-relaxed">Base del recorrido virtual: “Recorrido Virtual: Inteligencias Artificiales para Evaluar en Ciencias Naturales”.</p>
+                                    <div class="mt-3 flex flex-col gap-2">
+                                        <a class="btn-sue" href="https://genial.ly/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Abrir Genially (plataforma)</a>
+                                        <a class="btn-sue" href="recursos/guia-recorrido-virtual-ia.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>Guía del recorrido (PDF)</a>
+                                        <a class="btn-sue" href="recursos/guia-recorrido-virtual-ia.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>Listado de estaciones (PDF)</a>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details data-accordion="u3-recursos" class="bg-white border border-green-200 rounded-xl p-5 shadow-sm">
+                                <summary class="flex items-center justify-between font-semibold text-green-800 cursor-pointer">
+                                    <span>Plataformas de IA y colaboración</span>
+                                    <span class="accordion-toggle h-7 w-7 rounded-full border border-green-200 flex items-center justify-center text-green-700">+</span>
+                                </summary>
+                                <div class="mt-4 text-slate-700 space-y-3">
+                                    <p class="text-slate-600 leading-relaxed">Herramientas para retroalimentación inmediata, lectura colaborativa y evaluación formativa.</p>
+                                    <div class="mt-3 flex flex-col gap-2">
+                                        <a class="btn-sue" href="https://eduaide.ai/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Eduaide.ai</a>
+                                        <a class="btn-sue" href="https://www.perusall.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Perusall</a>
+                                        <a class="btn-sue" href="https://curipod.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Curipod</a>
+                                        <a class="btn-sue" href="https://edpuzzle.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>EdPuzzle</a>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details data-accordion="u3-recursos" class="bg-white border border-green-200 rounded-xl p-5 shadow-sm">
+                                <summary class="flex items-center justify-between font-semibold text-green-800 cursor-pointer">
+                                    <span>Simuladores y gamificación</span>
+                                    <span class="accordion-toggle h-7 w-7 rounded-full border border-green-200 flex items-center justify-center text-green-700">+</span>
+                                </summary>
+                                <div class="mt-4 text-slate-700 space-y-3">
+                                    <p class="text-slate-600 leading-relaxed">Simulaciones e instrumentos para autoevaluación gamificada con reportes automáticos.</p>
+                                    <div class="mt-3 flex flex-col gap-2">
+                                        <a class="btn-sue" href="https://phet.colorado.edu/es/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>PhET Interactive Simulations</a>
+                                        <a class="btn-sue" href="https://quizizz.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Quizizz</a>
+                                        <a class="btn-sue" href="https://www.blooket.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Blooket</a>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details data-accordion="u3-recursos" class="bg-white border border-green-200 rounded-xl p-5 shadow-sm">
+                                <summary class="flex items-center justify-between font-semibold text-green-800 cursor-pointer">
+                                    <span>Documentos técnicos</span>
+                                    <span class="accordion-toggle h-7 w-7 rounded-full border border-green-200 flex items-center justify-center text-green-700">+</span>
+                                </summary>
+                                <div class="mt-4 text-slate-700 space-y-3">
+                                    <p class="text-slate-600 leading-relaxed">Guías para la vinculación de rúbricas y el diseño del portafolio socioformativo.</p>
+                                    <div class="mt-3 flex flex-col gap-2">
+                                        <a class="btn-sue" href="recursos/taller-5-vinculando-rubricas.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>Taller 5: Vinculando rúbricas en la evaluación</a>
+                                        <a class="btn-sue" href="recursos/taller-6-integracion-instrumentos.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>Taller 6: Integración instrumentos de evaluación formativa</a>
+                                        <a class="btn-sue" href="recursos/taller-6-resolucion-de-problemas.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>Taller 6: Resolución de problemas</a>
+                                        <a class="btn-sue" href="https://www.slideshare.net/slideshow/catlogo-de-rbricaspdf/252155356" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Catálogo de Rúbricas (CUDI) - referencia</a>
+                                    </div>
+                                </div>
+                            </details>
+                        </div>
+
+                        <div class="speech-controls mb-4 p-3 bg-green-100 rounded-lg flex items-center flex-wrap gap-2 mt-4" data-target="recursos">
+                            <button class="play-btn bg-green-600 hover:bg-green-700 text-white font-medium py-1 px-4 rounded-full flex items-center">Audio</button>
+                            <button class="pause-btn bg-yellow-500 hover:bg-yellow-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Pausar</button>
+                            <button class="stop-btn bg-red-500 hover:bg-red-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Detener</button>
+                        </div>
+                    </div>
+
+            <!-- Bibliografía -->
+                    <div id="bibliografia" class="content-pane">
+                        <div class="bg-white rounded-2xl border border-slate-100 shadow-sm px-6 py-6 sm:px-10 sm:py-10">
+                            <p class="text-xs font-bold tracking-widest text-slate-500 uppercase">Bibliografía</p>
+                            <h2 class="mt-4 mb-4 text-[2rem] font-extrabold text-green-800 leading-[1.3]">Referencias orientadoras de la unidad</h2>
+                        </div>
+
+                        <div class="mt-6 space-y-4">
+                            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5 sm:p-6 border-l-4 border-green-500">
+                                <p class="text-slate-700 italic">Anijovich, R. &amp; Cappelletti, G. (2017). La evaluación como oportunidad. Paidós.</p>
+                                <a class="mt-2 block text-green-700 underline break-all" href="https://www.redalyc.org/journal/1531/153151864008/html/" target="_blank" rel="noopener noreferrer">https://www.redalyc.org/journal/1531/153151864008/html/</a>
+                                <img src="img/qr-01.png" alt="Código QR para abrir la fuente" class="mt-3 h-20 w-20 rounded-lg border-2 border-slate-200 bg-white p-1" loading="lazy">
+                            </div>
+
+                            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5 sm:p-6 border-l-4 border-green-500">
+                                <p class="text-slate-700 italic">Dino-Morales, L. I. &amp; Tobón, S. (2017). El Portafolio de evidencias como una modalidad de titulación en las escuelas normales. Revista de Investigación Educativa de la REDIECH.</p>
+                                <a class="mt-2 block text-green-700 underline break-all" href="https://revistas.rediech.org/index.php/ie_rie_rediech/article/view/46" target="_blank" rel="noopener noreferrer">https://revistas.rediech.org/index.php/ie_rie_rediech/article/view/46</a>
+                                <img src="img/qr-02.png" alt="Código QR para abrir la fuente" class="mt-3 h-20 w-20 rounded-lg border-2 border-slate-200 bg-white p-1" loading="lazy">
+                            </div>
+
+                            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5 sm:p-6 border-l-4 border-green-500">
+                                <p class="text-slate-700 italic">Sanmartí, N. (2007). 10 ideas clave: Evaluar para aprender. Graó.</p>
+                                <a class="mt-2 block text-green-700 underline break-all" href="https://www.grao.com/es/producto/10-ideas-clave-evaluar-para-aprender" target="_blank" rel="noopener noreferrer">https://www.grao.com/es/producto/10-ideas-clave-evaluar-para-aprender</a>
+                                <img src="img/qr-03.png" alt="Código QR para abrir la fuente" class="mt-3 h-20 w-20 rounded-lg border-2 border-slate-200 bg-white p-1" loading="lazy">
+                            </div>
+
+                            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5 sm:p-6 border-l-4 border-green-500">
+                                <p class="text-slate-700 italic">Tobón, S. (2013). Formación integral y competencias: Pensamiento complejo, currículo, didáctica y evaluación. ECOE.</p>
+                                <a class="mt-2 block text-green-700 underline break-all" href="https://www.ecoeediciones.com/libro/formacion-integral-y-competencias/" target="_blank" rel="noopener noreferrer">https://www.ecoeediciones.com/libro/formacion-integral-y-competencias/</a>
+                                <img src="img/qr-04.png" alt="Código QR para abrir la fuente" class="mt-3 h-20 w-20 rounded-lg border-2 border-slate-200 bg-white p-1" loading="lazy">
+                            </div>
+
+                            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5 sm:p-6 border-l-4 border-green-500">
+                                <p class="text-slate-700 italic">Tobón, S. (2014). Rúbricas socioformativas (Mapas de aprendizaje). CIFE.</p>
+                                <a class="mt-2 block text-green-700 underline break-all" href="https://cife.edu.mx/recursos/evaluacion-socioformativa/" target="_blank" rel="noopener noreferrer">https://cife.edu.mx/recursos/evaluacion-socioformativa/</a>
+                                <img src="img/qr-05.png" alt="Código QR para abrir la fuente" class="mt-3 h-20 w-20 rounded-lg border-2 border-slate-200 bg-white p-1" loading="lazy">
+                            </div>
+
+                            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5 sm:p-6 border-l-4 border-green-500">
+                                <p class="text-slate-700 italic">Wiggins, G. &amp; McTighe, J. (2005). Understanding by Design. ASCD.</p>
+                                <a class="mt-2 block text-green-700 underline break-all" href="https://www.ascd.org/books/understanding-by-design-expanded-2nd-edition" target="_blank" rel="noopener noreferrer">https://www.ascd.org/books/understanding-by-design-expanded-2nd-edition</a>
+                                <img src="img/qr-06.png" alt="Código QR para abrir la fuente" class="mt-3 h-20 w-20 rounded-lg border-2 border-slate-200 bg-white p-1" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="speech-controls mb-4 p-3 bg-green-100 rounded-lg flex items-center flex-wrap gap-2 mt-4" data-target="bibliografia">
+                            <button class="play-btn bg-green-600 hover:bg-green-700 text-white font-medium py-1 px-4 rounded-full flex items-center">Audio</button>
+                            <button class="pause-btn bg-yellow-500 hover:bg-yellow-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Pausar</button>
+                            <button class="stop-btn bg-red-500 hover:bg-red-600 text-white font-medium py-1 px-4 rounded-full flex items-center" disabled>Detener</button>
+                        </div>
+                    </div>
+
+                </div>
+                <footer class="mt-10 pb-10 text-center">
+                    <p class="text-slate-600 font-medium">Creado por:</p>
+                    <p class="text-green-800 font-bold text-lg">Centro de Innovación en TIC para el apoyo de la Docencia CINTIA</p>
+                    <p class="text-slate-500 text-sm">Universidad de Córdoba</p>
+                </footer>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="script.js"></script>
+<script src="https://elens.ecodestudio.dev/elens.js"></script>
+</body>
+</html>

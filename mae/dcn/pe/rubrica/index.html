@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rúbricas — Procesos Evaluativos en las Ciencias Naturales</title>
+<link rel="stylesheet" href="iconos.css">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="tailwind.css">
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-7xl mx-auto bg-white shadow-2xl rounded-3xl overflow-hidden border border-slate-200 container-print">
+
+        <header class="unicordoba-bg p-8 text-white relative">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 relative z-10">
+                <div>
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="bg-white/20 p-2 rounded-lg backdrop-blur-sm">
+                            <i class="fa-solid fa-clipboard-check w-6 h-6 text-green-200" aria-hidden="true"></i>
+                        </div>
+                        <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight">Rúbricas de evaluación</h1>
+                    </div>
+                    <p class="text-green-100 font-medium text-sm md:text-base">Procesos Evaluativos en las Ciencias Naturales · Maestría en Didáctica de las Ciencias Naturales</p>
+                </div>
+                <div class="no-print flex gap-2">
+                    <button type="button" onclick="window.print()" class="flex items-center gap-2 bg-white text-emerald-900 px-5 py-2.5 rounded-xl font-bold text-sm shadow-lg hover:bg-green-50 transition-all active:scale-95">
+                        <i class="fa-solid fa-print w-4 h-4" aria-hidden="true"></i> Imprimir
+                    </button>
+                </div>
+            </div>
+            <div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-32 -mt-32 blur-3xl"></div>
+        </header>
+
+        <div class="no-print px-8 pt-6">
+            <p class="text-sm text-slate-700 font-semibold">Selecciona la unidad para ver su rúbrica.</p>
+            <div class="mt-3 flex flex-wrap gap-2" role="tablist" aria-label="Rúbricas por unidad"><button type="button" role="tab" id="tab-u1" class="unidad-tab" aria-controls="u1" aria-selected="true">Unidad 1: Wiki personal</button><button type="button" role="tab" id="tab-u2" class="unidad-tab" aria-controls="u2" aria-selected="false">Unidad 2: Lectura y ensayo crítico</button><button type="button" role="tab" id="tab-u3" class="unidad-tab" aria-controls="u3" aria-selected="false">Unidad 3: Recorrido virtual (IA)</button></div>
+        </div>
+
+        <section id="u1" class="unidad-rubrica" role="tabpanel" aria-labelledby="tab-u1">
+            <div class="px-8 pt-6 flex flex-wrap gap-4 text-[11px] uppercase tracking-wider font-semibold text-green-800"><span class="flex items-center gap-1"><i class="fa-solid fa-layer-group w-3 h-3" aria-hidden="true"></i> Unidad 1</span><span class="flex items-center gap-1"><i class="fa-solid fa-file-lines w-3 h-3" aria-hidden="true"></i> Wiki personal</span><span class="flex items-center gap-1"><i class="fa-solid fa-percent w-3 h-3" aria-hidden="true"></i> 10%</span></div>
+        <div class="px-8 py-4 bg-slate-50 border-b border-slate-100">
+            <p class="text-sm text-slate-700 font-semibold">Unidad 1 — Conceptualización: ¿Qué sabemos acerca de la evaluación?</p>
+            <p class="mt-2 text-[12px] text-slate-600">Estructura sugerida: 3 entradas (Entrada 1: 1–2 párrafos; Entrada 2: 1–2 párrafos o 2–4 interrogantes; Entrada 3: 3–4 párrafos). Incluir fecha de registro.</p>
+        </div>
+
+        <div class="overflow-x-auto">
+            <table class="min-w-full">
+                <thead>
+                    <tr class="bg-green-50 text-green-900">
+                        <th class="p-4 text-left border-b border-green-100 text-xs font-bold uppercase tracking-wider w-56">Criterios</th>
+                        <th class="p-4 border-b border-green-100 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Bajo</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,2)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Mejorable/Regular</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,4)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Básico</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,6)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center bg-green-100/50">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Alto</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,8)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center bg-green-200/50">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Muy alto</span>
+                            <span class="text-[9px] opacity-70 font-medium">(1)</span>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 text-[11px] leading-relaxed">
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">1</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Recordación</p>
+                                    <p class="text-[10px] text-slate-500 mt-1 italic">Entrada 1</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No realiza la 1° entrada a la wiki.</td>
+                        <td class="p-4 level-cell">Expresa por escrito no saber nada o realiza una invención alejada del tema.</td>
+                        <td class="p-4 level-cell">Recuerda datos sobre el tema abordado, aunque ellos no sean comprendidos.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Relaciona aspectos de su experiencia con la recordación de acciones en el tema.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Enlista ampliamente presaberes adquiridos.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">2</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Comprensión</p>
+                                    <p class="text-[10px] text-slate-500 mt-1 italic">Entrada 2</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No realiza la 2° entrada a la wiki.</td>
+                        <td class="p-4 level-cell">Realiza una intervención que no retoma los componentes teóricos trabajados hasta esa sección.</td>
+                        <td class="p-4 level-cell">Parafrasea aspectos poco relevantes; no conlleva a reconstrucciones o interrogantes que le permitan ahondar en el aprendizaje.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Enlista elementos llamativos y plantea reconstrucciones o interrogantes importantes, pero no relacionados con su campo de acción docente.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Plantea reconstrucciones o interrogantes basados en los datos presentados y pertinentes a su campo de acción docente.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">3</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Aplicación</p>
+                                    <p class="text-[10px] text-slate-500 mt-1 italic">Entrada 3</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No realiza la 3° entrada a la wiki.</td>
+                        <td class="p-4 level-cell">Ideas ambiguas sin referencias; no se evidencia uso o aplicación de conceptos en un escenario particular.</td>
+                        <td class="p-4 level-cell">Usa ideas de recursos sugeridos y da crédito, pero sin evidencia de ideas originales; aplicación superficial a otros contextos.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Intervención final con cierta originalidad; se constata comprensión y puesta en otros escenarios.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Intervención final original; se constata comprensión y aplicación del concepto en otros escenarios.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">4</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Apariencia, organización y ortografía</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No existe texto continuo; ideas sueltas y faltas de ortografía.</td>
+                        <td class="p-4 level-cell">No existe coherencia ni cohesión; se evidencian faltas de ortografía.</td>
+                        <td class="p-4 level-cell">Se sigue un hilo conductor, pero múltiples faltas ortográficas y de redacción.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Extensión menor a la sugerida; algunas faltas ortográficas y problemas de redacción.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Extensión sugerida; escrito sin faltas de ortografía.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">5</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Derechos de autor</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No se evidencian referencias que apoyen la wiki 2 o 3; solo opinión.</td>
+                        <td class="p-4 level-cell">Aportes sin referenciar o material reproducido sin permiso (si aplica).</td>
+                        <td class="p-4 level-cell">Cita la mayoría del material, pero con autores externos a los sugeridos en la unidad.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Cita la mayoría del material y usa autores sugeridos en la unidad.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Normas APA en todas las referencias (materiales sugeridos con permisos de utilización).</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+        </section>
+        <section id="u2" class="unidad-rubrica" role="tabpanel" aria-labelledby="tab-u2" hidden>
+            <div class="px-8 pt-6 flex flex-wrap gap-4 text-[11px] uppercase tracking-wider font-semibold text-green-800"><span class="flex items-center gap-1"><i class="fa-solid fa-layer-group w-3 h-3" aria-hidden="true"></i> Unidad 2</span><span class="flex items-center gap-1"><i class="fa-solid fa-file-lines w-3 h-3" aria-hidden="true"></i> Lectura y ensayo crítico</span><span class="flex items-center gap-1"><i class="fa-solid fa-percent w-3 h-3" aria-hidden="true"></i> 20%</span></div>
+        <div class="px-8 py-4 bg-slate-50 border-b border-slate-100">
+            <p class="text-sm text-slate-700 font-semibold">Unidad 2 — Postulados metodológicos de la evaluación para el aprendizaje en ciencias</p>
+            <p class="mt-2 text-[12px] text-slate-600">Producto: Lectura y ensayo crítico (autoevaluación y aprendizaje autorregulado).</p>
+        </div>
+
+        <div class="overflow-x-auto">
+            <table class="min-w-full">
+                <thead>
+                    <tr class="bg-green-50 text-green-900">
+                        <th class="p-4 text-left border-b border-green-100 text-xs font-bold uppercase tracking-wider w-56">Criterios</th>
+                        <th class="p-4 border-b border-green-100 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Bajo</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,2)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Mejorable/Regular</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,4)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Básico</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,6)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center bg-green-100/50">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Alto</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,8)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center bg-green-200/50">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Muy alto</span>
+                            <span class="text-[9px] opacity-70 font-medium">(1)</span>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 text-[11px] leading-relaxed">
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">1</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Resumen de conceptos clave</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No identifica ni resume las ideas principales del artículo.</td>
+                        <td class="p-4 level-cell">Resume superficialmente con escasa comprensión.</td>
+                        <td class="p-4 level-cell">Identifica ideas clave con interpretación limitada.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Resume con claridad los hallazgos y argumentos centrales.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Resume con profundidad, claridad y comprensión crítica del contenido del artículo.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">2</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Vínculo con el aprendizaje autorregulado y la metacognición</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No establece ninguna relación con los conceptos solicitados.</td>
+                        <td class="p-4 level-cell">Relación débil o incorrecta, sin ejemplos pertinentes.</td>
+                        <td class="p-4 level-cell">Relaciona de forma básica con algunos ejemplos del texto.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Relaciona con claridad los conceptos usando ejemplos apropiados.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Analiza con profundidad la conexión entre autoevaluación, autorregulación y metacognición con ejemplos bien fundamentados.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">3</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Reflexión crítica y aplicación contextual</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No presenta reflexión ni propuestas aplicables.</td>
+                        <td class="p-4 level-cell">Reflexión superficial, sin conexión con el contexto profesional.</td>
+                        <td class="p-4 level-cell">Reflexión básica con aplicación limitada.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Reflexiona críticamente con propuestas pertinentes a su contexto educativo.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Reflexiona con profundidad, proponiendo transformaciones innovadoras, viables y bien contextualizadas.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">4</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Uso del inglés académico y vocabulario técnico</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">Uso inadecuado del inglés, con errores graves de gramática y vocabulario.</td>
+                        <td class="p-4 level-cell">Vocabulario limitado, varios errores que dificultan la comprensión.</td>
+                        <td class="p-4 level-cell">Lenguaje en inglés aceptable, con algunos errores que no afectan la claridad general.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Lenguaje académico en inglés adecuado y uso apropiado del vocabulario del artículo.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Inglés fluido y preciso, con uso destacado de vocabulario técnico y estilo académico claro.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">5</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Estructura, formato y normas APA</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">Sin estructura clara ni seguimiento de normas.</td>
+                        <td class="p-4 level-cell">Estructura poco clara, con fallas en el uso de APA.</td>
+                        <td class="p-4 level-cell">Organización básica con aplicación parcial de normas APA.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Buena organización, formato coherente y aplicación adecuada de normas APA.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Estructura excelente, coherencia textual y aplicación precisa de normas APA en citas y referencias.</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+        </section>
+        <section id="u3" class="unidad-rubrica" role="tabpanel" aria-labelledby="tab-u3" hidden>
+            <div class="px-8 pt-6 flex flex-wrap gap-4 text-[11px] uppercase tracking-wider font-semibold text-green-800"><span class="flex items-center gap-1"><i class="fa-solid fa-layer-group w-3 h-3" aria-hidden="true"></i> Unidad 3</span><span class="flex items-center gap-1"><i class="fa-solid fa-route w-3 h-3" aria-hidden="true"></i> Recorrido virtual (IA)</span><span class="flex items-center gap-1"><i class="fa-solid fa-percent w-3 h-3" aria-hidden="true"></i> 20%</span></div>
+        <div class="px-8 py-4 bg-slate-50 border-b border-slate-100">
+            <p class="text-sm text-slate-700 font-semibold">Unidad 3 — Postulados actitudinales de la evaluación para el aprendizaje en ciencias</p>
+            <p class="mt-2 text-[12px] text-slate-600">Producto: Recorrido Virtual: Inteligencias Artificiales para Evaluar en Ciencias Naturales.</p>
+        </div>
+
+        <div class="overflow-x-auto">
+            <table class="min-w-full">
+                <thead>
+                    <tr class="bg-green-50 text-green-900">
+                        <th class="p-4 text-left border-b border-green-100 text-xs font-bold uppercase tracking-wider w-56">Criterios</th>
+                        <th class="p-4 border-b border-green-100 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Bajo</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,2)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Mejorable/Regular</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,4)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Básico</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,6)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center bg-green-100/50">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Alto</span>
+                            <span class="text-[9px] opacity-70 font-medium">(0,8)</span>
+                        </th>
+                        <th class="p-4 border-b border-green-100 text-center bg-green-200/50">
+                            <span class="block text-[10px] font-bold uppercase tracking-tighter">Muy alto</span>
+                            <span class="text-[9px] opacity-70 font-medium">(1)</span>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 text-[11px] leading-relaxed">
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">1</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Descripción de herramientas de IA</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No identifica herramientas o presenta información irrelevante.</td>
+                        <td class="p-4 level-cell">Describe de forma incompleta o confusa las herramientas seleccionadas.</td>
+                        <td class="p-4 level-cell">Identifica herramientas con descripciones limitadas.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Describe con claridad las herramientas, mostrando comprensión de sus funciones.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Explica con profundidad y precisión las herramientas seleccionadas, articulando sus particularidades y potencial pedagógico.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">2</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Análisis pedagógico</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No realiza análisis ni vinculación con la evaluación en ciencias.</td>
+                        <td class="p-4 level-cell">Presenta un análisis superficial con escasa relación con procesos evaluativos.</td>
+                        <td class="p-4 level-cell">Relaciona de manera básica las herramientas con procesos evaluativos.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Analiza con claridad cómo las herramientas pueden favorecer la evaluación en ciencias.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Realiza un análisis profundo, crítico y fundamentado sobre el aporte de las herramientas a la evaluación innovadora en ciencias.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">3</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Diseño de propuesta y evidencias</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No presenta propuesta ni evidencias.</td>
+                        <td class="p-4 level-cell">Propuesta poco clara, sin coherencia ni evidencias.</td>
+                        <td class="p-4 level-cell">Propone de manera básica una actividad con evidencias limitadas.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Diseña una propuesta coherente, con evidencias pertinentes y aplicables.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Diseña una propuesta innovadora, contextualizada, con evidencias sólidas (pantallazos, links) y de alta aplicabilidad.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">4</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Reflexión crítica</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No presenta reflexión o es irrelevante.</td>
+                        <td class="p-4 level-cell">Reflexión débil, sin soporte académico.</td>
+                        <td class="p-4 level-cell">Reflexiona de forma básica con ejemplos limitados.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Reflexiona críticamente con propuestas pertinentes y coherentes a su contexto.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Reflexiona con profundidad, sustentando sus ideas en bibliografía académica y planteando transformaciones innovadoras y viables.</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-4 bg-slate-50/50">
+                            <div class="flex items-start gap-2">
+                                <span class="bg-green-600 text-white w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0 text-[10px] font-bold">5</span>
+                                <div>
+                                    <p class="font-bold text-slate-800">Estructura, redacción académica y normas APA</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4 level-cell text-slate-500 italic">No tiene estructura, ni coherencia, ni uso de APA.</td>
+                        <td class="p-4 level-cell">Organización deficiente, con fallas en redacción y APA.</td>
+                        <td class="p-4 level-cell">Organización básica, con algunos errores en redacción o APA.</td>
+                        <td class="p-4 level-cell bg-green-50/30">Informe estructurado, con buena redacción y aplicación adecuada de APA.</td>
+                        <td class="p-4 level-cell bg-green-100/30 font-medium text-green-900 border-l-2 border-green-400">Estructura excelente, coherencia textual y aplicación precisa de normas APA en citas y referencias.</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+        </section>
+
+        <footer class="p-6 bg-slate-50 border-t border-slate-100">
+            <div class="flex flex-col md:flex-row justify-end items-center gap-4">
+                <div class="text-right">
+                    <p class="text-[10px] text-slate-500">Creado por: Centro de Innovación en TIC para el apoyo de la Docencia CINTIA</p>
+                    <p class="text-[10px] font-bold text-slate-500 uppercase tracking-tighter">Universidad de Córdoba</p>
+                    <p class="text-[9px] text-slate-500">Facultad de Educación y Ciencias Humanas</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+<script src="https://elens.ecodestudio.dev/elens.js"></script>
+</body>
+</html>
