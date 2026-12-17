@@ -1,0 +1,24 @@
+/* Íconos del OVA: Font Awesome Free 6.4.0 (https://fontawesome.com),
+   licencia CC BY 4.0. Solo los 1 íconos que usa este OVA, incrustados aquí.
+   Generado por scripts/guardar-iconos.mjs: no editar a mano; si se agrega un ícono, se vuelve a generar. */
+
+/* El ícono se dibuja con una máscara del color del texto. El carácter invisible
+   de ::before le da el mismo alto y la misma línea base que tenía la letra de
+   la fuente de Font Awesome, así que ocupa exactamente el mismo espacio;
+   flex-shrink evita que se encoja dentro de filas o columnas flexibles. */
+.fa, .fa-solid, .fa-regular, .fa-brands, .fas, .far, .fab {
+  display: var(--fa-display, inline-block);
+  width: 1em;
+  flex-shrink: 0;
+  line-height: 1;
+  font-style: normal;
+  background-color: currentColor;
+  -webkit-mask: var(--fa-icono) no-repeat center / contain;
+  mask: var(--fa-icono) no-repeat center / contain;
+}
+.fa::before, .fa-solid::before, .fa-regular::before, .fa-brands::before, .fas::before, .far::before, .fab::before {
+  content: "\200b";
+}
+
+.fa-book-atlas { width: 0.875em; --fa-icono: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20448%20512%22%3E%3Cpath%20d%3D%22M0%2096C0%2043%2043%200%2096%200H384h32c17.7%200%2032%2014.3%2032%2032V352c0%2017.7-14.3%2032-32%2032v64c17.7%200%2032%2014.3%2032%2032s-14.3%2032-32%2032H384%2096c-53%200-96-43-96-96V96zM64%20416c0%2017.7%2014.3%2032%2032%2032H352V384H96c-17.7%200-32%2014.3-32%2032zM247.4%20283.8c-3.7%203.7-6.2%204.2-7.4%204.2s-3.7-.5-7.4-4.2c-3.8-3.7-8-10-11.8-18.9c-6.2-14.5-10.8-34.3-12.2-56.9h63c-1.5%2022.6-6%2042.4-12.2%2056.9c-3.8%208.9-8%2015.2-11.8%2018.9zm42.7-9.9c7.3-18.3%2012-41.1%2013.4-65.9h31.1c-4.7%2027.9-21.4%2051.7-44.5%2065.9zm0-163.8c23.2%2014.2%2039.9%2038%2044.5%2065.9H303.5c-1.4-24.7-6.1-47.5-13.4-65.9zM368%20192a128%20128%200%201%200%20-256%200%20128%20128%200%201%200%20256%200zM145.3%20208h31.1c1.4%2024.7%206.1%2047.5%2013.4%2065.9c-23.2-14.2-39.9-38-44.5-65.9zm31.1-32H145.3c4.7-27.9%2021.4-51.7%2044.5-65.9c-7.3%2018.3-12%2041.1-13.4%2065.9zm56.1-75.8c3.7-3.7%206.2-4.2%207.4-4.2s3.7%20.5%207.4%204.2c3.8%203.7%208%2010%2011.8%2018.9c6.2%2014.5%2010.8%2034.3%2012.2%2056.9h-63c1.5-22.6%206-42.4%2012.2-56.9c3.8-8.9%208-15.2%2011.8-18.9z%22%2F%3E%3C%2Fsvg%3E"); }
+

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Referencias bibliográficas — Historia y Epistemología</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="iconos.css">
+  <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="tailwind.css">
+</head>
+<body>
+  <div class="min-h-screen">
+    <header class="vintage-header text-amber-50 py-10 px-4">
+      <div class="container mx-auto max-w-5xl">
+        <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full bg-amber-900/30 border border-amber-300/30 overflow-hidden flex items-center justify-center backdrop-blur-sm">
+              <i class="fa-solid fa-book-atlas text-amber-200 text-xl"></i>
+            </div>
+            <div>
+              <h1 class="text-3xl md:text-4xl font-semibold">Referencias bibliográficas</h1>
+              <p class="text-amber-100 mt-1">Curso: Historia y Epistemología de las Ciencias Naturales</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-5xl px-4 py-10">
+      <section class="filter-panel mb-8">
+        <h2 class="text-2xl font-bold text-green-900 mb-3">Filtrar por tipo de recurso</h2>
+        <div class="mb-4">
+          <label for="reference-search" class="block text-sm font-semibold text-slate-700">Buscar</label>
+          <input id="reference-search" type="search" placeholder="Escribe autor, título o palabra clave" class="mt-2 w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-slate-800 shadow-sm outline-none focus:border-green-300 focus:ring-4 focus:ring-green-100" autocomplete="off" />
+        </div>
+        <div class="flex flex-wrap gap-2" role="group">
+          <button class="filter-chip is-active px-4 py-2 rounded-full bg-white text-slate-700" type="button" data-type="" aria-pressed="true">Todos</button>
+          <button class="filter-chip px-4 py-2 rounded-full bg-white text-slate-700" type="button" data-type="articulo" aria-pressed="false">Artículos</button>
+          <button class="filter-chip px-4 py-2 rounded-full bg-white text-slate-700" type="button" data-type="documento" aria-pressed="false">Documentos</button>
+          <button class="filter-chip px-4 py-2 rounded-full bg-white text-slate-700" type="button" data-type="libro" aria-pressed="false">Libros</button>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" id="references-container"></section>
+    </main>
+    <footer class="px-4 pb-10">
+      <div class="mx-auto max-w-5xl text-right text-xs text-slate-500">
+        <p>Creado por: Centro de Innovación en TIC para el apoyo de la Docencia CINTIA</p>
+        <p class="font-semibold">Universidad de Córdoba</p>
+        <p>Maestría en Didáctica de las Ciencias Naturales · Historia y Epistemología de las Ciencias</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+<script src="https://elens.ecodestudio.dev/elens.js"></script>
+</body>
+</html>
