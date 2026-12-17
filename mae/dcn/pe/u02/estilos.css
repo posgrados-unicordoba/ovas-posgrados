@@ -1,0 +1,191 @@
+/* Estilos propios del OVA dcn-pe-u02. */
+
+        html { scroll-behavior: smooth; }
+        #ova-embed {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --surface-soft: #f0fdf4;
+            --surface-muted: #f8fafc;
+            --text: #334155;
+            --heading: #166534;
+            --heading-deep: #14532d;
+            --line: #d1d5db;
+            --line-soft: #dcfce7;
+            --accent: #22c55e;
+            --accent-soft: #bbf7d0;
+            --accent-deep: #16a34a;
+            --shadow: 0 8px 24px rgba(1, 103, 56, 0.12);
+            --radius-xl: 18px;
+            --radius-lg: 14px;
+            --radius-md: 12px;
+            --transition: 0.25s ease;
+            font-family: 'Poppins', sans-serif;
+            width: 100%;
+            color: var(--text);
+            background: var(--bg);
+        }
+        #ova-embed *, #ova-embed *::before, #ova-embed *::after { box-sizing: border-box; }
+        #ova-embed .scrollbar-hidden { scrollbar-width: none; -ms-overflow-style: none; }
+        #ova-embed .scrollbar-hidden::-webkit-scrollbar { display: none; }
+        #ova-embed .content-stage { position: relative; }
+        #ova-embed .content-pane { display: none; opacity: 0; transform: translateY(12px); pointer-events: none; position: absolute; left: 0; right: 0; top: 0; visibility: hidden; width: 100%; z-index: 0; transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s linear 0.35s; }
+        #ova-embed .content-pane.active { display: block; opacity: 1; transform: translateY(0); pointer-events: auto; position: relative; visibility: visible; z-index: 1; transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s; }
+        #ova-embed .sidebar {
+            width: 264px;
+            background: #ffffff;
+            box-shadow: 0 2px 16px rgba(15, 23, 42, 0.08);
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            padding: 18px 0 0;
+        }
+        #ova-embed .brand-shell {
+            padding: 0 16px 14px;
+        }
+        #ova-embed .logo-orb {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 12px;
+            background: #ffffff;
+            border-radius: 9999px;
+            box-shadow: 0 8px 24px rgba(1, 103, 56, 0.25);
+            border: 2px solid #22c55e;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+        }
+        #ova-embed .logo-orb img {
+            width: 82%;
+            height: 82%;
+            object-fit: contain;
+        }
+        #ova-embed .brand-copy {
+            text-align: center;
+        }
+        #ova-embed .brand-copy h1 {
+            margin: 0;
+            font-weight: 700;
+            color: #166534;
+            font-size: 1.15rem;
+            line-height: 1.35;
+        }
+        #ova-embed .eyebrow {
+            margin: 0 0 8px;
+            font-size: 0.72rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: #64748b;
+        }
+        #ova-embed .sidebar-nav {
+            margin-top: 8px;
+            flex: 1;
+            padding-bottom: 0;
+            overflow: visible;
+        }
+        #ova-embed .sidebar-link {
+            width: 100%;
+            border: 0;
+            border-left: 4px solid transparent;
+            background: transparent;
+            color: #475569;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 24px;
+            text-align: left;
+            font-weight: 500;
+            transition: all 0.25s ease;
+            margin: 0;
+            border-radius: 0;
+        }
+        #ova-embed .sidebar-link:hover,
+        #ova-embed .sidebar-link:focus-visible,
+        #ova-embed .sidebar-link.active {
+            background: #e6f4ea;
+            color: #166534;
+            border-left-color: #22c55e;
+            outline: none;
+        }
+        #ova-embed .nav-icon {
+            font-size: 1.15rem;
+            line-height: 1;
+        }
+        #ova-embed .sidebar-link:focus-visible { outline: 2px solid #22c55e; outline-offset: 2px; }
+        #ova-embed summary { list-style: none; }
+        #ova-embed summary::-webkit-details-marker { display: none; }
+        #ova-embed details[open] .accordion-toggle { transform: rotate(45deg); background-color: #dcfce7; border-color: #22c55e; }
+        #ova-embed .speech-controls button:disabled { opacity: 0.5; cursor: not-allowed; }
+        @media (prefers-reduced-motion: reduce) { #ova-embed * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+        .btn-sue { background-color: #22c55e !important; color: #fff !important; border: none !important; padding: 12px 24px !important; border-radius: 6px !important; font-size: 14px; font-weight: 500; cursor: pointer; transition: all 0.3s ease; text-decoration: none; display: inline-flex !important; align-items: center !important; box-shadow: 0 2px 4px rgba(0, 86, 179, 0.2) !important; }
+        .btn-sue:hover { background-color: #16a34a !important; color: #fff !important; text-decoration: none; box-shadow: 0 4px 8px rgba(0, 86, 179, 0.3) !important; transform: translateY(-1px); }
+        .btn-sue:focus { outline: 2px solid #22c55e; outline-offset: 2px; }
+        .btn-sue i { margin-right: 8px; }
+        #ova-embed #recursos .btn-sue { background-color: #22c55e !important; color: #fff !important; border: none !important; text-decoration: none !important; background-image: none !important; appearance: none !important; -webkit-appearance: none !important; }
+        #ova-embed #recursos .btn-sue:hover { background-color: #16a34a !important; color: #fff !important; text-decoration: none; box-shadow: 0 4px 8px rgba(0, 86, 179, 0.3) !important; transform: translateY(-1px); }
+        #ova-embed #recursos .resource-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 28px; margin-top: 22px; }
+        #ova-embed #recursos .resource-card { background: #fff; border-radius: 18px; padding: 26px 26px; text-align: left; box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08); transition: box-shadow 0.25s ease, transform 0.25s ease; border: 1px solid #f1f5f9; border-left: 6px solid #22c55e; }
+        #ova-embed #recursos .resource-card:hover { box-shadow: 0 14px 34px rgba(15, 23, 42, 0.12); transform: translateY(-2px); }
+        #ova-embed #recursos .resource-icon { display: none; }
+        #ova-embed #recursos .resource-title { font-size: 18px; font-weight: 600; color: #15803d; margin-bottom: 10px; }
+        #ova-embed #recursos .resource-description { color: #334155; line-height: 1.6; font-size: 16px; margin: 0; }
+        .progress-bar { background: #e5e7eb; border-radius: 9999px; overflow: hidden; }
+        .progress-fill { background: linear-gradient(90deg, #16a34a 0%, #22c55e 100%); height: 100%; border-radius: 9999px; transition: width 0.5s ease; }
+        .slide-container { position: relative; overflow: hidden; border-radius: 12px; }
+        .slide { opacity: 0; transform: translateX(100%); transition: opacity 0.3s ease, transform 0.3s ease; position: absolute; width: 100%; top: 0; left: 0; }
+        .slide.active { opacity: 1; transform: translateX(0); position: relative; }
+        .slide-nav { display: flex; justify-content: center; gap: 8px; margin-top: 16px; }
+        .slide-dot { width: 10px; height: 10px; border-radius: 50%; background: #d1d5db; cursor: pointer; transition: background 0.3s ease; }
+        .slide-dot.active { background: #22c55e; }
+        .slide-dot:hover { background: #16a34a; }
+        .method-option { transition: all 0.3s ease; cursor: pointer; }
+        .method-option:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+        .method-option.selected { border-color: #22c55e; background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); }
+        .method-option input[type="radio"] { display: none; }
+        .method-option input[type="radio"]:checked + .method-content { color: #166534; }
+        .method-option input[type="radio"]:checked + .method-content .method-title { color: #15803d; font-weight: 600; }
+        .instrument-option { transition: all 0.3s ease; cursor: pointer; }
+        .instrument-option:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+        .instrument-option.selected { border-color: #9333ea; background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 100%); }
+        .instrument-option input[type="checkbox"] { display: none; }
+        .instrument-option input[type="checkbox"]:checked + .instrument-content { color: #6b21a8; }
+        .instrument-option input[type="checkbox"]:checked + .instrument-content .instrument-title { color: #7c3aed; font-weight: 600; }
+        .product-option { transition: all 0.3s ease; cursor: pointer; }
+        .product-option:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+        .product-option.selected { border-color: #dc2626; background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%); }
+        .product-option input[type="checkbox"] { display: none; }
+        .product-option input[type="checkbox"]:checked + .product-content { color: #991b1b; }
+        .product-option input[type="checkbox"]:checked + .product-content .product-title { color: #dc2626; font-weight: 600; }
+        .dropdown-menu { position: relative; display: inline-block; }
+        .dropdown-content { display: none; position: absolute; background-color: white; min-width: 160px; box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); z-index: 1; border-radius: 6px; overflow: hidden; }
+        .dropdown-content a { color: black; padding: 12px 16px; text-decoration: none; display: block; transition: background-color 0.3s; }
+        .dropdown-content a:hover { background-color: #f1f5f9; }
+        .dropdown-content a i { margin-right: 8px; }
+        .dropdown-menu:hover .dropdown-content { display: block; }
+        .dropdown-btn { background-color: #9333ea; color: white; padding: 8px 16px; font-size: 14px; border: none; border-radius: 6px; cursor: pointer; transition: background-color 0.3s; }
+        .dropdown-btn:hover { background-color: #7c3aed; }
+
+/* ===== Navegación con teclado (criterio 1 de CINTIA) =====
+   Lo agrega scripts/migrar-ova.mjs (plantilla: scripts/accesibilidad/teclado.css). */
+/* Foco visible: al navegar con Tab se ve en qué elemento está el estudiante. */
+#ova-embed :focus-visible { outline: 3px solid var(--accent-deep, #2f5d2b); outline-offset: 3px; border-radius: 6px; }
+#ova-embed .flip-card:focus-visible, #ova-embed .mini-card:focus-visible { outline-offset: 4px; }
+/* Los títulos que reciben el foco al cambiar de sección no muestran el recuadro. */
+#ova-embed [data-foco-titulo]:focus { outline: none; }
+/* Lo que se revelaba solo con el mouse también se revela con el teclado. */
+#ova-embed .mini-card:focus-within .hover-indicator { opacity: 1; }
+#ova-embed .mini-card:focus-within .hover-content { max-height: 200px; opacity: 1; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line, #e2e8f0); }
+/* El logo no se encoge en pantallas angostas (celular). */
+#ova-embed .logo-orb { flex-shrink: 0; }
+
+/* Plantilla: estilos del componente "pantallas de 2 elementos". Va al final de estilos.css del OVA. */
+/* Pantallas de 2 elementos en la actividad (criterio 3 de la lista de verificación de CINTIA). */
+#ova-embed .pantallas-nav { display: flex; justify-content: space-between; align-items: center; gap: .75rem; margin-top: 1.25rem; flex-wrap: wrap; }
+#ova-embed .pantallas-aviso { margin: 0 0 .5rem; font-size: .875rem; font-weight: 700; color: var(--heading, #2f5d2b); }
+#ova-embed .pantallas-nav .pantallas-aviso { margin: 0; }
+#ova-embed .pantallas-nav button:disabled { opacity: .45; cursor: not-allowed; }
+#ova-embed .pantallas-nav .btn-main { background: #16a34a; color: #fff; font-weight: 600; border-radius: 999px; padding: .5rem 1.25rem; border: 2px solid #16a34a; cursor: pointer; }
+#ova-embed .pantallas-nav .btn-main:hover { background: #15803d; }
+#ova-embed .pantallas-nav .btn-soft { background: #fff; color: #334155; font-weight: 600; border-radius: 999px; padding: .5rem 1.25rem; border: 2px solid #cbd5e1; cursor: pointer; }
+#ova-embed .pantallas-nav button:focus-visible { outline: 3px solid #16a34a; outline-offset: 2px; }

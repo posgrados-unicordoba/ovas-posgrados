@@ -1,0 +1,314 @@
+/* Estilos propios del OVA dcn-pe-mapa. */
+
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-soft: #f0fdf4;
+      --text: #334155;
+      --muted: #64748b;
+      --heading: #166534;
+      --accent: #22c55e;
+      --accent-soft: #bbf7d0;
+      --line: #e2e8f0;
+      --shadow: 0 2px 16px rgba(15, 23, 42, 0.08);
+      --shadow-soft: 0 10px 24px rgba(15, 23, 42, 0.08);
+      --radius-xl: 18px;
+      --radius-lg: 14px;
+      --radius-md: 12px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 18px 14px 28px;
+    }
+
+    @media (min-width: 900px) {
+      .wrap { padding: 18px 18px 36px; }
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid #f1f5f9;
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-soft);
+      padding: 18px 18px;
+    }
+
+    .hero h1 {
+      margin: 0;
+      color: var(--heading);
+      font-size: 24px;
+      line-height: 1.25;
+    }
+
+    .sub {
+      margin: 10px 0 0;
+      color: var(--muted);
+      line-height: 1.55;
+      font-size: 15px;
+    }
+
+    .grid {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .grid-1col {
+      grid-template-columns: 1fr !important;
+    }
+
+    @media (min-width: 920px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .list {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: var(--text);
+      line-height: 1.55;
+      font-size: 13.5px;
+    }
+
+    .list li { margin: 7px 0; }
+
+    .map {
+      margin-top: 18px;
+      background: var(--surface);
+      border: 1px solid #f1f5f9;
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-soft);
+      padding: 16px 16px;
+      overflow: hidden;
+    }
+
+    .map h2 {
+      margin: 0;
+      font-size: 16px;
+      color: var(--heading);
+    }
+
+    .diagram {
+      margin-top: 14px;
+      background: #ffffff;
+      border: 1px solid #f1f5f9;
+      border-radius: var(--radius-xl);
+      padding: 12px 12px;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+    }
+
+    .diagram svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .tree {
+      margin-top: 14px;
+      display: grid;
+      gap: 12px;
+    }
+
+    details.tree-item {
+      background: #ffffff;
+      border: 1px solid #f1f5f9;
+      border-radius: var(--radius-xl);
+      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.06);
+      overflow: hidden;
+    }
+
+    summary.tree-summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      user-select: none;
+    }
+
+    summary.tree-summary::-webkit-details-marker { display: none; }
+
+    .tree-title {
+      display: grid;
+      gap: 2px;
+    }
+
+    .tree-title strong {
+      color: #166534;
+      font-size: 15px;
+      line-height: 1.25;
+    }
+
+    .tree-title span {
+      color: #64748b;
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .tree-toggle {
+      width: 34px;
+      height: 34px;
+      border-radius: 9999px;
+      border: 1px solid #dcfce7;
+      background: #f0fdf4;
+      color: #166534;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .tree-toggle::before { content: "+"; }
+
+    details[open] .tree-toggle::before { content: "–"; }
+
+    details[open] .tree-toggle {
+      background: #dcfce7;
+      border-color: #22c55e;
+    }
+
+    .tree-body {
+      padding: 0 16px 14px;
+      border-top: 1px solid #f1f5f9;
+    }
+
+    .tree-body p {
+      margin: 12px 0 0;
+      color: #334155;
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+
+    .topic-links {
+      margin-top: 12px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .topic-link {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: var(--radius-md);
+      padding: 12px 12px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .topic-link h3 {
+      margin: 0;
+      font-size: 14px;
+      color: #166534;
+      line-height: 1.35;
+    }
+
+    .topic-link small {
+      color: #64748b;
+      font-size: 12.5px;
+      line-height: 1.4;
+    }
+
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: #166534;
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      padding: 8px 0;
+    }
+
+    .btn-link:focus-visible {
+      outline: 2px solid #22c55e;
+      outline-offset: 3px;
+      border-radius: 10px;
+    }
+
+    .btn-link:hover {
+      color: #14532d;
+      text-decoration: underline;
+      text-underline-offset: 6px;
+    }
+
+    .diagram [data-target] { cursor: pointer; }
+
+    .diagram [data-target]:hover { opacity: 0.96; }
+
+    .mini-grid {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 980px) {
+      .mini-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .node {
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      background: var(--surface-soft);
+      padding: 14px 14px;
+      border-left: 6px solid rgba(34, 197, 94, 0.55);
+    }
+
+    .node strong {
+      display: block;
+      color: var(--heading);
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+
+    .node p {
+      margin: 0;
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .footer {
+      margin-top: 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+/* ===== Navegación con teclado (criterio 1 de CINTIA) =====
+   Lo agrega scripts/migrar-ova.mjs (plantilla: scripts/accesibilidad/teclado.css). */
+/* Foco visible: al navegar con Tab se ve en qué elemento está el estudiante. */
+#ova-embed :focus-visible { outline: 3px solid var(--accent-deep, #2f5d2b); outline-offset: 3px; border-radius: 6px; }
+#ova-embed .flip-card:focus-visible, #ova-embed .mini-card:focus-visible { outline-offset: 4px; }
+/* Los títulos que reciben el foco al cambiar de sección no muestran el recuadro. */
+#ova-embed [data-foco-titulo]:focus { outline: none; }
+/* Lo que se revelaba solo con el mouse también se revela con el teclado. */
+#ova-embed .mini-card:focus-within .hover-indicator { opacity: 1; }
+#ova-embed .mini-card:focus-within .hover-content { max-height: 200px; opacity: 1; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line, #e2e8f0); }

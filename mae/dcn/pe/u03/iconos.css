@@ -1,0 +1,25 @@
+/* Íconos del OVA: Font Awesome Free 6.4.0 (https://fontawesome.com),
+   licencia CC BY 4.0. Solo los 2 íconos que usa este OVA, incrustados aquí.
+   Generado por scripts/guardar-iconos.mjs: no editar a mano; si se agrega un ícono, se vuelve a generar. */
+
+/* El ícono se dibuja con una máscara del color del texto. El carácter invisible
+   de ::before le da el mismo alto y la misma línea base que tenía la letra de
+   la fuente de Font Awesome, así que ocupa exactamente el mismo espacio;
+   flex-shrink evita que se encoja dentro de filas o columnas flexibles. */
+.fa, .fa-solid, .fa-regular, .fa-brands, .fas, .far, .fab {
+  display: var(--fa-display, inline-block);
+  width: 1em;
+  flex-shrink: 0;
+  line-height: 1;
+  font-style: normal;
+  background-color: currentColor;
+  -webkit-mask: var(--fa-icono) no-repeat center / contain;
+  mask: var(--fa-icono) no-repeat center / contain;
+}
+.fa::before, .fa-solid::before, .fa-regular::before, .fa-brands::before, .fas::before, .far::before, .fab::before {
+  content: "\200b";
+}
+
+.fa-arrow-up-right-from-square { width: 1em; --fa-icono: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cpath%20d%3D%22M320%200c-17.7%200-32%2014.3-32%2032s14.3%2032%2032%2032h82.7L201.4%20265.4c-12.5%2012.5-12.5%2032.8%200%2045.3s32.8%2012.5%2045.3%200L448%20109.3V192c0%2017.7%2014.3%2032%2032%2032s32-14.3%2032-32V32c0-17.7-14.3-32-32-32H320zM80%2032C35.8%2032%200%2067.8%200%20112V432c0%2044.2%2035.8%2080%2080%2080H400c44.2%200%2080-35.8%2080-80V320c0-17.7-14.3-32-32-32s-32%2014.3-32%2032V432c0%208.8-7.2%2016-16%2016H80c-8.8%200-16-7.2-16-16V112c0-8.8%207.2-16%2016-16H192c17.7%200%2032-14.3%2032-32s-14.3-32-32-32H80z%22%2F%3E%3C%2Fsvg%3E"); }
+.fa-file-pdf { width: 1em; --fa-icono: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cpath%20d%3D%22M0%2064C0%2028.7%2028.7%200%2064%200H224V128c0%2017.7%2014.3%2032%2032%2032H384V304H176c-35.3%200-64%2028.7-64%2064V512H64c-35.3%200-64-28.7-64-64V64zm384%2064H256V0L384%20128zM176%20352h32c30.9%200%2056%2025.1%2056%2056s-25.1%2056-56%2056H192v32c0%208.8-7.2%2016-16%2016s-16-7.2-16-16V448%20368c0-8.8%207.2-16%2016-16zm32%2080c13.3%200%2024-10.7%2024-24s-10.7-24-24-24H192v48h16zm96-80h32c26.5%200%2048%2021.5%2048%2048v64c0%2026.5-21.5%2048-48%2048H304c-8.8%200-16-7.2-16-16V368c0-8.8%207.2-16%2016-16zm32%20128c8.8%200%2016-7.2%2016-16V400c0-8.8-7.2-16-16-16H320v96h16zm80-112c0-8.8%207.2-16%2016-16h48c8.8%200%2016%207.2%2016%2016s-7.2%2016-16%2016H448v32h32c8.8%200%2016%207.2%2016%2016s-7.2%2016-16%2016H448v48c0%208.8-7.2%2016-16%2016s-16-7.2-16-16V432%20368z%22%2F%3E%3C%2Fsvg%3E"); }
+

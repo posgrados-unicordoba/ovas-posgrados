@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Referencias bibliográficas — Procesos Evaluativos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="tailwind.css">
+</head>
+<body>
+  <div class="min-h-screen">
+    <header class="hero bg-gradient-to-r from-emerald-800 via-emerald-700 to-teal-600 text-white" aria-label="Presentación">
+      <div class="container mx-auto px-4 py-10">
+        <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <div class="flex items-center gap-4">
+            <div>
+              <h1 class="title-font text-3xl md:text-4xl font-semibold">Referencias bibliográficas</h1>
+              <p class="text-white/80 mt-1">Curso: Procesos Evaluativos en las Ciencias Naturales</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-5xl px-4 py-10">
+      <section class="filter-panel mb-8" aria-label="Filtros">
+        <h2 class="title-font text-2xl text-emerald-900 mb-3">Filtrar por tipo de recurso</h2>
+        <div class="mb-4">
+          <label for="reference-search" class="block text-sm font-semibold text-slate-700">Buscar</label>
+          <input id="reference-search" type="search" placeholder="Escribe autor, título o palabra clave" class="mt-2 w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-slate-800 shadow-sm outline-none focus:border-emerald-300 focus:ring-4 focus:ring-emerald-100" autocomplete="off" />
+        </div>
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar por tipo de recurso">
+          <button class="filter-chip is-active px-4 py-2 rounded-full bg-white text-slate-700" type="button" data-type="" aria-pressed="true">Todos</button>
+          <button class="filter-chip px-4 py-2 rounded-full bg-white text-slate-700" type="button" data-type="articulo" aria-pressed="false">Artículos</button>
+          <button class="filter-chip px-4 py-2 rounded-full bg-white text-slate-700" type="button" data-type="documento" aria-pressed="false">Documentos</button>
+          <button class="filter-chip px-4 py-2 rounded-full bg-white text-slate-700" type="button" data-type="libro" aria-pressed="false">Libros</button>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" id="references-container" aria-label="Lista de referencias"></section>
+    </main>
+    <footer class="px-4 pb-10">
+      <div class="mx-auto max-w-5xl text-right text-xs text-slate-500">
+        <p>Creado por: Centro de Innovación en TIC para el apoyo de la Docencia CINTIA</p>
+        <p class="font-semibold">Universidad de Córdoba</p>
+        <p>Maestría en Didáctica de las Ciencias Naturales · Procesos Evaluativos en las Ciencias Naturales</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+<script src="https://elens.ecodestudio.dev/elens.js"></script>
+</body>
+</html>
