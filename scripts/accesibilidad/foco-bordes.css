@@ -9,7 +9,12 @@
 #ova-embed .sidebar-link:focus-visible { outline: 3px solid var(--accent-deep, #2f5d2b); outline-offset: -3px; }
 /* Criterio 2: las clases de borde de Tailwind (border, border-2...) no traían el estilo de línea,
    así que esos bordes no se veían; y los botones de acordeón mostraban el borde por defecto del navegador. */
-#ova-embed [class*="border"]:not([class*="border-dashed"]):not([class*="border-dotted"]):not([class*="border-none"]) { border-style: solid; }
+#ova-embed .border, #ova-embed .border-2, #ova-embed .border-4, #ova-embed .border-8 { border-style: solid; }
+#ova-embed .border-t, #ova-embed .border-t-2, #ova-embed .border-t-4, #ova-embed .border-y, #ova-embed .border-y-2 { border-top-style: solid; }
+#ova-embed .border-b, #ova-embed .border-b-2, #ova-embed .border-b-4, #ova-embed .border-y, #ova-embed .border-y-2 { border-bottom-style: solid; }
+#ova-embed .border-l, #ova-embed .border-l-2, #ova-embed .border-l-4, #ova-embed .border-l-8, #ova-embed .border-x, #ova-embed .border-x-2 { border-left-style: solid; }
+#ova-embed .border-r, #ova-embed .border-r-2, #ova-embed .border-r-4, #ova-embed .border-x, #ova-embed .border-x-2 { border-right-style: solid; }
+#ova-embed .border-dashed { border-style: dashed; }
 #ova-embed .accordion-btn { border: 0; }
 #ova-embed .flip-card-front { border: 2px solid #8a96a3; }
 /* ===== fin de la revisión CINTIA ===== */
