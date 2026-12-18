@@ -948,6 +948,16 @@ document.addEventListener('DOMContentLoaded', function () {
         var seccion = document.querySelector('.content-pane.active');
         if (!seccion) return;
         var actual = document.activeElement;
+        // Desde la última opción del menú, Tab entra a la sección abierta en vez de salir del OVA.
+        if (!e.shiftKey && actual === links[links.length - 1]) {
+            var dentro = [].filter.call(seccion.querySelectorAll(ENFOCABLES), visible)[0] || seccion.querySelector('h2, h3');
+            if (dentro) {
+                e.preventDefault();
+                if (!dentro.hasAttribute('tabindex') && !dentro.matches(ENFOCABLES)) dentro.setAttribute('tabindex', '-1');
+                dentro.focus();
+            }
+            return;
+        }
         if (!actual || !seccion.contains(actual)) return;
         var lista = [].filter.call(seccion.querySelectorAll(ENFOCABLES), visible);
         var enTitulo = actual.hasAttribute('data-foco-titulo');
