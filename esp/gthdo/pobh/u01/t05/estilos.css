@@ -123,3 +123,19 @@
 #ova-embed .pantallas-aviso { margin: 0 0 .5rem; font-size: .875rem; font-weight: 700; color: var(--heading, #2f5d2b); }
 #ova-embed .pantallas-nav .pantallas-aviso { margin: 0; }
 #ova-embed .pantallas-nav button:disabled { opacity: .45; cursor: not-allowed; }
+
+/* ===== Revisión CINTIA del 11 de diciembre de 2026 (criterios 1 y 2) ===== */
+/* Criterio 2: el color de línea de la plantilla (#dee2e6) casi no se veía; se usa el gris del modelo (3:1). */
+#ova-embed { --line: #8a96a3; }
+/* Criterio 1: foco visible también en botones que ocupan todo el ancho de una caja con esquinas recortadas
+   (los acordeones del desarrollo temático): el contorno va por dentro para que no se corte. */
+#ova-embed .accordion-btn:focus-visible,
+#ova-embed .overflow-hidden > button:focus-visible,
+#ova-embed .overflow-hidden > a:focus-visible { outline: 3px solid var(--accent-deep, #2f5d2b); outline-offset: -4px; border-radius: 10px; }
+#ova-embed .sidebar-link:focus-visible { outline: 3px solid var(--accent-deep, #2f5d2b); outline-offset: -3px; }
+/* Criterio 2: las clases de borde de Tailwind (border, border-2...) no traían el estilo de línea,
+   así que esos bordes no se veían; y los botones de acordeón mostraban el borde por defecto del navegador. */
+#ova-embed [class*="border"]:not([class*="border-dashed"]):not([class*="border-dotted"]):not([class*="border-none"]) { border-style: solid; }
+#ova-embed .accordion-btn { border: 0; }
+#ova-embed .flip-card-front { border: 2px solid #8a96a3; }
+/* ===== fin de la revisión CINTIA ===== */

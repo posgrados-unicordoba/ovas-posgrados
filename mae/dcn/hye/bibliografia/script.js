@@ -47,7 +47,7 @@
         key: 'matthews_2015_science_teaching',
         type: 'libro',
         citationHtml: 'Matthews, M. R. (2015). <em>Science teaching: The contribution of history and philosophy of science</em>. New York: Routledge.',
-        url: 'https://www.routledge.com/Science-Teaching/Matthews/p/book/9780415652005',
+        url: 'https://www.routledge.com/Science-Teaching-The-Contribution-of-History-and-Philosophy-of-Science-20th-Anniversary-Revised-and-Expanded-Edition/Matthews/p/book/9780415519342',
         qr: 'img/qr-07.png'
       },
       {
