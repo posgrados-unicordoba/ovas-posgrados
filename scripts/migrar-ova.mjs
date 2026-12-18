@@ -336,6 +336,18 @@ if (!js.includes(MARCA_TECLADO)) {
   hechos.push('Agregué la navegación con teclado: foco visible, aria-expanded, foco al contenido nuevo, y tarjetas y pestañas con Enter y flechas.');
 }
 
+// --- Recorrido continuo con Tab y bordes en alto contraste (criterios 1 y 2 de CINTIA) ---
+// Revisión del equipo pedagógico del 11 de diciembre de 2026 (PObH): al terminar una sección
+// con Tab el foco pasaba a Moodle en vez de a la siguiente opción del menú; el foco de los
+// acordeones no se veía, y los bordes de #dee2e6 casi no se notaban.
+const MARCA_FOCO_MENU = 'Recorrido continuo con Tab entre el menú y la sección';
+if (!js.includes(MARCA_FOCO_MENU)) {
+  const plantilla = (f) => leer(join(dirname(fileURLToPath(import.meta.url)), 'accesibilidad', f)).replace(/\s+$/, '');
+  js = `${js.replace(/\s+$/, '')}\n\n${plantilla('foco-menu.js')}\n\n${plantilla('bordes.js')}`;
+  css = `${css.replace(/\s+$/, '')}\n\n${plantilla('foco-bordes.css')}`;
+  hechos.push('Agregué el recorrido continuo con Tab (de la sección a la siguiente opción del menú), el foco visible en los acordeones y los bordes en alto contraste.');
+}
+
 // --- Altura automática dentro de Moodle ------------------------------------
 // El OVA avisa su alto a Moodle para que el iframe crezca y no haya scroll interno.
 const MARCA_ALTURA = 'Altura automática dentro de Moodle';
