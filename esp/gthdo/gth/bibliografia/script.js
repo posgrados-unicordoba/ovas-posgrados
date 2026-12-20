@@ -220,6 +220,206 @@
       note: "",
       url: "https://softland.com/mx/tendencias-del-software-de-recursos-humanos-en-mexico/",
       qr: 'img/qr-08.png'
+    },
+    {
+      tema: "u03-t01",
+      title: "The Knowledge-Creating Company",
+      type: "libro",
+      accent: "",
+      citationHtml: "Nonaka, I., &amp; Takeuchi, H. (1995). <em>The Knowledge-Creating Company</em>. Oxford University Press.",
+      note: "Búsqueda en Google Académico.",
+      url: "https://scholar.google.com/scholar?q=Nonaka%20Takeuchi%20The%20Knowledge-Creating%20Company",
+      qr: 'img/qr-23.png'
+    },
+    {
+      tema: "u03-t01",
+      title: "Gestión del talento humano y del conocimiento",
+      type: "libro",
+      accent: "teal",
+      citationHtml: "Cuesta Santos, A. (2010). <em>Gestión del talento humano y del conocimiento</em>. Ecoe Ediciones.",
+      note: "Búsqueda en Google Académico.",
+      url: "https://scholar.google.com/scholar?q=Cuesta%20Gesti%C3%B3n%20del%20Conocimiento%20y%20del%20Talento%20Humano",
+      qr: 'img/qr-24.png'
+    },
+    {
+      tema: "u03-t01",
+      title: "Lineamiento técnico de gestión del conocimiento y la innovación",
+      type: "norma",
+      accent: "aqua",
+      citationHtml: "Función Pública de Colombia. (2020). <em>Lineamiento técnico de gestión del conocimiento y la innovación</em> (Política de Gestión del Conocimiento e Innovación, MIPG; versión 1).",
+      note: "",
+      url: "https://www1.funcionpublica.gov.co/web/eva/biblioteca-virtual/-/document_library/bGsp2IjUBdeu/view_file/37386704",
+      qr: 'img/qr-25.png'
+    },
+    {
+      tema: "u03-t01",
+      title: "El momento de la IA es ahora: cómo pueden las compañías preparar a su fuerza laboral",
+      type: "web",
+      accent: "deep",
+      citationHtml: "Henry, T. (2024). <em>El momento de la IA es ahora: cómo pueden las compañías preparar a su fuerza laboral</em>. EY Colombia.",
+      note: "",
+      url: "https://www.ey.com/es_co/insights/workforce/the-ai-moment-is-now-but-are-businesses-ready",
+      qr: 'img/qr-26.png'
+    },
+    {
+      tema: "u03-t02",
+      title: "La quinta disciplina: el arte y la práctica de la organización abierta al aprendizaje",
+      type: "libro",
+      accent: "",
+      citationHtml: "Senge, P. (2025). <em>La quinta disciplina: el arte y la práctica de la organización abierta al aprendizaje</em> (edición actualizada).",
+      note: "Búsqueda en Google Académico.",
+      url: "https://scholar.google.com/scholar?q=Senge%20La%20Quinta%20Disciplina%20El%20arte%20y%20la%20pr%C3%A1ctica%20de%20la%20organizaci%C3%B3n%20abierta%20al%20aprendizaje",
+      qr: 'img/qr-27.png'
+    },
+    {
+      tema: "u03-t02",
+      title: "Modelo 70:20:10: la guía definitiva",
+      type: "web",
+      accent: "teal",
+      citationHtml: "easygenerator. (2024). <em>Modelo 70:20:10: la guía definitiva</em> [Guía del modelo 70-20-10 para el desarrollo de talento].",
+      note: "",
+      url: "https://www.easygenerator.com/es/guias/modelo-70-20-10/",
+      qr: 'img/qr-28.png'
+    },
+    {
+      tema: "u03-t02",
+      title: "LMS vs. LXP: ¿cuál es la mejor opción para tu empresa?",
+      type: "web",
+      accent: "aqua",
+      citationHtml: "isEazy. (2025). <em>LMS vs. LXP: ¿cuál es la mejor opción para tu empresa?</em> [El dilema de la formación corporativa].",
+      note: "",
+      url: "https://www.iseazy.com/es/blog/lms-vs-lxp/",
+      qr: 'img/qr-29.png'
+    },
+    {
+      tema: "u03-t02",
+      title: "Estrategias de Aprendizaje Organizacional y Learning Analytics",
+      type: "web",
+      accent: "deep",
+      citationHtml: "UCEMA. (2025). <em>Estrategias de Aprendizaje Organizacional y Learning Analytics</em>.",
+      note: "Descripción pública del programa.",
+      url: "https://ucema.edu.ar/educacion-ejecutiva/estrategias-aprendizaje-organizacional",
+      qr: 'img/qr-30.png'
+    },
+    {
+      tema: "u03-t03",
+      title: "The open innovation research landscape",
+      type: "articulo",
+      accent: "",
+      citationHtml: "Bogers, M., Zobel, A. K., Afuah, A., et al. (2017). The open innovation research landscape: Established perspectives and emerging themes across different levels of analysis. <em>Industry and Innovation, 24</em>(1), 8-40.",
+      note: "Acceso abierto en el repositorio de City, University of London (botón «Download»).",
+      url: "https://openaccess.city.ac.uk/id/eprint/15940/",
+      qr: 'img/qr-31.png'
+    },
+    {
+      tema: "u03-t03",
+      title: "Innovación abierta y ecosistemas de innovación: Teoría + Práctica",
+      type: "informe",
+      accent: "teal",
+      citationHtml: "Innobasque. (2024). <em>Innovación abierta y ecosistemas de innovación: Teoría + Práctica</em>. Agencia Vasca de la Innovación.",
+      note: "",
+      url: "https://innobasque.eus/wp-content/uploads/2024/11/Innovacion-abierta-y-ecosistemas-de-innovacion_web.pdf",
+      qr: 'img/qr-32.png'
+    },
+    {
+      tema: "u03-t03",
+      title: "Startups en Colombia están en auge: aumentaron 24 % y ya son 2.126",
+      type: "web",
+      accent: "aqua",
+      citationHtml: "Guerrero, D. (2025, 11 de mayo). Startups en Colombia están en auge: aumentaron 24 % y ya son 2.126. <em>Bloomberg Línea</em>.",
+      note: "Resume las cifras del Colombia Tech Report 2024-2025 (KPMG y aliados).",
+      url: "https://www.bloomberglinea.com/latinoamerica/colombia/startups-en-colombia-estan-en-auge-aumentaron-24-y-ya-son-2126/",
+      qr: 'img/qr-33.png'
+    },
+    {
+      tema: "u03-t03",
+      title: "Living Lab Sabana, Universidad de La Sabana (Colombia): perfil de miembro",
+      type: "web",
+      accent: "deep",
+      citationHtml: "European Network of Living Labs – ENoLL. (s. f.). <em>Living Lab Sabana, Universidad de La Sabana (Colombia): perfil de miembro</em>.",
+      note: "",
+      url: "https://enoll.org/member/unisabanas-living-lab/",
+      qr: 'img/qr-34.png'
+    },
+    {
+      tema: "u03-t04",
+      title: "Pautas para la realización de «after action reviews»",
+      type: "informe",
+      accent: "",
+      citationHtml: "Banco Interamericano de Desarrollo. (2011). <em>Pautas para la realización de «after action reviews» o reuniones de reflexión después de la acción</em>. División de Gestión del Conocimiento.",
+      note: "Descarga gratuita en la ficha del documento.",
+      url: "https://publications.iadb.org/es/publicacion/14980/pautas-para-la-realizacion-de-after-action-reviews-o-reuniones-de-reflexion",
+      qr: 'img/qr-35.png'
+    },
+    {
+      tema: "u03-t04",
+      title: "Guía lecciones aprendidas, buenas prácticas y sistematización de experiencias",
+      type: "norma",
+      accent: "teal",
+      citationHtml: "Agencia Nacional de Tierras. (2020). <em>Guía lecciones aprendidas, buenas prácticas y sistematización de experiencias para la atención por oferta</em> (POSPR-G-012, versión 2).",
+      note: "",
+      url: "https://www.ant.gov.co/sites/default/files/2024-07/documentos/archivos/pospr-g-012-lecciones_aprendi_buenas_practi_y_sistemati_de_experie_para_la_atenc_por_oferta.pdf",
+      qr: 'img/qr-36.png'
+    },
+    {
+      tema: "u03-t04",
+      title: "Implementación de los repositorios de datos de investigación en las universidades públicas españolas",
+      type: "articulo",
+      accent: "aqua",
+      citationHtml: "Martínez Méndez, F. J., Baptista, A. A., López Carreño, R., &amp; Delgado Vázquez, Á. M. (2023). Implementación de los repositorios de datos de investigación en las universidades públicas españolas: estado de la cuestión. <em>Scire: Representación y Organización del Conocimiento, 29</em>(2), 39-49. https://doi.org/10.54886/scire.v29i2.4914",
+      note: "Acceso abierto (botón «PDF»).",
+      url: "https://www.ibersid.eu/ojs/index.php/scire/article/view/4914",
+      qr: 'img/qr-37.png'
+    },
+    {
+      tema: "u03-t04",
+      title: "La generación creativa de soluciones utilizando el método After Action Review (AAR)",
+      type: "web",
+      accent: "deep",
+      citationHtml: "Management Update. (2018). <em>La generación creativa de soluciones utilizando el método After Action Review (AAR)</em>.",
+      note: "",
+      url: "https://managementupdate.com.do/categorias/gestion-humana/item/151-la-generacion-creativa-de-soluciones-utilizando-el-metodo-after-action-review-aar",
+      qr: 'img/qr-38.png'
+    },
+    {
+      tema: "u03-t05",
+      title: "Gestión del conocimiento y aprendizaje organizacional: una visión integral",
+      type: "articulo",
+      accent: "",
+      citationHtml: "Angulo Rincón, R. (2017). Gestión del conocimiento y aprendizaje organizacional: una visión integral. <em>Informes Psicológicos, 17</em>(1), 53-70. https://doi.org/10.18566/infpsic.v17n1a03",
+      note: "",
+      url: "https://dialnet.unirioja.es/descarga/articulo/7044227.pdf",
+      qr: 'img/qr-39.png'
+    },
+    {
+      tema: "u03-t05",
+      title: "Los límites de la imaginación y de la creatividad",
+      type: "articulo",
+      accent: "teal",
+      citationHtml: "López Jiménez, D. F. (2006). Los límites de la imaginación y de la creatividad: el ingenio y la innovación en la gestión del conocimiento, el modelo de la Inteligencia Organizacional. <em>Revista Universidad EAFIT, 42</em>(144), 9-33.",
+      note: "",
+      url: "https://publicaciones.eafit.edu.co/index.php/revista-universidad-eafit/article/download/784/691/2278",
+      qr: 'img/qr-40.png'
+    },
+    {
+      tema: "u03-t05",
+      title: "Estrategias organizacionales y tecnológicas para implementar la gestión del conocimiento en la Universidad Distrital",
+      type: "articulo",
+      accent: "aqua",
+      citationHtml: "Medina García, V. H. (2006). Estrategias organizacionales y tecnológicas para implementar la gestión del conocimiento en la Universidad Distrital. <em>Ingeniería, 11</em>(2). Universidad Distrital Francisco José de Caldas.",
+      note: "",
+      url: "https://dialnet.unirioja.es/descarga/articulo/4797235.pdf",
+      qr: 'img/qr-41.png'
+    },
+    {
+      tema: "u03-t05",
+      title: "Guía metodológica de construcción de mapas de conocimiento para entidades públicas distritales",
+      type: "norma",
+      accent: "deep",
+      citationHtml: "Secretaría General de la Alcaldía Mayor de Bogotá D. C. (2021). <em>Guía metodológica de construcción de mapas de conocimiento para entidades públicas distritales</em>. Política de Gestión del Conocimiento y la Innovación, MIPG.",
+      note: "",
+      url: "https://secretariageneral.gov.co/sites/default/files/documentos_mipg/2022-08/guia_de_construccion_de_mapas_de_conocimiento_para_entidades_publicas_distritales.pdf",
+      qr: 'img/qr-42.png'
     }
   ];
 
@@ -228,7 +428,12 @@
     t02: 'Unidad 1 · Tema 2',
     t03: 'Unidad 1 · Tema 3',
     t04: 'Unidad 1 · Tema 4',
-    t05: 'Unidad 1 · Tema 5'
+    t05: 'Unidad 1 · Tema 5',
+    'u03-t01': 'Unidad 3 · Tema 1',
+    'u03-t02': 'Unidad 3 · Tema 2',
+    'u03-t03': 'Unidad 3 · Tema 3',
+    'u03-t04': 'Unidad 3 · Tema 4',
+    'u03-t05': 'Unidad 3 · Tema 5'
   };
 
   const typeMeta = {
