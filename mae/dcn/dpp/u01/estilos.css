@@ -349,3 +349,6 @@ html { scroll-behavior: smooth; }
 #ova-embed .pantallas-nav button:disabled { opacity: .45; cursor: not-allowed; }
 /* Separación entre los elementos de una misma pantalla de la actividad. */
 #ova-embed #mentefacto-pantallas > div + div { margin-top: 24px; }
+
+/* Explicación de cada respuesta de la autoevaluación */
+#ova-embed .quiz-explica { display: block; margin-top: 8px; font-weight: 500; color: var(--text); line-height: 1.5; }

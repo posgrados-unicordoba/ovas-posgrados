@@ -18,4 +18,5 @@
 ## Historial
 | Versión | Fecha | Cambio |
 |---|---|---|
+| 1.1 | 2026-12-20 | Ajustes de la revisión: objetivos con verbos de orden superior, jsPDF guardado en script.js, autoevaluación con explicación de cada respuesta y opciones de largo parejo, y nuevo recurso (Revista TED) |
 | 1.0 | 2026-12-02 | Versión inicial (migración al repositorio) |
