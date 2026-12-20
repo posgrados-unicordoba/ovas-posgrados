@@ -18,4 +18,5 @@
 ## Historial
 | Versión | Fecha | Cambio |
 |---|---|---|
+| 1.1 | 2026-12-20 | Autoevaluación: opciones de largo parejo para que la respuesta correcta no se adivine por ser la más larga |
 | 1.0 | 2026-12-02 | Versión inicial (migración al repositorio) |
