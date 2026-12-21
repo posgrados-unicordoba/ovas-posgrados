@@ -962,6 +962,18 @@
     }
     function contraste(a, b) { var x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); }
     var LADOS = ['top', 'right', 'bottom', 'left'];
+    // Franjas gruesas de acento (4 px o más): se usa el color del curso, no el gris, para que no
+    // se vean como un borde pesado. Si el color del curso no alcanza 3:1, se usa su tono oscuro.
+    function franja(f) {
+        var raiz = getComputedStyle(document.getElementById('ova-embed') || document.documentElement);
+        var opciones = ['--accent', '--accent-deep'].map(function (v) { return raiz.getPropertyValue(v).trim(); }).filter(Boolean);
+        for (var i = 0; i < opciones.length; i++) {
+            var prueba = document.createElement('span'); prueba.style.color = opciones[i]; document.body.appendChild(prueba);
+            var c = rgb(getComputedStyle(prueba).color); prueba.remove();
+            if (c && contraste(c, f) >= 3) return opciones[i];
+        }
+        return COLOR;
+    }
     function revisar(el) {
         if (el.closest('.sidebar, .hero, iframe, svg, .flip-card-front')) return;
         var cs = getComputedStyle(el), f = null;
@@ -973,7 +985,7 @@
             if (!c || c.a === 0) return; // borde transparente: es un espacio reservado, no una línea
             f = f || fondo(el.parentElement || el);
             var negro = c.r === c.g && c.g === c.b && c.r < 40; // color por defecto (currentColor): se ve tosco
-            if (c.a < 1 || negro || contraste(c, f) < 3) el.style.setProperty('border-' + lado + '-color', COLOR);
+            if (c.a < 1 || negro || contraste(c, f) < 3) el.style.setProperty('border-' + lado + '-color', w >= 4 ? franja(f) : COLOR);
             if (w < 2) el.style.setProperty('border-' + lado + '-width', '2px');
         });
     }

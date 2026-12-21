@@ -155,6 +155,7 @@
 /* ===== Revisión CINTIA del 11 de diciembre de 2026 (criterios 1 y 2) ===== */
 /* Criterio 2: el color de línea de la plantilla (#dee2e6) casi no se veía; se usa el gris del modelo (3:1). */
 #ova-embed { --line: #8a96a3; }
+#ova-embed .sidebar { border-right-color: #dee2e6; } /* la línea del menú no es una caja: conserva su tono claro */
 /* Criterio 1: foco visible también en botones que ocupan todo el ancho de una caja con esquinas recortadas
    (los acordeones del desarrollo temático): el contorno va por dentro para que no se corte. */
 #ova-embed .accordion-btn:focus-visible,
@@ -172,3 +173,9 @@
 #ova-embed .accordion-btn { border: 0; }
 #ova-embed .flip-card-front { border: 2px solid #8a96a3; }
 /* ===== fin de la revisión CINTIA ===== */
+
+/* ===== Encabezados de sección sin caja (decisión de diseño, diciembre de 2026) =====
+   El título y el texto de entrada de cada sección van sobre el fondo, sin caja ni borde;
+   las cajas de contenido conservan su borde de alto contraste. */
+#ova-embed .content-pane > .section-card.no-hover:first-child { background: transparent !important; border: 0 !important; box-shadow: none !important; padding: 8px 4px 4px !important; }
+/* ===== fin de los encabezados sin caja ===== */
