@@ -631,9 +631,33 @@ Formato de respuesta para el estudiante:
         }
         return COLOR;
     }
+    // Modo «suave» (se activa con --bordes-suaves: 1 en estilos.css del OVA): las cajas blancas que
+    // solo agrupan contenido van sin borde y con sombra; lo que se toca o se llena, y las cajas de
+    // las actividades, llevan el borde en el color del curso en vez del gris.
+    var SUAVE = null;
+    function suave() {
+        if (SUAVE === null) SUAVE = getComputedStyle(document.getElementById('ova-embed') || document.documentElement).getPropertyValue('--bordes-suaves').trim() === '1';
+        return SUAVE;
+    }
+    var INTERACTIVO = 'a, button, input, select, textarea, label, summary, [tabindex], [onclick], [role="button"]';
+    function esContenedor(el, cs) {
+        if (el.matches(INTERACTIVO) || el.closest('button, label, a') || cs.cursor === 'pointer') return false;
+        var b = rgb(cs.backgroundColor);
+        return !!(b && b.a > 0.5 && lum(b) > 0.96 && parseFloat(cs.borderTopLeftRadius) > 0 && el.offsetHeight > 60);
+    }
     function revisar(el) {
         if (el.closest('.sidebar, .hero, iframe, svg, .flip-card-front')) return;
         var cs = getComputedStyle(el), f = null;
+        if (suave()) {
+            if (el.tagName === 'IMG') { if (parseFloat(cs.borderTopWidth) > 0) el.style.setProperty('border', '1px solid #dee2e6', 'important'); return; }
+            if (el.closest('.content-pane') && esContenedor(el, cs)) {
+                var franjaIzq = parseFloat(cs.borderLeftWidth) >= 4 && cs.borderLeftStyle !== 'none';
+                ['top', 'right', 'bottom'].concat(franjaIzq ? [] : ['left']).forEach(function (l) { el.style.setProperty('border-' + l + '-width', '0', 'important'); });
+                if (franjaIzq) el.style.setProperty('border-left-color', franja(fondo(el.parentElement || el)), 'important');
+                el.style.setProperty('box-shadow', '0 4px 20px rgba(0, 0, 0, 0.09)', 'important');
+                return;
+            }
+        }
         LADOS.forEach(function (lado) {
             var w = parseFloat(cs.getPropertyValue('border-' + lado + '-width'));
             var estilo = cs.getPropertyValue('border-' + lado + '-style');
@@ -642,7 +666,8 @@ Formato de respuesta para el estudiante:
             if (!c || c.a === 0) return; // borde transparente: es un espacio reservado, no una línea
             f = f || fondo(el.parentElement || el);
             var negro = c.r === c.g && c.g === c.b && c.r < 40; // color por defecto (currentColor): se ve tosco
-            if (c.a < 1 || negro || contraste(c, f) < 3) el.style.setProperty('border-' + lado + '-color', w >= 4 ? franja(f) : COLOR);
+            if (suave() && c.r === 138 && c.g === 150 && c.b === 163) el.style.setProperty('border-' + lado + '-color', franja(f)); // el gris del modelo pasa al color del curso
+            else if (c.a < 1 || negro || contraste(c, f) < 3) el.style.setProperty('border-' + lado + '-color', (w >= 4 || suave()) ? franja(f) : COLOR);
             if (w < 2) el.style.setProperty('border-' + lado + '-width', '2px');
         });
     }
@@ -658,23 +683,81 @@ Formato de respuesta para el estudiante:
         if (!b || b.a < 0.5 || lum(b) < 0.6) return; // sin fondo propio, o de color fuerte (botón principal)
         var f = fondo(el.parentElement || el);
         if (contraste(b, f) < 1.02) return; // mismo fondo que lo que la rodea: no es una caja
-        el.style.setProperty('border', '2px solid ' + COLOR);
+        el.style.setProperty('border', '2px solid ' + (suave() ? franja(f) : COLOR));
+    }
+    // Modo suave: el verde institucional (--accent) se conserva en títulos grandes, franjas y bordes;
+    // el texto pequeño en ese verde y los botones verdes con letra blanca pasan al verde oscuro de la
+    // plantilla (--accent-deep), para llegar a 4.5:1 en texto normal.
+    var VERDES = null;
+    function verdes() {
+        if (VERDES) return VERDES;
+        var raiz = getComputedStyle(document.getElementById('ova-embed') || document.documentElement);
+        var conv = function (v) { var s = document.createElement('span'); s.style.color = v; document.body.appendChild(s); var c = rgb(getComputedStyle(s).color); s.remove(); return c; };
+        var a = raiz.getPropertyValue('--accent').trim(), d = raiz.getPropertyValue('--accent-deep').trim();
+        VERDES = { accent: a && conv(a), deep: d, deepRgb: d && conv(d) };
+        return VERDES;
+    }
+    function igual(a, b) { return a && b && Math.abs(a.r - b.r) < 2 && Math.abs(a.g - b.g) < 2 && Math.abs(a.b - b.b) < 2; }
+    function verdeTexto(el) {
+        if (!suave() || el.closest('.sidebar, .hero, svg')) return;
+        var v = verdes(); if (!v.accent || !v.deep) return;
+        var cs = getComputedStyle(el);
+        var tieneTexto = [].some.call(el.childNodes, function (n) { return n.nodeType === 3 && n.textContent.trim(); });
+        var b = rgb(cs.backgroundColor);
+        if (b && b.a > 0.5 && igual(b, v.accent)) { // botón o etiqueta verde con letra clara
+            var c0 = rgb(cs.color); if (c0 && lum(c0) > 0.8) ajustar(el, 'background-color', v.deep);
+            return;
+        }
+        if (!tieneTexto) return;
+        var fs = parseFloat(cs.fontSize), fw = parseInt(cs.fontWeight, 10);
+        var minimo = (fs >= 24 || (fs >= 18.66 && fw >= 700)) ? 3 : 4.5;
+        var c = rgb(cs.color), f = fondo(el);
+        if (!c || c.a < 1 || degradado(el) || contraste(c, f) >= minimo) return;
+        if (igual(c, v.accent) && contraste(v.deepRgb, f) >= minimo) { ajustar(el, 'color', v.deep); return; }
+        // Otros colores de texto que no alcanzan: el mismo tono, un poco más oscuro, hasta cumplir.
+        for (var k = 0.9; k > 0.2; k -= 0.05) {
+            var o = { r: Math.round(c.r * k), g: Math.round(c.g * k), b: Math.round(c.b * k) };
+            if (contraste(o, f) >= minimo) { ajustar(el, 'color', 'rgb(' + o.r + ', ' + o.g + ', ' + o.b + ')'); return; }
+        }
+    }
+    function ajustar(el, prop, valor) { // guarda el valor original del autor para poder restaurarlo si cambia el estado
+        var clave = 'data-orig-' + prop;
+        if (!el.hasAttribute(clave)) el.setAttribute(clave, el.style.getPropertyValue(prop) + '|' + el.style.getPropertyPriority(prop));
+        el.style.setProperty(prop, valor, 'important');
+    }
+    function restaurar(el) {
+        ['color', 'background-color'].forEach(function (prop) {
+            var clave = 'data-orig-' + prop; if (!el.hasAttribute(clave)) return;
+            var o = el.getAttribute(clave).split('|'); el.removeAttribute(clave);
+            if (o[0]) el.style.setProperty(prop, o[0], o[1]); else el.style.removeProperty(prop);
+        });
+    }
+    function degradado(el) {
+        for (var n = el; n && n.nodeType === 1; n = n.parentElement) {
+            var s = getComputedStyle(n);
+            if (s.backgroundImage && s.backgroundImage.indexOf('gradient') >= 0) return true;
+            var b = rgb(s.backgroundColor); if (b && b.a > 0.5) return false;
+        }
+        return false;
     }
     function todo(raiz) {
         if (!raiz || raiz.nodeType !== 1) return;
-        revisar(raiz); cajaSinBorde(raiz);
-        raiz.querySelectorAll('*').forEach(function (el) { revisar(el); cajaSinBorde(el); });
+        revisar(raiz); cajaSinBorde(raiz); verdeTexto(raiz);
+        raiz.querySelectorAll('*').forEach(function (el) { revisar(el); cajaSinBorde(el); verdeTexto(el); });
     }
     function iniciar() {
         var raiz = document.getElementById('ova-embed') || document.body;
         todo(raiz);
         var pendientes = [], programado = false;
         new MutationObserver(function (cambios) {
-            cambios.forEach(function (c) { c.addedNodes.forEach(function (n) { if (n.nodeType === 1) pendientes.push(n); }); });
+            cambios.forEach(function (c) {
+                if (c.type === 'attributes') { if (suave() && c.target.nodeType === 1 && c.target.closest('.content-pane')) { restaurar(c.target); pendientes.push(c.target); } return; }
+                c.addedNodes.forEach(function (n) { if (n.nodeType === 1) pendientes.push(n); });
+            });
             if (programado || !pendientes.length) return;
             programado = true;
             requestAnimationFrame(function () { var l = pendientes; pendientes = []; programado = false; l.forEach(todo); });
-        }).observe(raiz, { childList: true, subtree: true });
+        }).observe(raiz, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] }); // en modo suave, también cuando cambia el estado (pasos, opciones)
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();
