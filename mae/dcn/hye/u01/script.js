@@ -159,7 +159,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 ${activity.body}
 
                 <div class="footer">
-                    Centro de Innovación en TIC para el apoyo de la Docencia CINTIA<br>
+                    Centro de Innovación en TIC para Apoyo a la Academia CINTIA<br>
                     Universidad de Córdoba
                 </div>
             </body>

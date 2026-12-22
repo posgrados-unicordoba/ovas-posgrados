@@ -409,7 +409,7 @@ for (const dir of ovas) {
   const creditos = (html.replace(/\s+/g, ' ').match(/Centro de Innovaci(?:ó|o|&oacute;)n en TIC[^<]*CINTIA/gi) || []).length;
   if (creditos === 0)
     err(r, 'Falta el pie de página con los créditos de CINTIA y la Universidad de Córdoba.',
-      'Copia el bloque <footer> de créditos de la plantilla (Centro de Innovación en TIC para el apoyo de la Docencia CINTIA – Universidad de Córdoba).');
+      'Copia el bloque <footer> de créditos de la plantilla (Centro de Innovación en TIC para Apoyo a la Academia CINTIA – Universidad de Córdoba).');
   else if (creditos > 1)
     err(r, `El pie de página con los créditos de CINTIA está repetido ${creditos} veces.`, 'Deja un solo bloque de créditos, al final del OVA.');
   else if (!/Universidad de C(?:ó|o|&oacute;)rdoba/i.test(html))
