@@ -834,8 +834,10 @@ document.addEventListener('DOMContentLoaded', function () {
         var seccion = document.querySelector('.content-pane.active');
         if (!seccion) return;
         var actual = document.activeElement;
-        // Desde la última opción del menú, Tab entra a la sección abierta en vez de salir del OVA.
-        if (!e.shiftKey && actual === links[links.length - 1]) {
+        // Desde la última opción del menú (o el enlace de descarga del PDF, si está debajo),
+        // Tab entra a la sección abierta en vez de salir del OVA.
+        var menu = [].filter.call(document.querySelectorAll('.sidebar a[href], .sidebar button:not([disabled])'), visible);
+        if (!e.shiftKey && actual === (menu[menu.length - 1] || links[links.length - 1])) {
             var dentro = [].filter.call(seccion.querySelectorAll(ENFOCABLES), visible)[0] || seccion.querySelector('h2, h3');
             if (dentro) {
                 e.preventDefault();

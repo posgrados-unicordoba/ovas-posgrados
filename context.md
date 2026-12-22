@@ -5,8 +5,7 @@ Virtual de Aprendizaje (OVA) de este repositorio. Cumple **todas** las reglas de
 validador (`scripts/validar-ova.mjs`) bloquea el Pull Request si falta alguna obligatoria.
 
 Los OVA son de programas de posgrado (especializaciones, maestrías y doctorados) de la
-Universidad de Córdoba, producidos por CINTIA (Centro de Innovación en TIC para el apoyo
-de la Docencia). El público son profesionales; el OVA se incrusta en el aula virtual.
+Universidad de Córdoba, producidos por CINTIA (Centro de Innovación en TIC para Apoyo a la Academia). El público son profesionales; el OVA se incrusta en el aula virtual.
 
 ---
 
@@ -72,8 +71,7 @@ Si cambias clases de Tailwind o agregas íconos, vuelve a generar `tailwind.css`
 - Logo en `img/logo.webp`: el de CINTIA (`logos/cintia.webp`) en especializaciones; el del
   programa en maestrías y doctorados. Los recursos del curso (bibliografía, rúbrica, mapa)
   no llevan logo.
-- Un solo pie de página de créditos, al final: Centro de Innovación en TIC para el apoyo
-  de la Docencia CINTIA – Universidad de Córdoba.
+- Un solo pie de página de créditos, al final: Centro de Innovación en TIC para Apoyo a la Academia CINTIA – Universidad de Córdoba.
 - Siete secciones, con estos `id` y en este orden:
   `introduccion`, `objetivos`, `contenido`, `actividad` (o `actividades`), `evaluacion`,
   `recursos`, `bibliografia`. **Solo en los OVA de tema (o de unidad).** Los complementos de

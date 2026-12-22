@@ -216,7 +216,7 @@ const html = `<!DOCTYPE html>
   <div id="arbol">${arbol.join('\n') || '<p class="vacio">Todavía no hay OVA publicados.</p>'}</div>
   <p class="vacio" id="nada" hidden>Ningún OVA coincide con la búsqueda.</p>
 </main>
-<footer>Centro de Innovación en TIC para el apoyo de la Docencia CINTIA – Universidad de Córdoba</footer>
+<footer>Centro de Innovación en TIC para Apoyo a la Academia CINTIA – Universidad de Córdoba</footer>
 <script>
   const ramas = () => document.querySelectorAll('#arbol details');
   const sinTildes = (t) => t.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
@@ -288,7 +288,7 @@ ${NOINDEX}
   <h1>Objetos virtuales de aprendizaje de posgrado</h1>
   <p>Estos recursos se consultan desde los cursos de la plataforma de posgrados de la Universidad de Córdoba.</p>
   <p>Si eres estudiante, ingresa a tu curso en la plataforma.</p>
-  <footer>Centro de Innovación en TIC para el apoyo de la Docencia CINTIA – Universidad de Córdoba</footer>
+  <footer>Centro de Innovación en TIC para Apoyo a la Academia CINTIA – Universidad de Córdoba</footer>
 </main>
 </body>
 </html>

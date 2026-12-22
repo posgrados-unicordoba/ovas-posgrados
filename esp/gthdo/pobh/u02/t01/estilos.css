@@ -157,4 +157,10 @@ html { scroll-behavior: smooth; }
 #ova-embed .flip-card-back { border: 2px solid #44709a !important; }
 /* Texto gris pequeño: un tono más oscuro para pasar 4.5:1 también sobre el fondo verde */
 #ova-embed .content-pane .text-slate-500, #ova-embed .content-pane .text-gray-500, #ova-embed .content-pane .text-slate-400, #ova-embed .content-pane .text-gray-400 { color: #475569 !important; }
+/* Descarga del tema en PDF (criterio 8 de CINTIA): opción destacada al final del menú */
+#ova-embed .sidebar-pdf { display: flex; align-items: center; gap: 12px; margin-top: 10px; padding: 14px 20px; background: #e3efe1; border-left: 4px solid var(--accent); color: var(--accent-deep); font-weight: 700; text-decoration: none; transition: background 0.25s ease; }
+#ova-embed .sidebar-pdf:hover { background: #d3e6d0; }
+#ova-embed .sidebar-pdf:focus-visible { outline: 3px solid var(--accent-deep); outline-offset: -3px; }
+#ova-embed .sidebar-pdf .fa-file-pdf { color: #c62828; font-size: 1.15em; }
+#ova-embed .sidebar-pdf .flecha { margin-left: auto; font-size: 0.95em; }
 /* ===== fin del diseño de PObH ===== */

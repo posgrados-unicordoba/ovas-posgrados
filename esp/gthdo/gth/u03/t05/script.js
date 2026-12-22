@@ -1453,7 +1453,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
             const pages = doc.getNumberOfPages();
             for (let i = 1; i <= pages; i++) {
                 doc.setPage(i);
-                doc.text(pdfSafe('Centro de Innovación en TIC para el Apoyo a la Academia, CINTIA · Universidad de Córdoba'), W / 2, 290, { align: 'center' });
+                doc.text(pdfSafe('Centro de Innovación en TIC para Apoyo a la Academia, CINTIA · Universidad de Córdoba'), W / 2, 290, { align: 'center' });
             }
             doc.save('Mapa-de-brechas-Tema5.pdf');
             gm.downloadMenu.classList.add('hidden');
