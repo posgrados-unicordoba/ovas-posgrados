@@ -38,7 +38,7 @@
         if (SUAVE === null) SUAVE = getComputedStyle(document.getElementById('ova-embed') || document.documentElement).getPropertyValue('--bordes-suaves').trim() === '1';
         return SUAVE;
     }
-    var INTERACTIVO = 'a, button, input, select, textarea, label, summary, [tabindex], [onclick], [role="button"]';
+    var INTERACTIVO = 'a, button, input, select, textarea, label, summary, details, [tabindex], [onclick], [role="button"]';
     function esContenedor(el, cs) {
         if (el.matches(INTERACTIVO) || el.closest('button, label, a') || cs.cursor === 'pointer') return false;
         var b = rgb(cs.backgroundColor);
@@ -49,7 +49,7 @@
         var cs = getComputedStyle(el), f = null;
         if (suave()) {
             if (el.tagName === 'IMG') { if (parseFloat(cs.borderTopWidth) > 0) el.style.setProperty('border', '1px solid #dee2e6', 'important'); return; }
-            if (el.closest('.content-pane') && esContenedor(el, cs)) {
+            if ((el.closest('.content-pane') || !document.querySelector('.content-pane')) && esContenedor(el, cs)) { // en recursos (bibliografía, mapa, rúbrica) no hay secciones: aplica a toda la página
                 var franjaIzq = parseFloat(cs.borderLeftWidth) >= 4 && cs.borderLeftStyle !== 'none';
                 ['top', 'right', 'bottom'].concat(franjaIzq ? [] : ['left']).forEach(function (l) { el.style.setProperty('border-' + l + '-width', '0', 'important'); });
                 if (franjaIzq) el.style.setProperty('border-left-color', franja(fondo(el.parentElement || el)), 'important');
